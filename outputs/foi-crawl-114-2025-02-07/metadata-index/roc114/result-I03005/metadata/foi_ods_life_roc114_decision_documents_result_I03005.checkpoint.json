@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "parser_version": "foi_ods_life_dual_category_v3",
+  "queries": {
+    "I03|2025-01-01|2025-01-31|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-01-01|2025-01-31|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 1,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 1,
+          "day": 31
+        },
+        "date_from_label": "114/1/1",
+        "date_to_label": "114/1/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-02-01|2025-02-28|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-02-01|2025-02-28|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 2,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 2,
+          "day": 28
+        },
+        "date_from_label": "114/2/1",
+        "date_to_label": "114/2/28",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-03-01|2025-03-31|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-03-01|2025-03-31|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 3,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 3,
+          "day": 31
+        },
+        "date_from_label": "114/3/1",
+        "date_to_label": "114/3/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-04-01|2025-04-30|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-04-01|2025-04-30|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 4,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 4,
+          "day": 30
+        },
+        "date_from_label": "114/4/1",
+        "date_to_label": "114/4/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-05-01|2025-05-31|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-05-01|2025-05-31|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 5,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 5,
+          "day": 31
+        },
+        "date_from_label": "114/5/1",
+        "date_to_label": "114/5/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-06-01|2025-06-30|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-06-01|2025-06-30|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 6,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 6,
+          "day": 30
+        },
+        "date_from_label": "114/6/1",
+        "date_to_label": "114/6/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-07-01|2025-07-31|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-07-01|2025-07-31|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 7,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 7,
+          "day": 31
+        },
+        "date_from_label": "114/7/1",
+        "date_to_label": "114/7/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-08-01|2025-08-31|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-08-01|2025-08-31|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 8,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 8,
+          "day": 31
+        },
+        "date_from_label": "114/8/1",
+        "date_to_label": "114/8/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-09-01|2025-09-30|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-09-01|2025-09-30|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 9,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 9,
+          "day": 30
+        },
+        "date_from_label": "114/9/1",
+        "date_to_label": "114/9/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-10-01|2025-10-31|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-10-01|2025-10-31|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 10,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 10,
+          "day": 31
+        },
+        "date_from_label": "114/10/1",
+        "date_to_label": "114/10/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-11-01|2025-11-30|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-11-01|2025-11-30|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 11,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 11,
+          "day": 30
+        },
+        "date_from_label": "114/11/1",
+        "date_to_label": "114/11/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2025-12-01|2025-12-31|0|I03005": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2025-12-01|2025-12-31|0|I03005",
+        "roc_year": 114,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 114,
+          "month": 12,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 114,
+          "month": 12,
+          "day": 31
+        },
+        "date_from_label": "114/12/1",
+        "date_to_label": "114/12/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03005",
+          "label": "申請人主張部分不受理，部分有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    }
+  },
+  "updated_at": "2026-11-22T13:07:00.238461+00:00"
+}

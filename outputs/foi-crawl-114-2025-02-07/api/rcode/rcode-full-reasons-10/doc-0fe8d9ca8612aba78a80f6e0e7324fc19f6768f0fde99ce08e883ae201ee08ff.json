@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 184,
+      "end": 316,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：…九、其他主\n管機關規定之情形。」金融消費者保護法第24條第2項第9款定有明\n文。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 284,
+      "end": 469,
+      "quote": "四、 經查，細繹申請人評議申請書內容，申請人係主張相對人系爭保單危險\n保費之計算方式及收取超過其認知等語，顯見申請人係就系爭保單危\n險保費金額為爭執；惟系爭保單危險保費金額，應屬預定利率及商品價\n格事項，是申請人所爭執者，應屬保險商品之定價政策範疇，依首揭金\n融消費者保護法第 24 條第 2 項第 9 款及評議程序辦法第 15 條第 1 項\n第9款之規定，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-2704"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-0fe8d9ca8612aba78a80f6e0e7324fc19f6768f0fde99ce08e883ae201ee08ff",
+  "pdf_sha256": "0fe8d9ca8612aba78a80f6e0e7324fc19f6768f0fde99ce08e883ae201ee08ff",
+  "page_count": 2,
+  "analysis_case_number": "113-2704",
+  "analysis_case_numbers": [
+    "113-2704"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

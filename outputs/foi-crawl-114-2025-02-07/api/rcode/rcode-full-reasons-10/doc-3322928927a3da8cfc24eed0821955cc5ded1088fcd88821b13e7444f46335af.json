@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 194,
+      "end": 725,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決 \n定不受理，並以書面通知金融消費者及金融服務業。但其情形可以補  \n正者，爭議處理機構應通知金融消費者於合理期限內補正：…九、其他\n主管機關規定之情形。」金融消費者保護法第24條第2項第9款定有\n明文。而本法所稱其他主管機關規定之情形，依金融監督管理委員會發\n布之「金融消費爭議處理機構評議委員資格條件聘任解任及評議程序\n辦法」(下稱評議程序辦法)第15條第1項第 9款規定，係指申請評議\n之事件純屬債務協商、投資表現、信用評等或定價政策之範圍者。又所\n稱「定價策略」又稱「價格策略」 ，為市場行銷學中重要之組成部分，\n透過研究商品和服務的價格制定和變更的策略，以求行銷效果和收益\n之最佳政策，於通常情形，除定價政策涉及壟斷市場（monopoly）足以\n影響市場經濟秩序外，公司企業之定價政策應不受行政或司法機關之\n審查或干預，是故，上揭評議程序辦法第15條第2項揭櫫前項第 9款\n所稱定價政策，指利率、費率、手續費、承銷價、放貸成數及鑑價；其\n屬衍生性金融商品或認購（售）權證者，該商品之定價政策包括定價模\n型及定價依據；其屬保險商品者，指保險商品之費率釐定政策，包括預\n定利率及商品價格等。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 87,
+      "end": 244,
+      "quote": "三、 經查，申請人之主張乃係對相對人保單借款之利率之合理性有疑義，  \n即就保單借款之利息計算方式有所爭執，惟此涉屬保單借款之費率釐\n定，核其性質屬前開評議程序辦法第 15 條第 2 項規定之定價政策範\n疇，是依前揭金融消費者保護法第24條第2項第9款及評議程序辦法\n第15條第1項第9款之規定，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-95"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-3322928927a3da8cfc24eed0821955cc5ded1088fcd88821b13e7444f46335af",
+  "pdf_sha256": "3322928927a3da8cfc24eed0821955cc5ded1088fcd88821b13e7444f46335af",
+  "page_count": 2,
+  "analysis_case_number": "113-95",
+  "analysis_case_numbers": [
+    "113-95"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

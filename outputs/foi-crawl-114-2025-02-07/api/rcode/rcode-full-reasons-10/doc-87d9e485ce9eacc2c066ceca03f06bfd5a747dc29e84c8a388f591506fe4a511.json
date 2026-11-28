@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 201,
+      "end": 467,
+      "quote": "一、 按「金融消費者申請評議，應填具申請書，載明當事人名稱及基本資料、\n請求標的、事實、理由、相關文件或資料及申訴未獲妥適處理之情形。」、\n「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定不\n受理，並以書面通知金融消費者及金融服務業。但其情形可以補正者，爭\n議處理機構應通知金融消費者於合理期限內補正：一、申請不合程式。…」\n金融消費者保護法（下稱金保法）第24條第 1項及第2項第1款定有明\n文。準此，向本中心申請評議之案件如有申請不合程式之情事，經本中心\n通知補正，申請人未於合理期限內補正，本中心應為不受理之決定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 191,
+      "end": 545,
+      "quote": "三、 本件申請人透過本中心官網線上提出評議申請（本中心於民國(下同)113\n年5月 28日收文） ，惟申請人並未提供評議申請書並載明具體請求標的，\n此為本中心蒐集利用申請人個資之重要文件，亦為確認申請人是否向本\n中心提出本件評議申請之依據；且申請人於線上評議申請所填載之地址\n僅「○○○街○○○號」等字，並無詳細之地址，本中心遂分別於113年\n6 月 11 日及 113 年 7 月 2 日致電申請人，惟申請人皆未接聽，嗣本中心\n再於 113 年 7 月 3 日以申請人留存之 EMAIL 寄送補正通知書函，請申請\n人於十日內補正評議申請書正本、具體請求標的及身分證正反面影本等\n資料，惟申請人逾期仍未補正前開資料，故本件評議申請不合程式，依金\n融消費者保護法第24條第 2項第1款之規定，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-2192"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-87d9e485ce9eacc2c066ceca03f06bfd5a747dc29e84c8a388f591506fe4a511",
+  "pdf_sha256": "87d9e485ce9eacc2c066ceca03f06bfd5a747dc29e84c8a388f591506fe4a511",
+  "page_count": 2,
+  "analysis_case_number": "113-2192",
+  "analysis_case_numbers": [
+    "113-2192"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

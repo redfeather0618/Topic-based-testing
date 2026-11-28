@@ -1,0 +1,75 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02",
+    "R06",
+    "R08"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 192,
+      "end": 593,
+      "quote": "一、按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正者，\n爭議處理機構應通知金融消費者於合理期限內補正：…二、非屬金融消\n費爭議…六、當事人不適格…八、申請評議事件已經法院判決確定，或\n已成立調處、評議、和解、調解或仲裁。……」、「本法所定金融服務\n業，包括銀行業、證券業、期貨業、保險業、電子支付業及其他經主管\n機關公告之金融服務業。」及「本法所稱金融消費爭議，指金融消費者\n與金融服務業間因商品或服務所生之民事爭議。」 ，為金融消費者保護\n法第24條第2項第 2款、第6款、第8款及第3條第1項及第5條分\n別定有明文。又「稱和解者，謂當事人約定，互相讓步，以終止爭執或\n防止爭執發生之契約。」、 「和解有使當事人所拋棄之權利消滅及使當\n事人取得和解契約所訂明權利之效力。」民法第 736 條及第 737 條分\n別有所明文。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02",
+        "R06",
+        "R08"
+      ]
+    },
+    {
+      "page": 1,
+      "start": 760,
+      "end": 800,
+      "quote": "」，惟細繹申請人\n此部分主張，係針對相對人業務員所為之非財產上損害賠償請求，然該",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02",
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 17,
+      "end": 145,
+      "quote": "業務員僅為相對人之員工，核非屬金融消費者保護法所定之金融服務\n業，自難認業務員甲○○(下稱甲○○員)為評議事件之適格相對人，亦\n難謂申請人與甲○○員間之爭議屬金融消費爭議，依金融消費者保護\n法第 24 條第2項第2款及第6款規定，本中心就此部分應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02",
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 1110,
+      "end": 1179,
+      "quote": "從而，申請人及相對人就本件爭\n議業已成立和解，揆諸前揭金融消費者保護法第 24 條第2項第8款\n規定，此部分評議申請，本中心亦應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R08"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-1205"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-00c4954e343acc2238a83743ba07efc7a06fe874c800f6b0fd7ae4536170a98e",
+  "pdf_sha256": "00c4954e343acc2238a83743ba07efc7a06fe874c800f6b0fd7ae4536170a98e",
+  "page_count": 3,
+  "analysis_case_number": "113-1205",
+  "analysis_case_numbers": [
+    "113-1205"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

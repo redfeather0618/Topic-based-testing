@@ -1,0 +1,52 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02",
+    "R06"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 205,
+      "end": 471,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決\n定不受理，並以書面通知金融消費者及金融服務業。但其情形可以補\n正者，爭議處理機構應通知金融消費者於合理期限內補正：……二、\n非屬金融消費爭議。……六、當事人不適格。」 、 「本法所定金融服務\n業，包括銀行業、證券業、期貨業、保險業、電子支付業及其他經主\n管機關公告之金融服務業。」及「本法所稱金融消費爭議，指金融消\n費者與金融服務業間因商品或服務所生之民事爭議。」 ，為金融消費者\n保護法第24條第2項第2 款、第6 款、第3 條第1 項及第5 條分別定\n有明文。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02",
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 163,
+      "end": 381,
+      "quote": "細繹申請人之主張，顯係主張其與\n甲○○員間之爭議，而本件評議申請書所載相對人亦係甲○○員，業\n如前述，本中心為求慎重，亦於115年1 月16日致電相對人之代理人\n詢問，經代理人明確表示本件評議申請確係為爭執申請人與 甲○○員\n間之爭議，則可認申請人非以金融服務業為相對人提起評議申請，而\n有當事人不適格之情，亦難謂申請人與甲○○員間之爭議屬金融消費\n爭議，爰依金融消費者保護法第24條第2 項第2 款及第6 款規定，本\n中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02",
+        "R06"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-179"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-6316cd94e8a60c389fd8ae8359e4d4e2a3eae042c43b0ebe55c2ea36c4ee67d8",
+  "pdf_sha256": "6316cd94e8a60c389fd8ae8359e4d4e2a3eae042c43b0ebe55c2ea36c4ee67d8",
+  "page_count": 2,
+  "analysis_case_number": "115-179",
+  "analysis_case_numbers": [
+    "115-179"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

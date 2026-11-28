@@ -1,0 +1,61 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R06",
+    "R07"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 194,
+      "end": 605,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決\n定不受理，並以書面通知金融消費者及金融服務業。但其情形可以補\n正者，爭議處理機構應通知金融消費者於合理期限內補正：…七、曾\n依本法申請評議而不成立。…」金融消費者保護法第24 條第 2 項第 7\n款定有明文。又依金融消費者保護法第24條第2項第7款之立法理由\n為： 「…四、本法之評議為選擇性之紛爭解決手段，為避免金融消費者\n就同一事件已經起訴、聲請調解、申請調處、提付仲裁或申請評議，\n或已和解、經調解成立、調處成立、仲裁成立、評議成立或法院判決\n確定者，造成爭議處理機構之資源浪費及結果歧異，爰分別於第二項\n第七款至第八款規定，有上述情形者，不得再依本法申請評議。 第七\n款指同一金融消費爭議事件曾依本法申請評議經撤回或不成立者。…」 。\n準此，苟申請人所提起評議申請之金融消費爭議事件曾經申請評議而\n不成立者，因其情形無從補正，本中心即應不予受理。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R07"
+      ]
+    },
+    {
+      "page": 1,
+      "start": 607,
+      "end": 679,
+      "quote": "二、 次按，金融消費者保護法第5條及第24條第 2項第6款明定「本法所\n稱金融消費爭議，指金融消費者與金融服務業間因商品或服務所生之\n民事爭議。",
+      "role": "unresolved_later_citation",
+      "r_codes": [
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 796,
+      "end": 910,
+      "quote": "七、 綜上所述，申請人提起本件評議申請核有當事人不適格之情，又本件\n案件事實為曾已依金融消費者保護法申請評議而不成立之爭議事件，\n再提起評議申請，核屬金融消費者保護法第24 條第 2 項第 6 款、第 7\n款之情形，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R06",
+        "R07"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-4363"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-22ad39fa0ae14a903926ae84cd1de76a0311ec407ff5acd0f444e4e4240ea6b8",
+  "pdf_sha256": "22ad39fa0ae14a903926ae84cd1de76a0311ec407ff5acd0f444e4e4240ea6b8",
+  "page_count": 3,
+  "analysis_case_number": "113-4363",
+  "analysis_case_numbers": [
+    "113-4363"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

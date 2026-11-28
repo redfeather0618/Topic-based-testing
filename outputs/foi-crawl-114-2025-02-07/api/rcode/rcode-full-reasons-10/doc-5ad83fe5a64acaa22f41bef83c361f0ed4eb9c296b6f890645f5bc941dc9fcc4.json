@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 183,
+      "end": 455,
+      "quote": "一、 按 「金融消費者申請評議， 應填具申請書 ，載明當事人名稱及基本資料 、\n請求標的 、 事實 、 理由 、 相關文件或資料及申訴未獲妥適處理之情形 。」、\n「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：一、申請不合\n程式。…」金融消費者保護法第24條第1項、第2項第1款分別定有\n明文。準此，向本中心申請評議之案件如有申請不合程式之情事，經本\n中心通知補正，申請人未於合理期限內補正，本中心應為不受理之決\n定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 433,
+      "end": 657,
+      "quote": "惟查，申請人並未提出具體請求標的，本中\n心遂於 113 年 4 月 23 日以○○○字第○○○982 號書函通知申請人於\n書函送達次日起 10 個工作日內補正前揭補正事項，本中心雖有於 113\n年4月26日收訖申請人補正相關病歷資料 ， 惟仍未補正前揭請求標的，\n復經本中心於113年4月30日以留存於評議申請書之電話與申請人聯\n繫補正，然未獲接聽，是揆諸前揭規定，本件核有金保法第 24 條第 2\n項第1款「申請不合程式」之情，本中心應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-1417"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-5ad83fe5a64acaa22f41bef83c361f0ed4eb9c296b6f890645f5bc941dc9fcc4",
+  "pdf_sha256": "5ad83fe5a64acaa22f41bef83c361f0ed4eb9c296b6f890645f5bc941dc9fcc4",
+  "page_count": 2,
+  "analysis_case_number": "113-1417",
+  "analysis_case_numbers": [
+    "113-1417"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

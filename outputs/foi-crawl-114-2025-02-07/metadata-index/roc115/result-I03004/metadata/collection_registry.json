@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-22T21:17:37.011740+08:00",
+  "metadata_directory": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc115\\result-I03004\\metadata",
+  "collections": [
+    {
+      "metadata_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc115\\result-I03004\\metadata\\foi_ods_life_roc115_decision_documents_result_I03004_0101_1122.json",
+      "scope": {
+        "roc_year": 115,
+        "date_from": "2026-01-01",
+        "date_to": "2026-11-22",
+        "decision_category_values": [
+          "I03"
+        ],
+        "decision_categories": [
+          {
+            "value": "I03",
+            "label": "評議決定書"
+          }
+        ],
+        "industry_value": "I01",
+        "industry_label": "保險業",
+        "subcategory_value": "001",
+        "subcategory_label": "人壽保險"
+      },
+      "record_count": 55,
+      "record_counts_by_category_value": {
+        "I03": 55
+      },
+      "valid_pdf_count": 0,
+      "missing_or_invalid_pdf_count": 55,
+      "validation_complete": true,
+      "source_update_notice": "資料更新日期：民國115年10月9日"
+    }
+  ]
+}

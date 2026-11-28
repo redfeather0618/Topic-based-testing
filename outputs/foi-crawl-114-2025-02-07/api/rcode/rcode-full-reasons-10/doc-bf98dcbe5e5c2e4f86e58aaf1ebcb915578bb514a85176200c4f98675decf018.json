@@ -1,0 +1,72 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R03",
+    "R07"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 190,
+      "end": 491,
+      "quote": "一、 按 「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：…三、未先向\n金融服務業申訴…七、曾依本法申請評議而不成立。…。」 ； 「當事人應\n於評議書所載期限內，以書面通知爭議處理機構，表明接受或拒絕評議\n決定之意思。評議經當事人雙方接受而成立。」 金融消費者保護法第24\n條第 2 項第 3、7 款、第 29 條第 1 項分別定有明文。準此，苟申請人\n所提起評議申請之爭議事件屬未先申訴者，或曾經申請評議且未經雙\n方表明接受而不成立者，因其情形無從補正，本中心即應不予受理。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R03",
+        "R07"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 176,
+      "end": 236,
+      "quote": "準此，本件評議申請係就評議不成立之同一事件再提起評議申\n請，核屬金融消費者保護法第24條第2項第7款之情形，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R07"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 238,
+      "end": 341,
+      "quote": "五、 末以，申請人於本件評議申請另主張二張保單投保日期與實際日期不\n符(應屬同一日投保)云云，核該等主張並未有申訴紀錄，是本中心依金\n融消費者保護法第 24條第 2 項第 3 款之規定，仍應為不受理之決定。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R03"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 343,
+      "end": 467,
+      "quote": "六、 綜上所述，本件申請人就未先向金融服務業申訴、或曾依金融消費者保\n護法申請評議而不成立之爭議事件，提起評議申請，核屬金融消費者保\n護法第 24 條第 2 項第 3、7 款之情形，應不予受理，爰依金融消費者\n保護法第24條第2項規定，決定如主文。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R03",
+        "R07"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-3046"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-bf98dcbe5e5c2e4f86e58aaf1ebcb915578bb514a85176200c4f98675decf018",
+  "pdf_sha256": "bf98dcbe5e5c2e4f86e58aaf1ebcb915578bb514a85176200c4f98675decf018",
+  "page_count": 2,
+  "analysis_case_number": "113-3046",
+  "analysis_case_numbers": [
+    "113-3046"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

@@ -1,0 +1,61 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R07",
+    "R08"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 202,
+      "end": 688,
+      "quote": "一、 按「本法所稱金融消費爭議，指金融消費者與金融服務業間因商品或\n服務所生之民事爭議。」 、 「金融消費者申請評議有下列各款情形之一\n者，爭議處理機構應決定不受理，並以書面通知金融消費者及金融服\n務業。但其情形可以補正者，爭議處理機構應通知金融消費者於合理\n期限內補正：…七、曾依本法申請評議而不成立。八、申請評議事件\n已經法院判決確定，或已成立調處、評議、和解、調解或仲裁。」金\n融消費者保護法(下稱金保法)第 5 條、第 24 條第 2 項第 7 款及第 8\n款分別定有明文，其立法理由謂： 「…四、本法之評議為選擇性之紛爭\n解決手段，為避免金融消費者就同一事件已經起訴、聲請調解、申請\n調處、提付仲裁或申請評議，或已和解、經調解成立、調處成立、仲\n裁成立、評議成立或法院判決確定者，造成爭議處理機構之資源浪費\n及結果歧異，爰分別於第二項第七款至第八款規定，有上述情形者，\n不得再依本法申請評議。第七款指同一金融消費爭議事件曾依本法申\n請評議經撤回或不成立者。…。」準此，就曾向本中心申請評議而不\n成立之案件再次提起評議申請，因其情形無法補正，應即為不受理之\n決定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R07",
+        "R08"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 324,
+      "end": 481,
+      "quote": "是前案\n既經本中心於101年9 月14日第14次會議作出評議決定，並經申請\n人表示拒絕接受而評議不成立，申請人復於 115 年 3 月 30 日再次就\n同一事件提出評議申請，核有金保法第 24 條第 2 項第 7 款曾依本法\n申請評議而不成立者又再次提起評議申請之情事，因其情形無法補\n正，本中心應為不受理之決定。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R07"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 605,
+      "end": 683,
+      "quote": "是以，本件爭議業經法院判決確定在案，今申\n請人再就上開爭議申請評議，核屬金保法第 24 條第 2 項第 8 款規定\n之情形，揆諸首揭規定，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R08"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-1746"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-df969deeb29332e52cf303a0274805381083d07b5508d021707c9d2925ec584b",
+  "pdf_sha256": "df969deeb29332e52cf303a0274805381083d07b5508d021707c9d2925ec584b",
+  "page_count": 2,
+  "analysis_case_number": "115-1746",
+  "analysis_case_numbers": [
+    "115-1746"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

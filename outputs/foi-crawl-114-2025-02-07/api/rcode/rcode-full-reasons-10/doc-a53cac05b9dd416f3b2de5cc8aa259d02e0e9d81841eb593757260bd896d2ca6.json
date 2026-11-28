@@ -1,0 +1,69 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 193,
+      "end": 427,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決  \n定不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：…二、非屬金\n融消費爭議。…。」 、 「本法所稱金融消費爭議，指金融消費者與金融服\n務業間因商品或服務所生之民事爭議。」金融消費者保護法（下稱金保\n法）第24條第2項第2款及第5條分別定有明文。據此，向本中心申\n請評議之案件如非屬金融消費爭議，本中心應即為不受理之決定，合先\n敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 966,
+      "end": 1191,
+      "quote": "四、 細繹評議申請書及前揭執行命令及函文，申請人之主張無非係爭執相\n對人依法院之執行命令執行系爭保單，其要保人及受益人之記載及變\n更有無不當，顯係相對人履行法院執行命令所生之爭議，係相對人執行\n法院依強制執行法規定所為執行行為衍生之民事糾紛，核非金保法第5\n條規定所指金融消費者與金融服務業間因商品或服務所生之民事爭議 ，\n依金保法第24條第2項第 2款之規定，應不予受理，申請人若認上述\n執行名義成立後有消滅或妨礙債權人請求之事由，應另循強制執行法",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 3,
+      "start": 11,
+      "end": 27,
+      "quote": "或民事訴訟法規定之法律途徑救濟。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 3,
+      "start": 29,
+      "end": 78,
+      "quote": "五、 綜上所述，本件評議因非屬金融消費爭議，核屬金保法第24 條第2項\n第2款之情形，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-4935"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-a53cac05b9dd416f3b2de5cc8aa259d02e0e9d81841eb593757260bd896d2ca6",
+  "pdf_sha256": "a53cac05b9dd416f3b2de5cc8aa259d02e0e9d81841eb593757260bd896d2ca6",
+  "page_count": 3,
+  "analysis_case_number": "113-4935",
+  "analysis_case_numbers": [
+    "113-4935"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

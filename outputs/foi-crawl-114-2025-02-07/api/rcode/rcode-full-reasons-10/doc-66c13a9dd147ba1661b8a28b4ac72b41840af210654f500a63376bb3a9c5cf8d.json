@@ -1,0 +1,59 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 194,
+      "end": 476,
+      "quote": "一、按「本法所稱金融消費者，指接受金融服務業提供金融商品或服務者。」\n「本法所稱金融消費爭議，指金融消費者與金融服務業間因商品 或服\n務所生之民事爭議。」 、「金融消費者申請評議有下列各款情形之一者，\n爭議處理機構應決定不受理，並以書面通知金融消費者及金融服務業。\n但其情形可以補正者，爭議處理機構應通知金融消費者於合理期限內\n補正：…二、非屬金融消費爭議。」金融消費者保護法(下稱金保法)第\n4 條第1項前段、第5 條、第24條第2項第2 款分別定有明文。準此，\n向本中心申請評議之案件若有非屬金融消費爭議之情事，因該類型案\n件無從補正，本中心應為不受理之決定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 39,
+      "end": 192,
+      "quote": "然細繹申\n請人之主張，無非係爭執投資型保單之所得如何認定及稅捐實務運作\n所衍生之爭議，核其性質與前揭金保法第 5 條規定所稱之金融消費者\n與金融服務業間因商品或服務所生之民事爭議有間，揆諸前開規定，本\n件請求核有金保法第24條第2項第2款非屬金融消費爭議之情事，因\n其情形無法補正，本中心應為不受理之決定。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 194,
+      "end": 256,
+      "quote": "三、據上論結，本件申請人提起評議之事件因非屬金融消費爭議，依前揭金\n保法第 24 條第 2 項第 2 款之規定，應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "114-5989"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-66c13a9dd147ba1661b8a28b4ac72b41840af210654f500a63376bb3a9c5cf8d",
+  "pdf_sha256": "66c13a9dd147ba1661b8a28b4ac72b41840af210654f500a63376bb3a9c5cf8d",
+  "page_count": 2,
+  "analysis_case_number": "114-5989",
+  "analysis_case_numbers": [
+    "114-5989"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

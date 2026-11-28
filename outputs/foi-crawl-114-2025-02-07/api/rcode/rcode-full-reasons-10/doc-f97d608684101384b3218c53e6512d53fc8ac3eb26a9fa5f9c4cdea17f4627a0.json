@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R07"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 195,
+      "end": 686,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決\n定不受理，並以書面通知金融消費者及金融服務業。但其情形可以補\n正者，爭議處理機構應通知金融消費者於合理期限內補正：…七、曾\n依本法申請評議而不成立。…。」 ； 「當事人應於評議書所載期限內，\n以書面通知爭議處理機構，表明接受或拒絕評議決定之意思。評議經\n當事人雙方接受而成立。」 金融消費者保護法第24 條第2 項第7 款、\n第29 條第1 項分別定有明文。又金融消費者保護法第24 條第 2 項第 \n7 款之立法理由為： 「…四、本法之評議為選擇性之紛爭解決手段，為\n避免金融消費者就同一事件已經起訴、聲請調解、申請調處、提付仲\n裁或申請評議，或已和解、經調解成立、調處成立、仲裁成立、評議\n成立或法院判決確定者，造成爭議處理機構之資源浪費及結果歧異，\n爰分別於第二項第七款至第八款規定，有上述情形者，不得再依本法\n申請評議。第七款指同一金融消費爭議事件曾依本法申請評議經撤回\n或不成立者。…。」 。準此，苟申請人所提起評議申請之金融消費爭議\n事件曾經申請評議而不成立者，因其情形無從補正，本中心即應不予\n受理。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R07"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 453,
+      "end": 545,
+      "quote": "從\n而，本件申請人請求相對人給付系爭保單之權益受損，該原因事實核\n與系爭前案相同，且經本中心作成評議決定而不成立，核屬金融消費\n者保護法第24 條第2 項第 7 款之情形，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R07"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "112-3923"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-f97d608684101384b3218c53e6512d53fc8ac3eb26a9fa5f9c4cdea17f4627a0",
+  "pdf_sha256": "f97d608684101384b3218c53e6512d53fc8ac3eb26a9fa5f9c4cdea17f4627a0",
+  "page_count": 2,
+  "analysis_case_number": "112-3923",
+  "analysis_case_numbers": [
+    "112-3923"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 192,
+      "end": 613,
+      "quote": "一、 按 「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：…九、其他主\n管機關規定之情形。」 ，此為金融消費者保護法第 24 條第 2 項第 9 款\n所明定。又按金融消費爭議處理機構評議委員資格條件聘任解任及評\n議程序辦法第 15 條第 1 項第 9 款規定： 「金融消費者申請評議有下列\n各款情形之一者，爭議處理機構應決定不受理，並以書面通知金融消費\n者及金融服務業…九、申請評議事件純屬債務協商、投資表現、信用評\n等或定價政策之範圍者。」及同條第2項「前項第九款所稱定價政策，\n指利率、費率、手續費、承銷價、貸放成數及鑑價…其屬保險商品者，\n指保險商品之費率釐定政策，包括預定利率及商品價格等。」。準此，\n向本中心申請評議之案件如有其他主管機關規定情形者，因其情形無\n從補正，本中心應即為不受理之決定，合先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 705,
+      "end": 762,
+      "quote": "準此，依金融消費者保護法第24條第2項第9款及評議程序辦\n法第15條第1 項第9 款規定之規定，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-1905"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-3d668e256645a8e46efbffb6e3da90883ec83afa9b0017b9042f421f23262c56",
+  "pdf_sha256": "3d668e256645a8e46efbffb6e3da90883ec83afa9b0017b9042f421f23262c56",
+  "page_count": 3,
+  "analysis_case_number": "115-1905",
+  "analysis_case_numbers": [
+    "115-1905"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

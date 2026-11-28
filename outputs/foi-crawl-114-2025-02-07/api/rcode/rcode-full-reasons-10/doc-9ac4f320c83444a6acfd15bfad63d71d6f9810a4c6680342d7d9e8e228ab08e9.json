@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 185,
+      "end": 456,
+      "quote": "一、 按「金融消費者申請評議，應填具申請書，載明當事人名稱及基本資\n料、請求標的、事實、理由、相關文件或資料及申訴未獲妥適處理之情\n形。金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：一、申請不合\n程式。…」金融消費者保護法第 24 條第 1 項及第 2 項第 1 款定有明\n文。準此，向本中心申請評議之案件如有申請不合程式之情形者，經本\n中心通知補正，申請人未於合理期限內補正，本中心應即為不受理之決\n定，合先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 330,
+      "end": 571,
+      "quote": "故本中心嗣\n於 115 年 5 月 19 日以○○○字第○○○140 號書函通知申請人於文到\n後10個工作日內補正具體請求標的，並提出與本件爭議相關之證據資\n料，申請人雖提出補正資料（本中心於 115 年 5 月 29 日收文），然細\n繹申請人補正資料及卷附申請人所提資料，本件請求標的仍未具體明\n確，是本中心實難認申請人之請求標的屬明確一定、具體合法及適於強\n制執行，揆諸前揭規定，申請人本件評議申請有金融消費者保護法第24\n條第2 項第1 款申請不合程式之情事，依法應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-2059"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-9ac4f320c83444a6acfd15bfad63d71d6f9810a4c6680342d7d9e8e228ab08e9",
+  "pdf_sha256": "9ac4f320c83444a6acfd15bfad63d71d6f9810a4c6680342d7d9e8e228ab08e9",
+  "page_count": 2,
+  "analysis_case_number": "115-2059",
+  "analysis_case_numbers": [
+    "115-2059"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

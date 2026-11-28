@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 194,
+      "end": 477,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。…九、其他主管機關\n規定之情形。」金融消費者保護法第24條第 2項第9款定有明文。次\n按 「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：…九、申請評\n議事件純屬債務協商、投資表現、信用評等或定價政策之範圍者。…」\n金融消費爭議處理機構評議委員資格條件聘任解任及評議程序辦法\n（下稱評議程序辦法）第15條第1項第9款定有明文。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 91,
+      "end": 326,
+      "quote": "四、 經查，觀諸申請人所提出之請求標的、事實及理由，其提出本件評議申\n請所爭執者為相對人所販售之 「○○○終身壽險」不應發生年繳保費乘\n上繳費期間之結果大於保險金額，或解約金金額過低云云，凡此種種，\n無非係針對相對人就「○○○終身壽險」此一金融商品之商品價格、保\n險費率等商品設計合理性等為爭執，該等主張實涉保險公司就其商品\n之價格、費率之釐定，核屬前開定價政策範疇，依首揭金融消費者保護\n法第24條第2項第9款及評議程序辦法第15條第1項第9款之規定 ，\n應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-2165"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-e48ed31bf5870f5f55d29544607e551179b6e72ad8592dddca77eac3fc376efc",
+  "pdf_sha256": "e48ed31bf5870f5f55d29544607e551179b6e72ad8592dddca77eac3fc376efc",
+  "page_count": 2,
+  "analysis_case_number": "113-2165",
+  "analysis_case_numbers": [
+    "113-2165"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

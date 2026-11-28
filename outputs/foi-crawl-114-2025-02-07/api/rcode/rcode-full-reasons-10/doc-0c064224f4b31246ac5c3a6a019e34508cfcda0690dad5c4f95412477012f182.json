@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 190,
+      "end": 421,
+      "quote": "一、 按 「本法所稱金融消費爭議，指金融消費者與金融服務業間因商品或服\n務所生之民事爭議。」 、 「金融消費者申請評議有下列各款情形之一者，\n爭議處理機構應決定不受理，並以書面通知金融消費者及金融服務業。\n但其情形可以補正者，爭議處理機構應通知金融消費者於合理期限內\n補正：…二、非屬金融消費爭議。…。」金融消費者保護法第5 條及第\n24 條第 2 項第 2 款分別定有明文。據此，向本中心申請評議之案件如\n非屬金融消費爭議，本中心應即為不受理之決定，合先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 299,
+      "end": 586,
+      "quote": "四、 細繹評議申請書及前揭執行命令，申請人係針對相對人依法院執行命\n令辦理終止系爭保單等強制執行程序與結果有所爭執，主張相對人將\n系爭保單強制終止作法顯有不妥云云，然相對人辦理終止系爭保單情\n形，係其依法院執行命令及強制執行法之相關規定所為處置，本件所涉\n爭議，實涉相對人依前開強制執行法規定及履行上開執行命令所衍生\n之民事糾紛，亦即係因民事法院強制執行行為所衍生之糾紛，應由申請\n人另行向法院尋求救濟，核非金融消費者保護法第 5 條所稱之金融消\n費者與金融服務業因商品或服務所生之民事爭議，依同法第24 條第 2\n項第2 款之規定，就申請人之評議申請，本中心依法應不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-254"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-0c064224f4b31246ac5c3a6a019e34508cfcda0690dad5c4f95412477012f182",
+  "pdf_sha256": "0c064224f4b31246ac5c3a6a019e34508cfcda0690dad5c4f95412477012f182",
+  "page_count": 3,
+  "analysis_case_number": "115-254",
+  "analysis_case_numbers": [
+    "115-254"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

@@ -1,0 +1,59 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 184,
+      "end": 494,
+      "quote": "一、 按 「本法所稱金融消費爭議，指金融消費者與金融服務業間因商品或服\n務所生之民事爭議。」、「金融消費者申請評議，應填具申請書，載明\n當事人名稱及基本資料、請求標的、事實、理由、相關文件或資料及申\n訴未獲妥適處理之情形。金融消費者申請評議有下列各款情形之一者，\n爭議處理機構應決定不受理，並以書面通知金融消費者及金融服務業。\n但其情形可以補正者，爭議處理機構應通知金融消費者於合理期限內\n補正：……二、非屬金融消費爭議。……。」，金融消費者保護法第5\n條、第24條第1項、第2項第2款分別定有明文。承上可知，金融消\n費者提出申請評議之爭議事件為非屬金融消費爭議，因其情形無從補\n正，本中心應即為不受理之決定，合先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 294,
+      "end": 364,
+      "quote": "是故，就本件爭議事項，實難謂申請人有接受相對人之商品或服務，依\n前開金融消費者保護法第5條及第24條第2項第2款規定，本中心亦\n應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 366,
+      "end": 425,
+      "quote": "四、 綜上所述，本件評議申請因非屬金融消費爭議事件，核為金融消費者保\n護法第24條第2項第2款所定之情形，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-1160"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-59dce973b046ada39fc62da65f5460ece4514adf994e36056adbaf8e2b28c87d",
+  "pdf_sha256": "59dce973b046ada39fc62da65f5460ece4514adf994e36056adbaf8e2b28c87d",
+  "page_count": 2,
+  "analysis_case_number": "113-1160",
+  "analysis_case_numbers": [
+    "113-1160"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

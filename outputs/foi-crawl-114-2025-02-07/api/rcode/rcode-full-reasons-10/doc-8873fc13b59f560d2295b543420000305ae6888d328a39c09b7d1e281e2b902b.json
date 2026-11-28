@@ -1,0 +1,59 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 198,
+      "end": 630,
+      "quote": "一、 按金融消費者保護法第24條第2 項第9 款：「金融消費者申請評\n議有下列各款情形之一者，爭議處理機構應決定不受理，並以書\n面通知金融消費者及金融服務業。但其情形可以補正者，爭議處\n理機構應通知金融消費者於合理期限內補正：…九、其他主管機\n關規定之情形。」、金融消費爭議處理機構評議委員資格條件聘\n任解任及評議程序辦法（下稱評議程序辦法）第15條第1 項第\n9 款「金融消費者申請評議有下列各款情形之一者，爭議處理機\n構應決定不受理，並以書面通知金融消費者及金融服務業。但其\n情形可以補正者，爭議處理機構應通知金融消費者於合理期限內\n補正：…九、申請評議事件純屬債務協商、投資表現、信用評等\n或定價政策之範圍者。…」、同條第2項：「前項第九款所稱定價\n政策，指利率、費率、手續費、承銷價、貸放成數及鑑價；其屬\n衍生性金融商品或認購（售）權證者，該商品之定價政策包括定\n價模型及定價依據；其屬保險商品者，指保險商品之費率釐定政\n策，包括預定利率及商品價格等。」。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 334,
+      "end": 493,
+      "quote": "由上可知，申請人迄未終止保險，\n係因解約金試算結果不符預期希望提高解約金額，無非係對保單\n解約費率設計之爭執，係關於金融服務業費率釐定政策所生之爭\n議，洵屬前揭評議程序辦法規定之定價政策範疇，依據金融消費\n者保護法第24條第2 項第9款、評議程序辦法第15條第1項第\n9 款，因其情形無法補正，本中心應為不受理之決定。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 495,
+      "end": 543,
+      "quote": "四、 據上論結，本件評議申請不受理，依金融消費者保護法第24條\n第2 項第9 款規定決定如主文。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-378"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-8873fc13b59f560d2295b543420000305ae6888d328a39c09b7d1e281e2b902b",
+  "pdf_sha256": "8873fc13b59f560d2295b543420000305ae6888d328a39c09b7d1e281e2b902b",
+  "page_count": 2,
+  "analysis_case_number": "115-378",
+  "analysis_case_numbers": [
+    "115-378"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

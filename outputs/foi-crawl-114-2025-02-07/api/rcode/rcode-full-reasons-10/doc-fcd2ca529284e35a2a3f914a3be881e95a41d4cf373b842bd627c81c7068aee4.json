@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 195,
+      "end": 396,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決\n定不受理，並以書面通知金融消費者及金融服務業。但其情形可以補\n正者，爭議處理機構應通知金融消費者於合理期限內補正：……二、\n非屬金融消費爭議。」金融消費者保護法第 24 條第 2 項第 2 款定有\n明文。次按「本法所稱金融消費爭議，指金融消費者與金融服務業間\n因商品或服務所生之民事爭議。」 。金融消費者保護法第5 條亦有明\n文規定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 1,
+      "start": 696,
+      "end": 793,
+      "quote": "是本件係關於消費借貸法律關係所衍生之民\n事糾紛，申請人與相對人間尚非屬金融消費爭議，職故，本件評議申\n請核有金融消費者保護法第24條第2項第2款 「非屬金融消費爭議」\n之情形，本中心應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-2995"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-fcd2ca529284e35a2a3f914a3be881e95a41d4cf373b842bd627c81c7068aee4",
+  "pdf_sha256": "fcd2ca529284e35a2a3f914a3be881e95a41d4cf373b842bd627c81c7068aee4",
+  "page_count": 2,
+  "analysis_case_number": "113-2995",
+  "analysis_case_numbers": [
+    "113-2995"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

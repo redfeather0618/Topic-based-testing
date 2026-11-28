@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 193,
+      "end": 397,
+      "quote": "一、 按「金融消費者申請評議，應填具申請書，載明當事人名稱及\n基本資料、請求標的、事實、理由、相關文件或資料及申訴未\n獲妥適處理之情形。」 、 「金融消費者申請評議有下列各款情形\n之一者，爭議處理機構應決定不受理，並以書面通知金融消費\n者及金融服務業。但其情形可以補正者，爭議處理機構應通知\n金融消費者於合理期限內補正：…九、其他主管機關規定之情\n形。」金融消費者保護法第24條第1項、第2項第9款定有明文。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 454,
+      "end": 583,
+      "quote": "細繹申請人之主張，係就系爭保\n單宣告利率所為之爭執，此屬金融服務業費率釐定政策所生爭\n議，核屬前開定價政策範疇，依首揭金融消費者保護法第24條\n第2項第9款及金融消費爭議處理機構評議委員資格條件聘任解\n任及評議程序辦法第15條第1項第9款之規定，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-3020"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-abc015d94d9abac8ba217af61f565afce68df93907ed4e093786ef82a13f185f",
+  "pdf_sha256": "abc015d94d9abac8ba217af61f565afce68df93907ed4e093786ef82a13f185f",
+  "page_count": 2,
+  "analysis_case_number": "113-3020",
+  "analysis_case_numbers": [
+    "113-3020"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

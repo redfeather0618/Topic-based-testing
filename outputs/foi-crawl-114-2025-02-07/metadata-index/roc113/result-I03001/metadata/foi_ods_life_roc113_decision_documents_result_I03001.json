@@ -1,0 +1,4232 @@
+{
+  "schema_version": "1.0",
+  "parser_version": "foi_ods_life_dual_category_v3",
+  "source": {
+    "name": "Financial Ombudsman Institution ODS",
+    "system_url": "https://ods.foi.org.tw/",
+    "help_url": "https://ods.foi.org.tw/help.aspx"
+  },
+  "site_profile": {
+    "observed_at": "2026-11-22T12:31:27.658001+00:00",
+    "entry_url": "https://ods.foi.org.tw/",
+    "help_url": "https://ods.foi.org.tw/help.aspx",
+    "form_method": "POST",
+    "form_action": "https://ods.foi.org.tw/",
+    "server_state_fields": [
+      "Foi$cph_content$HFRecordCount",
+      "Foi$cph_content$HFrecCurrentPage",
+      "Foi$cph_content$HFrecPageCount",
+      "Foi$cph_content$hResName",
+      "Foi$cph_content$hSort",
+      "__EVENTARGUMENT",
+      "__EVENTTARGET",
+      "__LASTFOCUS",
+      "__VIEWSTATE",
+      "__VIEWSTATEGENERATOR"
+    ],
+    "visible_result_limit": 100,
+    "update_notice": "資料更新日期：民國115年10月9日",
+    "coverage_and_use_notice": "本查詢系統目前提供之資料開放範圍，包含101年至115年第2季間評議委員會所作成(或覆核) 之評議（不受理）決定書，未來並將定期更新資料開放範圍提供查詢。 為符合個人資料保護規範，本系統提供查詢之資料，均已將個人資料遮隱。 本資料僅供參考，如與評議(不受理)決定書原本不符，以評議(不受理)決定書原本為準。 本查詢系統所提供之評議決定書或不受理決定書皆為評議中心版權所有，且受中華民國著作權法令及國際著作權公約的保障。查詢結果僅供研究或參考之用，不得另作其他商業用途。 除非事先經過本中心以正式書面授權同意，否則禁止對本查詢系統所提供之資料以任何形式轉載、傳輸、傳播、散布、展示、出版、再製或利用評議中心內容的局部、全部的內容及其他方式對外公佈其內容或為其他足以侵害本中心權益之行為。 如對本系統有任何使用上的問題或功能建議，歡迎使用「聯絡我們」線上來信。",
+    "robots": {
+      "url": "https://ods.foi.org.tw/robots.txt",
+      "http_status": 404,
+      "status": "not_published",
+      "allowed": null
+    }
+  },
+  "preflight": {
+    "audited_at": "2026-11-22T20:31:26.873037+08:00",
+    "requested_scope": {
+      "roc_year": 113,
+      "date_from": "2024-01-01",
+      "date_to": "2024-12-31",
+      "decision_category_values": [
+        "I03"
+      ],
+      "industry_value": "I01",
+      "subcategory_value": "001"
+    },
+    "has_overlap": false,
+    "overlapping_collection_count": 0,
+    "known_unique_record_count": 0,
+    "valid_existing_pdf_count": 0,
+    "missing_or_invalid_pdf_count": 0,
+    "overlaps": [],
+    "overlap_policy": "missing-only",
+    "selected_action": "missing-only"
+  },
+  "scope": {
+    "purpose": "Local, non-commercial research dataset for insurance dispute analysis.",
+    "included": [
+      "ROC 113 records within the requested decision-date range",
+      "insurance industry / life insurance",
+      "評議決定書"
+    ],
+    "excluded": [
+      "Other industries and insurance subcategories",
+      "Public republication of copyrighted full documents",
+      "Records not yet published by the source site"
+    ],
+    "completeness_rule": "Every terminal batch must be at or below the 100-record source limit; raw parsed counts must reconcile with source-reported leaf counts; all required fields and requested PDFs must validate.",
+    "deduplication_key": {
+      "primary": "source.download_article (also stored as record_id)",
+      "fallback": "decision_category.value + case_number + source.pdf_url"
+    }
+  },
+  "query": {
+    "roc_year": 113,
+    "date_format": "ROC_SPLIT_FIELDS",
+    "date_range": {
+      "date_from": {
+        "roc_year": 113,
+        "month": 1,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 12,
+        "day": 31
+      }
+    },
+    "decision_categories": [
+      {
+        "value": "I03",
+        "label": "評議決定書"
+      }
+    ],
+    "decision_result": {
+      "value": "I03001",
+      "label": "申請人主張有理由"
+    },
+    "industry": {
+      "value": "I01",
+      "label": "保險業"
+    },
+    "industry_subcategory": {
+      "parent_value": "I01",
+      "parent_label": "保險業",
+      "value": "001",
+      "label": "人壽保險"
+    },
+    "live_dispute_type_options": {
+      "I03": [
+        {
+          "value": "00009",
+          "label": "手術認定"
+        },
+        {
+          "value": "00015",
+          "label": "失能或豁免保費體況認定"
+        },
+        {
+          "value": "00016",
+          "label": "必要性醫療"
+        },
+        {
+          "value": "00017",
+          "label": "未收到保單或收據"
+        },
+        {
+          "value": "00018",
+          "label": "未到期保費之返還"
+        },
+        {
+          "value": "00019",
+          "label": "未經法定代理人同意"
+        },
+        {
+          "value": "00020",
+          "label": "未經被保險人同意"
+        },
+        {
+          "value": "00021",
+          "label": "未遵循服務規範"
+        },
+        {
+          "value": "00027",
+          "label": "因果關係認定"
+        },
+        {
+          "value": "00029",
+          "label": "年金/滿期金給付"
+        },
+        {
+          "value": "00032",
+          "label": "投保時已患疾病或在妊娠中"
+        },
+        {
+          "value": "00034",
+          "label": "事故發生原因認定"
+        },
+        {
+          "value": "00036",
+          "label": "其他"
+        },
+        {
+          "value": "00048",
+          "label": "承保範圍"
+        },
+        {
+          "value": "00050",
+          "label": "拒保或加費承保爭議"
+        },
+        {
+          "value": "00059",
+          "label": "保單紅利"
+        },
+        {
+          "value": "00060",
+          "label": "保單借款"
+        },
+        {
+          "value": "00062",
+          "label": "保費之交付"
+        },
+        {
+          "value": "00063",
+          "label": "保費自動墊繳"
+        },
+        {
+          "value": "00072",
+          "label": "契約效力爭議"
+        },
+        {
+          "value": "00073",
+          "label": "契約撤銷"
+        },
+        {
+          "value": "00074",
+          "label": "契約轉換"
+        },
+        {
+          "value": "00075",
+          "label": "契約變更"
+        },
+        {
+          "value": "00077",
+          "label": "要保人/被保險人非親簽"
+        },
+        {
+          "value": "00078",
+          "label": "要保人或受益人變更"
+        },
+        {
+          "value": "00079",
+          "label": "要保人非親簽"
+        },
+        {
+          "value": "00080",
+          "label": "挪用保費"
+        },
+        {
+          "value": "00081",
+          "label": "時效爭議"
+        },
+        {
+          "value": "00087",
+          "label": "除外責任"
+        },
+        {
+          "value": "00088",
+          "label": "停效復效爭議"
+        },
+        {
+          "value": "00089",
+          "label": "停效期間事故認定"
+        },
+        {
+          "value": "00093",
+          "label": "條款解釋爭議"
+        },
+        {
+          "value": "00095",
+          "label": "理賠金額認定"
+        },
+        {
+          "value": "00099",
+          "label": "通知義務(含危險增加或減少)"
+        },
+        {
+          "value": "00102",
+          "label": "失能等級認定"
+        },
+        {
+          "value": "00104",
+          "label": "等待期間發生或確診之疾病認定"
+        },
+        {
+          "value": "00106",
+          "label": "費率爭議"
+        },
+        {
+          "value": "00112",
+          "label": "業務招攬爭議"
+        },
+        {
+          "value": "00113",
+          "label": "解約爭議"
+        },
+        {
+          "value": "00117",
+          "label": "違反告知義務"
+        },
+        {
+          "value": "00128",
+          "label": "違反適合度爭議"
+        },
+        {
+          "value": "00130",
+          "label": "複保險"
+        },
+        {
+          "value": "00134",
+          "label": "遲延給付"
+        },
+        {
+          "value": "00136",
+          "label": "癌症或其併發症認定"
+        },
+        {
+          "value": "00138",
+          "label": "醫療單據認定"
+        },
+        {
+          "value": "00140",
+          "label": "續保爭議"
+        },
+        {
+          "value": "00142",
+          "label": "投資表現"
+        }
+      ]
+    }
+  },
+  "storage": {
+    "metadata_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\metadata\\foi_ods_life_roc113_decision_documents_result_I03001.json",
+    "checkpoint_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\metadata\\foi_ods_life_roc113_decision_documents_result_I03001.checkpoint.json",
+    "validation_report_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\metadata\\foi_ods_life_roc113_decision_documents_result_I03001.validation.json",
+    "pdf_root": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs",
+    "pdf_layout": "roc{year}/{decision_category.label}/{sanitized_dispute_type.label}/{case_number}[--{record_id}][--{sha256}].pdf",
+    "pdf_download_requested": false
+  },
+  "records": [
+    {
+      "record_id": "1120031157",
+      "case_number": "112年評字第001280號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.01.12",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00021",
+        "label": "未遵循服務規範"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120031157",
+        "download_article": "1120031157"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-01-01|2024-01-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 31
+        },
+        "date_from_label": "113/1/1",
+        "date_to_label": "113/1/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\未遵循服務規範\\112年評字第001280號--1120031157.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:30.323352+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1121103240",
+      "case_number": "112年評字第003499號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.01.12",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00078",
+        "label": "要保人或受益人變更"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1121103240",
+        "download_article": "1121103240"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-01-01|2024-01-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 31
+        },
+        "date_from_label": "113/1/1",
+        "date_to_label": "113/1/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\要保人或受益人變更\\112年評字第003499號--1121103240.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:30.323352+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120060623",
+      "case_number": "112年評字第003632號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.01.12",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00016",
+        "label": "必要性醫療"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120060623",
+        "download_article": "1120060623"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-01-01|2024-01-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 31
+        },
+        "date_from_label": "113/1/1",
+        "date_to_label": "113/1/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\必要性醫療\\112年評字第003632號--1120060623.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:30.323352+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120016702",
+      "case_number": "112年評字第000648號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.01.25",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00078",
+        "label": "要保人或受益人變更"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120016702",
+        "download_article": "1120016702"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-01-01|2024-01-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 31
+        },
+        "date_from_label": "113/1/1",
+        "date_to_label": "113/1/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\要保人或受益人變更\\112年評字第000648號--1120016702.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:30.323352+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1121102923",
+      "case_number": "112年評字第003319號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.01.25",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00034",
+        "label": "事故發生原因認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1121102923",
+        "download_article": "1121102923"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-01-01|2024-01-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 31
+        },
+        "date_from_label": "113/1/1",
+        "date_to_label": "113/1/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\事故發生原因認定\\112年評字第003319號--1121102923.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:30.323352+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120052997",
+      "case_number": "112年評字第002392號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.02.23",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00015",
+        "label": "失能或豁免保費體況認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120052997",
+        "download_article": "1120052997"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-02-01|2024-02-29|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 29
+        },
+        "date_from_label": "113/2/1",
+        "date_to_label": "113/2/29",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\失能或豁免保費體況認定\\112年評字第002392號--1120052997.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:31.489750+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120060226",
+      "case_number": "112年評字第003551號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.02.23",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00095",
+        "label": "理賠金額認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120060226",
+        "download_article": "1120060226"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-02-01|2024-02-29|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 29
+        },
+        "date_from_label": "113/2/1",
+        "date_to_label": "113/2/29",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\理賠金額認定\\112年評字第003551號--1120060226.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:31.489750+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120062686",
+      "case_number": "112年評字第004040號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.02.23",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00095",
+        "label": "理賠金額認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120062686",
+        "download_article": "1120062686"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-02-01|2024-02-29|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 29
+        },
+        "date_from_label": "113/2/1",
+        "date_to_label": "113/2/29",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\理賠金額認定\\112年評字第004040號--1120062686.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:31.489750+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120063128",
+      "case_number": "112年評字第004129號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.02.23",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120063128",
+        "download_article": "1120063128"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-02-01|2024-02-29|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 29
+        },
+        "date_from_label": "113/2/1",
+        "date_to_label": "113/2/29",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\112年評字第004129號--1120063128.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:31.489750+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1121102559",
+      "case_number": "112年評字第003168號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.03.08",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00048",
+        "label": "承保範圍"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1121102559",
+        "download_article": "1121102559"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-03-01|2024-03-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 31
+        },
+        "date_from_label": "113/3/1",
+        "date_to_label": "113/3/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\承保範圍\\112年評字第003168號--1121102559.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:32.652363+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120058752",
+      "case_number": "112年評字第003263號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.03.08",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120058752",
+        "download_article": "1120058752"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-03-01|2024-03-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 31
+        },
+        "date_from_label": "113/3/1",
+        "date_to_label": "113/3/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\112年評字第003263號--1120058752.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:32.652363+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1121101516",
+      "case_number": "112年評字第002708號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.03.22",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00048",
+        "label": "承保範圍"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1121101516",
+        "download_article": "1121101516"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-03-01|2024-03-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 31
+        },
+        "date_from_label": "113/3/1",
+        "date_to_label": "113/3/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\承保範圍\\112年評字第002708號--1121101516.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:32.652363+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120063641",
+      "case_number": "112年評字第004242號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.03.22",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00095",
+        "label": "理賠金額認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120063641",
+        "download_article": "1120063641"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-03-01|2024-03-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 31
+        },
+        "date_from_label": "113/3/1",
+        "date_to_label": "113/3/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\理賠金額認定\\112年評字第004242號--1120063641.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:32.652363+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120029154",
+      "case_number": "112年評字第001176號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.04.12",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00095",
+        "label": "理賠金額認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120029154",
+        "download_article": "1120029154"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-04-01|2024-04-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 4,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 4,
+          "day": 30
+        },
+        "date_from_label": "113/4/1",
+        "date_to_label": "113/4/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\理賠金額認定\\112年評字第001176號--1120029154.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:33.798008+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1120037701",
+      "case_number": "112年評字第001597號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.04.12",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00088",
+        "label": "停效復效爭議"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120037701",
+        "download_article": "1120037701"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-04-01|2024-04-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 4,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 4,
+          "day": 30
+        },
+        "date_from_label": "113/4/1",
+        "date_to_label": "113/4/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\停效復效爭議\\112年評字第001597號--1120037701.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:33.798008+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130000203",
+      "case_number": "113年評字第000071號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.05.10",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00088",
+        "label": "停效復效爭議"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130000203",
+        "download_article": "1130000203"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-05-01|2024-05-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 31
+        },
+        "date_from_label": "113/5/1",
+        "date_to_label": "113/5/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\停效復效爭議\\113年評字第000071號--1130000203.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:34.966886+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130001765",
+      "case_number": "113年評字第000432號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.05.10",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00016",
+        "label": "必要性醫療"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130001765",
+        "download_article": "1130001765"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-05-01|2024-05-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 31
+        },
+        "date_from_label": "113/5/1",
+        "date_to_label": "113/5/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第000432號--1130001765.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:34.966886+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130004948",
+      "case_number": "113年評字第001153號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.05.10",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00016",
+        "label": "必要性醫療"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130004948",
+        "download_article": "1130004948"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-05-01|2024-05-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 31
+        },
+        "date_from_label": "113/5/1",
+        "date_to_label": "113/5/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第001153號--1130004948.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:34.966886+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131101124",
+      "case_number": "113年評字第000643號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.05.24",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00095",
+        "label": "理賠金額認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131101124",
+        "download_article": "1131101124"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-05-01|2024-05-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 31
+        },
+        "date_from_label": "113/5/1",
+        "date_to_label": "113/5/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\理賠金額認定\\113年評字第000643號--1131101124.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:34.966886+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130003907",
+      "case_number": "113年評字第000958號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.05.24",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00134",
+        "label": "遲延給付"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130003907",
+        "download_article": "1130003907"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-05-01|2024-05-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 31
+        },
+        "date_from_label": "113/5/1",
+        "date_to_label": "113/5/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\遲延給付\\113年評字第000958號--1130003907.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:34.966886+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130001673",
+      "case_number": "113年評字第000412號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.06.14",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00113",
+        "label": "解約爭議"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130001673",
+        "download_article": "1130001673"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-06-01|2024-06-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 6,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 6,
+          "day": 30
+        },
+        "date_from_label": "113/6/1",
+        "date_to_label": "113/6/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\解約爭議\\113年評字第000412號--1130001673.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:36.125733+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130002891",
+      "case_number": "113年評字第000688號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.06.28",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00088",
+        "label": "停效復效爭議"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130002891",
+        "download_article": "1130002891"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-06-01|2024-06-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 6,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 6,
+          "day": 30
+        },
+        "date_from_label": "113/6/1",
+        "date_to_label": "113/6/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\停效復效爭議\\113年評字第000688號--1130002891.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:36.125733+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131102219",
+      "case_number": "113年評字第001217號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.06.28",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00088",
+        "label": "停效復效爭議"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131102219",
+        "download_article": "1131102219"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-06-01|2024-06-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 6,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 6,
+          "day": 30
+        },
+        "date_from_label": "113/6/1",
+        "date_to_label": "113/6/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\停效復效爭議\\113年評字第001217號--1131102219.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:36.125733+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130006334",
+      "case_number": "113年評字第001504號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.07.12",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00088",
+        "label": "停效復效爭議"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130006334",
+        "download_article": "1130006334"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-07-01|2024-07-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 7,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 7,
+          "day": 31
+        },
+        "date_from_label": "113/7/1",
+        "date_to_label": "113/7/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\停效復效爭議\\113年評字第001504號--1130006334.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:37.254062+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130006495",
+      "case_number": "113年評字第001548號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.07.12",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00117",
+        "label": "違反告知義務"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130006495",
+        "download_article": "1130006495"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-07-01|2024-07-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 7,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 7,
+          "day": 31
+        },
+        "date_from_label": "113/7/1",
+        "date_to_label": "113/7/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\違反告知義務\\113年評字第001548號--1130006495.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:37.254062+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130007122",
+      "case_number": "113年評字第001691號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.07.26",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130007122",
+        "download_article": "1130007122"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-07-01|2024-07-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 7,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 7,
+          "day": 31
+        },
+        "date_from_label": "113/7/1",
+        "date_to_label": "113/7/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\113年評字第001691號--1130007122.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:37.254062+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130007585",
+      "case_number": "113年評字第001845號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.08.23",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130007585",
+        "download_article": "1130007585"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-08-01|2024-08-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 8,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 8,
+          "day": 31
+        },
+        "date_from_label": "113/8/1",
+        "date_to_label": "113/8/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\113年評字第001845號--1130007585.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:38.416667+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130008417",
+      "case_number": "113年評字第002053號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.08.23",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00034",
+        "label": "事故發生原因認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130008417",
+        "download_article": "1130008417"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-08-01|2024-08-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 8,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 8,
+          "day": 31
+        },
+        "date_from_label": "113/8/1",
+        "date_to_label": "113/8/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\事故發生原因認定\\113年評字第002053號--1130008417.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:38.416667+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130010108",
+      "case_number": "113年評字第002548號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.09.13",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130010108",
+        "download_article": "1130010108"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-09-01|2024-09-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 30
+        },
+        "date_from_label": "113/9/1",
+        "date_to_label": "113/9/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\113年評字第002548號--1130010108.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:39.584790+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130010834",
+      "case_number": "113年評字第002740號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.09.13",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130010834",
+        "download_article": "1130010834"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-09-01|2024-09-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 30
+        },
+        "date_from_label": "113/9/1",
+        "date_to_label": "113/9/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\113年評字第002740號--1130010834.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:39.584790+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130011759",
+      "case_number": "113年評字第002964號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.09.13",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130011759",
+        "download_article": "1130011759"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-09-01|2024-09-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 30
+        },
+        "date_from_label": "113/9/1",
+        "date_to_label": "113/9/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\113年評字第002964號--1130011759.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:39.584790+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131105156",
+      "case_number": "113年評字第002873號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.09.27",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00034",
+        "label": "事故發生原因認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131105156",
+        "download_article": "1131105156"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-09-01|2024-09-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 30
+        },
+        "date_from_label": "113/9/1",
+        "date_to_label": "113/9/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\事故發生原因認定\\113年評字第002873號--1131105156.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:39.584790+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130013386",
+      "case_number": "113年評字第003372號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.09.27",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00087",
+        "label": "除外責任"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130013386",
+        "download_article": "1130013386"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-09-01|2024-09-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 30
+        },
+        "date_from_label": "113/9/1",
+        "date_to_label": "113/9/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\除外責任\\113年評字第003372號--1130013386.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:39.584790+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131106102",
+      "case_number": "113年評字第003450號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.10.11",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00015",
+        "label": "失能或豁免保費體況認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131106102",
+        "download_article": "1131106102"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-10-01|2024-10-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 31
+        },
+        "date_from_label": "113/10/1",
+        "date_to_label": "113/10/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\失能或豁免保費體況認定\\113年評字第003450號--1131106102.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:40.760532+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131105357",
+      "case_number": "113年評字第003003號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.10.25",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00102",
+        "label": "失能等級認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131105357",
+        "download_article": "1131105357"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-10-01|2024-10-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 31
+        },
+        "date_from_label": "113/10/1",
+        "date_to_label": "113/10/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\失能等級認定\\113年評字第003003號--1131105357.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:40.760532+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131105809",
+      "case_number": "113年評字第003288號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.10.25",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131105809",
+        "download_article": "1131105809"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-10-01|2024-10-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 31
+        },
+        "date_from_label": "113/10/1",
+        "date_to_label": "113/10/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\113年評字第003288號--1131105809.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:40.760532+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130013104",
+      "case_number": "113年評字第003314號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.10.25",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130013104",
+        "download_article": "1130013104"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-10-01|2024-10-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 31
+        },
+        "date_from_label": "113/10/1",
+        "date_to_label": "113/10/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\113年評字第003314號--1130013104.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:40.760532+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130014877",
+      "case_number": "113年評字第003701號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.10.25",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00015",
+        "label": "失能或豁免保費體況認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130014877",
+        "download_article": "1130014877"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-10-01|2024-10-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 31
+        },
+        "date_from_label": "113/10/1",
+        "date_to_label": "113/10/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\失能或豁免保費體況認定\\113年評字第003701號--1130014877.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:40.760532+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130015589",
+      "case_number": "113年評字第003878號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.11.08",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00016",
+        "label": "必要性醫療"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130015589",
+        "download_article": "1130015589"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-11-01|2024-11-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 11,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 11,
+          "day": 30
+        },
+        "date_from_label": "113/11/1",
+        "date_to_label": "113/11/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第003878號--1130015589.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:41.910196+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131106114",
+      "case_number": "113年評字第003466號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.11.22",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00036",
+        "label": "其他"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131106114",
+        "download_article": "1131106114"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-11-01|2024-11-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 11,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 11,
+          "day": 30
+        },
+        "date_from_label": "113/11/1",
+        "date_to_label": "113/11/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\其他\\113年評字第003466號--1131106114.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:41.910196+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131106843",
+      "case_number": "113年評字第003798號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.11.22",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00015",
+        "label": "失能或豁免保費體況認定"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131106843",
+        "download_article": "1131106843"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-11-01|2024-11-30|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 11,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 11,
+          "day": 30
+        },
+        "date_from_label": "113/11/1",
+        "date_to_label": "113/11/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\失能或豁免保費體況認定\\113年評字第003798號--1131106843.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:41.910196+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130015952",
+      "case_number": "113年評字第003943號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.12.13",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00117",
+        "label": "違反告知義務"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130015952",
+        "download_article": "1130015952"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-12-01|2024-12-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 31
+        },
+        "date_from_label": "113/12/1",
+        "date_to_label": "113/12/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\違反告知義務\\113年評字第003943號--1130015952.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:43.098002+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130018023",
+      "case_number": "113年評字第004433號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.12.13",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00016",
+        "label": "必要性醫療"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130018023",
+        "download_article": "1130018023"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-12-01|2024-12-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 31
+        },
+        "date_from_label": "113/12/1",
+        "date_to_label": "113/12/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第004433號--1130018023.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:43.098002+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1131107735",
+      "case_number": "113年評字第004295號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.12.27",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00032",
+        "label": "投保時已患疾病或在妊娠中"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131107735",
+        "download_article": "1131107735"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-12-01|2024-12-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 31
+        },
+        "date_from_label": "113/12/1",
+        "date_to_label": "113/12/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\投保時已患疾病或在妊娠中\\113年評字第004295號--1131107735.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:43.098002+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    },
+    {
+      "record_id": "1130019090",
+      "case_number": "113年評字第004651號",
+      "decision_category": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "decision_date": "113.12.27",
+      "industry": {
+        "value": "I01",
+        "label": "保險業"
+      },
+      "industry_subcategory": {
+        "parent_value": "I01",
+        "parent_label": "保險業",
+        "value": "001",
+        "label": "人壽保險"
+      },
+      "dispute_type": {
+        "value": "00117",
+        "label": "違反告知義務"
+      },
+      "source": {
+        "result_url": "https://ods.foi.org.tw/",
+        "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130019090",
+        "download_article": "1130019090"
+      },
+      "result_row": {
+        "row_index": null,
+        "keyword_context": null
+      },
+      "crawl_batch": {
+        "batch_key": "I03|2024-12-01|2024-12-31|0|I03001",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 31
+        },
+        "date_from_label": "113/12/1",
+        "date_to_label": "113/12/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03001",
+          "label": "申請人主張有理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query"
+      },
+      "local_files": {
+        "pdf_path": null,
+        "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03001\\pdfs\\roc113\\評議決定書\\違反告知義務\\113年評字第004651號--1130019090.pdf"
+      },
+      "crawl": {
+        "crawled_at": "2026-11-22T12:31:43.098002+00:00",
+        "status": "metadata_ok",
+        "error": null,
+        "parser_version": "foi_ods_life_dual_category_v3"
+      }
+    }
+  ],
+  "batches": [
+    {
+      "batch_key": "I03|2024-01-01|2024-01-31|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 1,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 1,
+        "day": 31
+      },
+      "date_from_label": "113/1/1",
+      "date_to_label": "113/1/31",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 5,
+      "page_count_reported": 1,
+      "records_created": 5,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-02-01|2024-02-29|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 2,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 2,
+        "day": 29
+      },
+      "date_from_label": "113/2/1",
+      "date_to_label": "113/2/29",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 4,
+      "page_count_reported": 1,
+      "records_created": 4,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-03-01|2024-03-31|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 3,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 3,
+        "day": 31
+      },
+      "date_from_label": "113/3/1",
+      "date_to_label": "113/3/31",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 4,
+      "page_count_reported": 1,
+      "records_created": 4,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-04-01|2024-04-30|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 4,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 4,
+        "day": 30
+      },
+      "date_from_label": "113/4/1",
+      "date_to_label": "113/4/30",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 2,
+      "page_count_reported": 1,
+      "records_created": 2,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-05-01|2024-05-31|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 5,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 5,
+        "day": 31
+      },
+      "date_from_label": "113/5/1",
+      "date_to_label": "113/5/31",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 5,
+      "page_count_reported": 1,
+      "records_created": 5,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-06-01|2024-06-30|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 6,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 6,
+        "day": 30
+      },
+      "date_from_label": "113/6/1",
+      "date_to_label": "113/6/30",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 3,
+      "page_count_reported": 1,
+      "records_created": 3,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-07-01|2024-07-31|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 7,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 7,
+        "day": 31
+      },
+      "date_from_label": "113/7/1",
+      "date_to_label": "113/7/31",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 3,
+      "page_count_reported": 1,
+      "records_created": 3,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-08-01|2024-08-31|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 8,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 8,
+        "day": 31
+      },
+      "date_from_label": "113/8/1",
+      "date_to_label": "113/8/31",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 2,
+      "page_count_reported": 1,
+      "records_created": 2,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-09-01|2024-09-30|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 9,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 9,
+        "day": 30
+      },
+      "date_from_label": "113/9/1",
+      "date_to_label": "113/9/30",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 5,
+      "page_count_reported": 1,
+      "records_created": 5,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-10-01|2024-10-31|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 10,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 10,
+        "day": 31
+      },
+      "date_from_label": "113/10/1",
+      "date_to_label": "113/10/31",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 5,
+      "page_count_reported": 1,
+      "records_created": 5,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-11-01|2024-11-30|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 11,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 11,
+        "day": 30
+      },
+      "date_from_label": "113/11/1",
+      "date_to_label": "113/11/30",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 3,
+      "page_count_reported": 1,
+      "records_created": 3,
+      "from_checkpoint": false
+    },
+    {
+      "batch_key": "I03|2024-12-01|2024-12-31|0|I03001",
+      "roc_year": 113,
+      "date_format": "ROC_SPLIT_FIELDS",
+      "date_from": {
+        "roc_year": 113,
+        "month": 12,
+        "day": 1
+      },
+      "date_to": {
+        "roc_year": 113,
+        "month": 12,
+        "day": 31
+      },
+      "date_from_label": "113/12/1",
+      "date_to_label": "113/12/31",
+      "decision_category_filter": {
+        "value": "I03",
+        "label": "評議決定書"
+      },
+      "decision_result_filter": {
+        "value": "I03001",
+        "label": "申請人主張有理由"
+      },
+      "dispute_type_filter": {
+        "value": null,
+        "label": null
+      },
+      "split_reason": "month_query",
+      "status": "ok",
+      "message": null,
+      "visible_limit": 100,
+      "result_count_reported": 4,
+      "page_count_reported": 1,
+      "records_created": 4,
+      "from_checkpoint": false
+    }
+  ],
+  "validation": {
+    "validated_at": "2026-11-22T12:31:43.101393+00:00",
+    "raw_record_count": 45,
+    "unique_record_count": 45,
+    "duplicate_record_count": 0,
+    "expected_records_from_leaf_batches": 45,
+    "metadata_errors": [],
+    "pdf_errors": [],
+    "complete": true,
+    "sample_documents": [
+      {
+        "record_id": "1120031157",
+        "case_number": "112年評字第001280號",
+        "decision_category": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "source_pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120031157",
+        "local_pdf_path": null,
+        "pdf_magic_valid": false,
+        "bytes": null,
+        "sha256": null
+      },
+      {
+        "record_id": "1131102219",
+        "case_number": "113年評字第001217號",
+        "decision_category": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "source_pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131102219",
+        "local_pdf_path": null,
+        "pdf_magic_valid": false,
+        "bytes": null,
+        "sha256": null
+      },
+      {
+        "record_id": "1130019090",
+        "case_number": "113年評字第004651號",
+        "decision_category": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "source_pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130019090",
+        "local_pdf_path": null,
+        "pdf_magic_valid": false,
+        "bytes": null,
+        "sha256": null
+      }
+    ],
+    "scope_status": "complete_for_currently_published_source_range"
+  }
+}

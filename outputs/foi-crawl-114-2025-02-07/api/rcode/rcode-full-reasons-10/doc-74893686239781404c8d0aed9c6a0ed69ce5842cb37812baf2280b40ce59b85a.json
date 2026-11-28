@@ -1,0 +1,64 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01",
+    "R02",
+    "R06"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 215,
+      "end": 570,
+      "quote": "一、 按「金融消費者申請評議，應填具申請書，載明當事人名稱及基本資料、\n請求標的、事實、理由、相關文件或資料及申訴未獲妥適處理之情形。金\n融消費者申請評議有下列各款情形之一者，爭議處理機構應決定不受理，\n並以書面通知金融消費者及金融服務業。但其情形可以補正者，爭議處理\n機構應通知金融消費者於合理期限內補正：一、申請不合程式。二、非屬\n金融消費爭議。…六、當事人不適格。…」、「本法所稱金融消費爭議，指\n金融消費者與金融服務業間因商品或服務所生之民事爭議。」金融消費者\n保護法第24條第1項、第2項第1款、第2款、第6款及第5條分別定\n有明文。準此，向本中心申請評議之案件如有申請不合程式之情形者，經\n本中心通知補正，申請人未於合理期限內補正，或所爭執者非屬金融消費\n爭議，本中心應即為不受理之決定，合先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01",
+        "R02",
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 631,
+      "end": 682,
+      "quote": "故本件評議申請有金融消費者保護法第24 條第 2 項第 1 款申請不\n合程式之情事，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 3,
+      "start": 92,
+      "end": 160,
+      "quote": "故本件評議申請有金融消費者保護法第 24\n條第 2 項第 2 款及第 6 款，非屬金融消費爭議及當事人不適格等情，本\n中心亦應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02",
+        "R06"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-729"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-74893686239781404c8d0aed9c6a0ed69ce5842cb37812baf2280b40ce59b85a",
+  "pdf_sha256": "74893686239781404c8d0aed9c6a0ed69ce5842cb37812baf2280b40ce59b85a",
+  "page_count": 3,
+  "analysis_case_number": "113-729",
+  "analysis_case_numbers": [
+    "113-729"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

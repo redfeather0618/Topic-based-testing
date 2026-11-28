@@ -1,0 +1,59 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R03"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 194,
+      "end": 499,
+      "quote": "一、 按「金融消費者就金融消費爭議事件應先向金融服務業提出申\n訴，金融服務業應於收受申訴之日起三十日內為適當之處理，並\n將處理結果回覆提出申訴之金融消費者；金融消費者不接受處理\n結果者或金融服務業逾上述期限不為處理者，金融消費者得於收\n受處理結果或期限屆滿之日起六十日內，向爭議處理機構申請評\n議；…」 、 「金融消費者申請評議有下列各款情形之一者，爭議處\n理機構應決定不受理，並以書面通知金融消費者及金融服務業。\n但其情形可以補正者，爭議處理機構應通知金融消費者於合理期\n限內補正：…三、未先向金融服務業申訴。…」分別為金融消費\n者保護法（下稱金保法）第13 條第2 項、第24 條第2 項第3 款\n所明定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R03"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 112,
+      "end": 178,
+      "quote": "職此，本件申請人提起本件評議申請時，核有金\n保法第 24 條第 2 項第 3 款「未先向金融服務業申訴」之情事，\n本中心應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R03"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 180,
+      "end": 269,
+      "quote": "四、 據上論結，本件評議申請因未申訴先行，核屬金融消費者保護法\n第 24 條第 2 項第 3 款所定之情形，應不予受理，爰依金融消費\n者保護法第24 條第2 項規定，決定如主文。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R03"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-3479"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-9878a5be9c90ddcb82f817145ce3cf2b3e8cbccf85cfd6c1b7ddb0279905e316",
+  "pdf_sha256": "9878a5be9c90ddcb82f817145ce3cf2b3e8cbccf85cfd6c1b7ddb0279905e316",
+  "page_count": 2,
+  "analysis_case_number": "113-3479",
+  "analysis_case_numbers": [
+    "113-3479"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

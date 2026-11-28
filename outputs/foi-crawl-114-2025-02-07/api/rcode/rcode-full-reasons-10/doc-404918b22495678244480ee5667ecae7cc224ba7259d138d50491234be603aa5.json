@@ -1,0 +1,59 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R05"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 195,
+      "end": 431,
+      "quote": "一、 按「金融消費者就金融消費爭議事件應先向金融服務業提出申訴，\n金融服務業應於收受申訴之日起三十日內為適當之處理，並將處\n理結果回覆提出申訴之金融消費者；金融消費者不接受處理結果\n者或金融服務業逾上述期限不為處理者，金融消費者得於收受處\n理結果或期限屆滿之日起六十日內，向爭議處理機構申請評\n議…」、「金融消費者申請評議有下列各款情形之一者，爭議處理\n機構應決定不受理……：五、申請已逾法定期限。」 ，金融消費\n者保護法第13條第2 項、第24條第2項第5 款定有明文。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R05"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 648,
+      "end": 783,
+      "quote": "然申請人誤向金融監督管理委員會保險局提出評議申請\n書，據該管機關轉送，於115年1 月16日始送達到本中心，斯\n時本件評議申請即已逾金融消費者保護法第13條第2項所定60\n日內申請評議之法定期間，依據同法第24條第2項第5款，因\n其情形無法補正，本中心應為不受理之決定。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R05"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 785,
+      "end": 833,
+      "quote": "六、 據上論結，本件評議申請不受理，依金融消費者保護法第24條\n第2 項第5 款規定決定如主文。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R05"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-268"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-404918b22495678244480ee5667ecae7cc224ba7259d138d50491234be603aa5",
+  "pdf_sha256": "404918b22495678244480ee5667ecae7cc224ba7259d138d50491234be603aa5",
+  "page_count": 3,
+  "analysis_case_number": "115-268",
+  "analysis_case_numbers": [
+    "115-268"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

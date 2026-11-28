@@ -1,0 +1,72 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01",
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 197,
+      "end": 560,
+      "quote": "一、 按 「本法所稱金融消費爭議，指金融消費者與金融服務業間因商品或服務\n所生之民事爭議。」 、 「金融消費者申請評議，應填具申請書，載明當事人\n名稱及基本資料、請求標的、事實、理由、相關文件或資料及申訴未獲妥\n適處理之情形。金融消費者申請評議有下列各款情形之一者，爭議處理機\n構應決定不受理，並以書面通知金融消費者及金融服務業。但其情形可以\n補正者，爭議處理機構應通知金融消費者於合理期限內補正：一、申請不\n合程式。二、非屬金融消費爭議。」金融消費者保護法第5條、第24條\n第1項、第2項第1、2款分別定有明文。準此，向本中心申請評議之案\n件如有申請不合程式之情形者，經本中心通知申請人於合理期限內補正\n而未補正，本中心應即為不受理之決定；且若申請評議之案件非屬金融消\n費爭議，因其情形無從補正，本中心亦應即為不受理之決定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01",
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 657,
+      "end": 746,
+      "quote": "職故，難認申請人此部分之請求已屬適\n於強制執行之請求，及已為具體、明確、特定之請求標的，故依金融消費\n者保護法第24條第2項第 1款之規定，申請人此部分之請求本中心應不\n予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 959,
+      "end": 1035,
+      "quote": "從而，申請人此部分之請求，難認屬因金融\n商品或服務所生之金融消費爭議，依據金融消費者保護法第5 條及第 24\n條第2項第2款之規定，本中心亦應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 1037,
+      "end": 1106,
+      "quote": "五、 綜上所述，本件評議之申請不合程式且非屬金融消費爭議，核屬金融消費\n者保護法第24條第2項第1、2款所定之情形，本中心依法應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01",
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-3689"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-7356f24c9a083306f42340b61adbcc9bb7d3d76b5e11aaf28903df7099c448be",
+  "pdf_sha256": "7356f24c9a083306f42340b61adbcc9bb7d3d76b5e11aaf28903df7099c448be",
+  "page_count": 3,
+  "analysis_case_number": "113-3689",
+  "analysis_case_numbers": [
+    "113-3689"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

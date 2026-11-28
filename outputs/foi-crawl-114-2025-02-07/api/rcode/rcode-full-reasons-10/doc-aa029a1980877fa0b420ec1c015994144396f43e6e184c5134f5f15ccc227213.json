@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 186,
+      "end": 463,
+      "quote": "一、 按 「金融消費者申請評議， 應填具申請書 ，載明當事人名稱及基本資料 、\n請求標的 、 事實 、 理由 、 相關文件或資料及申訴未獲妥適處理之情形 。 」 、\n「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：一、申請不合\n程式。…」金融消費者保護法第24條第1 項、第2 項第1 款分別定有\n明文。準此，向本中心申請評議之案件如有申請不合程式之情事，經本\n中心通知補正，申請人未於合理期限內補正，本中心應為不受理之決\n定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 44,
+      "end": 289,
+      "quote": "本中心曾於 115 年 4 月 24 日以○○○字第○○○442 號書函通知申請\n人再行提供有申請人簽名之評議申請書、身分證正反面影本及與本件\n評議相關之證據資料，該函文已於115 年4 月28日送達申請人，此有\n中華郵政國內掛號查詢單附卷可稽，後申請人再行提供補件資料 （本中\n心於 115 年 5 月 11 日收文） ，惟仍未提供有申請人簽名之評議申請書\n及身分證正反面影本等資料，職故，本件申請核有金融消費者保護法第\n24 條第2 項第1 款「申請不合程式」之情事，本中心應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-1645"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-aa029a1980877fa0b420ec1c015994144396f43e6e184c5134f5f15ccc227213",
+  "pdf_sha256": "aa029a1980877fa0b420ec1c015994144396f43e6e184c5134f5f15ccc227213",
+  "page_count": 2,
+  "analysis_case_number": "115-1645",
+  "analysis_case_numbers": [
+    "115-1645"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

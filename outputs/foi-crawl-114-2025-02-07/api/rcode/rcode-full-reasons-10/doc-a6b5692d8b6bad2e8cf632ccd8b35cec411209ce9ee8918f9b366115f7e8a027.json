@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 364,
+      "end": 396,
+      "quote": "…\n金融消費者保護法第24條第1項、第2項第 1款分別定有明文。",
+      "role": "unresolved_later_citation",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 693,
+      "end": 740,
+      "quote": "故本件評議申請\n有金融消費者保護法第24條第2項第1款申請不合程式之情事，本中心\n應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-4175"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-a6b5692d8b6bad2e8cf632ccd8b35cec411209ce9ee8918f9b366115f7e8a027",
+  "pdf_sha256": "a6b5692d8b6bad2e8cf632ccd8b35cec411209ce9ee8918f9b366115f7e8a027",
+  "page_count": 3,
+  "analysis_case_number": "113-4175",
+  "analysis_case_numbers": [
+    "113-4175"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

@@ -1,0 +1,62 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01",
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 193,
+      "end": 504,
+      "quote": "一、 按「金融消費者申請評議，應填具申請書，載明當事人名稱及基本資\n料、請求標的、事實、理由、相關文件或資料及申訴未獲妥適處理之\n情形。」、「金融消費者申請評議有下列各款情形之一者，爭議處理機\n構應決 定不受理，並以書面通知金融消費者及金融服務業。一、申請\n不合程式。二、非屬金融消費爭議。…」金融消費者保護法(以下簡稱\n金保法) 第 24 條第 1 項、第 2 項第 1 款及第 2 款分別定有明文。又\n金保法第 5 條規定:「本法所稱金融消費爭議，指金融消費者與金融\n服務業間因商品或服務所生之民事爭議。」故向本中心申請評議之案\n件為非屬金融消費爭議或申請人主張請求賠償之人非屬金融服務業，\n本中心應即為不受理之決定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01",
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 828,
+      "end": 888,
+      "quote": "惟申請人逾期仍未補正相關資料，是揆諸\n前揭規定，核有金保法第24條第2項第1款「申請不合程式」之情，本\n中心應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 3,
+      "start": 31,
+      "end": 106,
+      "quote": "是以，揆諸前揭規定，本件評議申請核\n有金融消費者保護法第24條第2項第1款「申請不合程式」及第2款所定\n「非屬金融消費爭議」之事由，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01",
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-3513"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-0d7d73f04e895534809c00633ba758472af0aa5c2188cbde794e9bfcc93e3eb1",
+  "pdf_sha256": "0d7d73f04e895534809c00633ba758472af0aa5c2188cbde794e9bfcc93e3eb1",
+  "page_count": 3,
+  "analysis_case_number": "113-3513",
+  "analysis_case_numbers": [
+    "113-3513"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

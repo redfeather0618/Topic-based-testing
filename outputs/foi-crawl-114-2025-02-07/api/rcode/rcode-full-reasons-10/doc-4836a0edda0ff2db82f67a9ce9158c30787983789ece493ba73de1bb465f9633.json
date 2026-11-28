@@ -1,0 +1,63 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01",
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 189,
+      "end": 457,
+      "quote": "一、 按「本法所稱金融消費爭議，指金融消費者與金融服務業間因商品或服\n務所生之民事爭議。」、「金融消費者申請評議，應填具申請書，載明當\n事人名稱及基本資料、請求標的、事實、理由、相關文件或資料及申訴\n未獲妥適處理之情形。」、「金融消費者申請評議有下列各款情形之一\n者，爭議處理機構應決定不受理，並以書面通知金融消費者及金融服務\n業。但其情形可以補正者，爭議處理機構應通知金融消費者於合理期限\n內補正：一、申請不合程式。二、非屬金融消費爭議。…」金融消費者\n保護法(下稱金保法)第5條、第24條第1項、第2項第1款及第2款分別定\n有明文。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01",
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 784,
+      "end": 995,
+      "quote": "相對人以申請人投保系爭附約前經\n診斷罹患「肝炎、氣喘、高血壓、焦慮症、憂鬱情緒障礙」等病症接受\n診療未據實告知，因而評估系爭附約需加費40％，且就系爭附約需辦理\n氣喘所致醫療之除外，經相對人於114年9月26日照會申請人，然申請人\n並未回覆該除外聲明書予相對人，是以，既本件申請人尚未發生因氣喘\n所致之保險事故，難謂申請人與相對人間已生金融消費爭議，且細究申\n請人補正之內容，亦難認申請人之請求標的屬明確一定、具體合法及適",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01",
+        "R02"
+      ]
+    },
+    {
+      "page": 3,
+      "start": 0,
+      "end": 74,
+      "quote": "3 \n \n於強制執行，揆諸前揭規定，申請人本件評議申請有金保法第24條第2\n項第1款、第2款申請不合程式、非屬金融消費爭議之情事，依法應不予\n受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01",
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "114-5382"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-4836a0edda0ff2db82f67a9ce9158c30787983789ece493ba73de1bb465f9633",
+  "pdf_sha256": "4836a0edda0ff2db82f67a9ce9158c30787983789ece493ba73de1bb465f9633",
+  "page_count": 3,
+  "analysis_case_number": "114-5382",
+  "analysis_case_numbers": [
+    "114-5382"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

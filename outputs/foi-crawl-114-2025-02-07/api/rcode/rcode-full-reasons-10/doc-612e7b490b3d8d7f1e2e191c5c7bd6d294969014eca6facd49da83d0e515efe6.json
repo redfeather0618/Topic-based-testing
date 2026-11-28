@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R06"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 216,
+      "end": 481,
+      "quote": "一、 按 「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：六、當事人不\n適格。」金融消費者保護法第24條第2項第 6款分別定有明文。至於\n所謂當事人適格，則指就特定法律關係，得以當事人之地位實施評議之\n「資格」 。判斷當事人是否適格，應就該具體之評議案件，依當事人與\n特定之法律關係定之。準此，向本中心申請評議之案件如有當事人非屬\n金融消費者保護法所稱之金融消費者，本中心應即為不受理之決定，合\n先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 512,
+      "end": 581,
+      "quote": "準此，因爭議之系爭保險契約當事人非申\n請人，是本件核屬金融消費者保護法第24條第2項第6款所定「當事\n人不適格」之不受理事由，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R06"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-2606"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-612e7b490b3d8d7f1e2e191c5c7bd6d294969014eca6facd49da83d0e515efe6",
+  "pdf_sha256": "612e7b490b3d8d7f1e2e191c5c7bd6d294969014eca6facd49da83d0e515efe6",
+  "page_count": 2,
+  "analysis_case_number": "113-2606",
+  "analysis_case_numbers": [
+    "113-2606"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

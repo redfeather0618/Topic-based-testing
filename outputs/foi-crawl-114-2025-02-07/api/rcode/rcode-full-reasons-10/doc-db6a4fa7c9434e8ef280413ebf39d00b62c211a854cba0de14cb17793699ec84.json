@@ -1,0 +1,61 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 246,
+      "end": 438,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業…。二、非屬金融消費\n爭議。…」 、 「本法所稱金融消費爭議，指金融消費者與金融服務業間因\n商品或服務所生之民事爭議。」 ，金融消費者保護法第24條第 2項第2\n款及第 5 條分別定有明文。故申請人向本中心申請評議之案件，如非\n屬金融消費爭議者，本中心應即為不受理之決定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 196,
+      "end": 229,
+      "quote": "是故，本件評議\n申請核有非屬金融消費爭議之情事，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 231,
+      "end": 278,
+      "quote": "四、 據上論結，本件評議申請不受理，依金融消費者保護法第24 條第2項\n第2款規定決定如主文。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-2041",
+    "113-2044"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-db6a4fa7c9434e8ef280413ebf39d00b62c211a854cba0de14cb17793699ec84",
+  "pdf_sha256": "db6a4fa7c9434e8ef280413ebf39d00b62c211a854cba0de14cb17793699ec84",
+  "page_count": 2,
+  "analysis_case_number": null,
+  "analysis_case_numbers": [
+    "113-2041",
+    "113-2044"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

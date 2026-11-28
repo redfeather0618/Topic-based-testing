@@ -1,0 +1,3384 @@
+{
+  "schema_version": "1.0",
+  "parser_version": "foi_ods_life_dual_category_v3",
+  "queries": {
+    "I03|2024-01-01|2024-01-31|0|I03006": {
+      "records": [
+        {
+          "record_id": "1120052208",
+          "case_number": "112年評字第002348號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.01.25",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00088",
+            "label": "停效復效爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120052208",
+            "download_article": "1120052208"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-01-01|2024-01-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 1,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 1,
+              "day": 31
+            },
+            "date_from_label": "113/1/1",
+            "date_to_label": "113/1/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\停效復效爭議\\112年評字第002348號--1120052208.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:58.701610+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1120052671",
+          "case_number": "112年評字第002362號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.01.25",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00093",
+            "label": "條款解釋爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120052671",
+            "download_article": "1120052671"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-01-01|2024-01-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 1,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 1,
+              "day": 31
+            },
+            "date_from_label": "113/1/1",
+            "date_to_label": "113/1/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\條款解釋爭議\\112年評字第002362號--1120052671.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:58.701610+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1120056558",
+          "case_number": "112年評字第002865號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.01.12",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00062",
+            "label": "保費之交付"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120056558",
+            "download_article": "1120056558"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-01-01|2024-01-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 1,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 1,
+              "day": 31
+            },
+            "date_from_label": "113/1/1",
+            "date_to_label": "113/1/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\保費之交付\\112年評字第002865號--1120056558.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:58.701610+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-01-01|2024-01-31|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 1,
+          "day": 31
+        },
+        "date_from_label": "113/1/1",
+        "date_to_label": "113/1/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 3,
+        "page_count_reported": 1,
+        "records_created": 3,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-02-01|2024-02-29|0|I03006": {
+      "records": [
+        {
+          "record_id": "1120051261",
+          "case_number": "112年評字第002313號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.02.23",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120051261",
+            "download_article": "1120051261"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-02-01|2024-02-29|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 29
+            },
+            "date_from_label": "113/2/1",
+            "date_to_label": "113/2/29",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\112年評字第002313號--1120051261.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:59.875546+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1120060326",
+          "case_number": "112年評字第003588號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.02.23",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00134",
+            "label": "遲延給付"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120060326",
+            "download_article": "1120060326"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-02-01|2024-02-29|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 29
+            },
+            "date_from_label": "113/2/1",
+            "date_to_label": "113/2/29",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\遲延給付\\112年評字第003588號--1120060326.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:59.875546+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1120061848",
+          "case_number": "112年評字第003859號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.02.23",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00102",
+            "label": "失能等級認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120061848",
+            "download_article": "1120061848"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-02-01|2024-02-29|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 29
+            },
+            "date_from_label": "113/2/1",
+            "date_to_label": "113/2/29",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\失能等級認定\\112年評字第003859號--1120061848.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:59.875546+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1120062339",
+          "case_number": "112年評字第003940號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.02.23",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120062339",
+            "download_article": "1120062339"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-02-01|2024-02-29|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 29
+            },
+            "date_from_label": "113/2/1",
+            "date_to_label": "113/2/29",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\112年評字第003940號--1120062339.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:59.875546+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1120062786",
+          "case_number": "112年評字第004054號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.02.23",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00034",
+            "label": "事故發生原因認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120062786",
+            "download_article": "1120062786"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-02-01|2024-02-29|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 29
+            },
+            "date_from_label": "113/2/1",
+            "date_to_label": "113/2/29",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\事故發生原因認定\\112年評字第004054號--1120062786.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:59.875546+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1121102956",
+          "case_number": "112年評字第003310號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.02.23",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00021",
+            "label": "未遵循服務規範"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1121102956",
+            "download_article": "1121102956"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-02-01|2024-02-29|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 2,
+              "day": 29
+            },
+            "date_from_label": "113/2/1",
+            "date_to_label": "113/2/29",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\未遵循服務規範\\112年評字第003310號--1121102956.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:36:59.875546+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-02-01|2024-02-29|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 2,
+          "day": 29
+        },
+        "date_from_label": "113/2/1",
+        "date_to_label": "113/2/29",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 6,
+        "page_count_reported": 1,
+        "records_created": 6,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-03-01|2024-03-31|0|I03006": {
+      "records": [
+        {
+          "record_id": "1120063479",
+          "case_number": "112年評字第004232號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.03.22",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00112",
+            "label": "業務招攬爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120063479",
+            "download_article": "1120063479"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-03-01|2024-03-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 3,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 3,
+              "day": 31
+            },
+            "date_from_label": "113/3/1",
+            "date_to_label": "113/3/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\業務招攬爭議\\112年評字第004232號--1120063479.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:01.065498+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1121104532",
+          "case_number": "112年評字第004174號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.03.22",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1121104532",
+            "download_article": "1121104532"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-03-01|2024-03-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 3,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 3,
+              "day": 31
+            },
+            "date_from_label": "113/3/1",
+            "date_to_label": "113/3/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\112年評字第004174號--1121104532.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:01.065498+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1121104564",
+          "case_number": "112年評字第004179號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.03.22",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00138",
+            "label": "醫療單據認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1121104564",
+            "download_article": "1121104564"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-03-01|2024-03-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 3,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 3,
+              "day": 31
+            },
+            "date_from_label": "113/3/1",
+            "date_to_label": "113/3/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\醫療單據認定\\112年評字第004179號--1121104564.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:01.065498+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1120062486",
+          "case_number": "112年評字第003984號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.03.08",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00021",
+            "label": "未遵循服務規範"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120062486",
+            "download_article": "1120062486"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-03-01|2024-03-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 3,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 3,
+              "day": 31
+            },
+            "date_from_label": "113/3/1",
+            "date_to_label": "113/3/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\未遵循服務規範\\112年評字第003984號--1120062486.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:01.065498+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-03-01|2024-03-31|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 3,
+          "day": 31
+        },
+        "date_from_label": "113/3/1",
+        "date_to_label": "113/3/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 4,
+        "page_count_reported": 1,
+        "records_created": 4,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-04-01|2024-04-30|0|I03006": {
+      "records": [
+        {
+          "record_id": "1120063229",
+          "case_number": "112年評字第004158號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.04.26",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1120063229",
+            "download_article": "1120063229"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-04-01|2024-04-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 4,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 4,
+              "day": 30
+            },
+            "date_from_label": "113/4/1",
+            "date_to_label": "113/4/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\112年評字第004158號--1120063229.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:02.220848+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130000707",
+          "case_number": "113年評字第000197號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.04.12",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00112",
+            "label": "業務招攬爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130000707",
+            "download_article": "1130000707"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-04-01|2024-04-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 4,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 4,
+              "day": 30
+            },
+            "date_from_label": "113/4/1",
+            "date_to_label": "113/4/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\業務招攬爭議\\113年評字第000197號--1130000707.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:02.220848+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-04-01|2024-04-30|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 4,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 4,
+          "day": 30
+        },
+        "date_from_label": "113/4/1",
+        "date_to_label": "113/4/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 2,
+        "page_count_reported": 1,
+        "records_created": 2,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-05-01|2024-05-31|0|I03006": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2024-05-01|2024-05-31|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 5,
+          "day": 31
+        },
+        "date_from_label": "113/5/1",
+        "date_to_label": "113/5/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-06-01|2024-06-30|0|I03006": {
+      "records": [
+        {
+          "record_id": "1130003574",
+          "case_number": "113年評字第000888號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.28",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00072",
+            "label": "契約效力爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130003574",
+            "download_article": "1130003574"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\契約效力爭議\\113年評字第000888號--1130003574.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130005434",
+          "case_number": "113年評字第001282號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.28",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00059",
+            "label": "保單紅利"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130005434",
+            "download_article": "1130005434"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\保單紅利\\113年評字第001282號--1130005434.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130006258",
+          "case_number": "113年評字第001477號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.28",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00034",
+            "label": "事故發生原因認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130006258",
+            "download_article": "1130006258"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\事故發生原因認定\\113年評字第001477號--1130006258.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130006259",
+          "case_number": "113年評字第001478號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.28",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00034",
+            "label": "事故發生原因認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130006259",
+            "download_article": "1130006259"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\事故發生原因認定\\113年評字第001478號--1130006259.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130007316",
+          "case_number": "113年評字第001762號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.28",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130007316",
+            "download_article": "1130007316"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第001762號--1130007316.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1131101324",
+          "case_number": "113年評字第000752號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.28",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00095",
+            "label": "理賠金額認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131101324",
+            "download_article": "1131101324"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\理賠金額認定\\113年評字第000752號--1131101324.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130004853",
+          "case_number": "113年評字第001129號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.14",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00089",
+            "label": "停效期間事故認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130004853",
+            "download_article": "1130004853"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\停效期間事故認定\\113年評字第001129號--1130004853.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130005514",
+          "case_number": "113年評字第001298號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.14",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130005514",
+            "download_article": "1130005514"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第001298號--1130005514.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1131102805",
+          "case_number": "113年評字第001535號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.06.14",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00093",
+            "label": "條款解釋爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131102805",
+            "download_article": "1131102805"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 6,
+              "day": 30
+            },
+            "date_from_label": "113/6/1",
+            "date_to_label": "113/6/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\條款解釋爭議\\113年評字第001535號--1131102805.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:04.583150+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-06-01|2024-06-30|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 6,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 6,
+          "day": 30
+        },
+        "date_from_label": "113/6/1",
+        "date_to_label": "113/6/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 9,
+        "page_count_reported": 1,
+        "records_created": 9,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-07-01|2024-07-31|0|I03006": {
+      "records": [
+        {
+          "record_id": "1130008013",
+          "case_number": "113年評字第001947號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.07.26",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130008013",
+            "download_article": "1130008013"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-07-01|2024-07-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 7,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 7,
+              "day": 31
+            },
+            "date_from_label": "113/7/1",
+            "date_to_label": "113/7/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第001947號--1130008013.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:05.748477+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130002756",
+          "case_number": "113年評字第000657號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.07.12",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00112",
+            "label": "業務招攬爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130002756",
+            "download_article": "1130002756"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-07-01|2024-07-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 7,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 7,
+              "day": 31
+            },
+            "date_from_label": "113/7/1",
+            "date_to_label": "113/7/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\業務招攬爭議\\113年評字第000657號--1130002756.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:05.748477+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-07-01|2024-07-31|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 7,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 7,
+          "day": 31
+        },
+        "date_from_label": "113/7/1",
+        "date_to_label": "113/7/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 2,
+        "page_count_reported": 1,
+        "records_created": 2,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-08-01|2024-08-31|0|I03006": {
+      "records": [
+        {
+          "record_id": "1130009852",
+          "case_number": "113年評字第002446號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.08.23",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00081",
+            "label": "時效爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130009852",
+            "download_article": "1130009852"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-08-01|2024-08-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 8,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 8,
+              "day": 31
+            },
+            "date_from_label": "113/8/1",
+            "date_to_label": "113/8/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\時效爭議\\113年評字第002446號--1130009852.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:06.896011+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1131103738",
+          "case_number": "113年評字第002109號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.08.23",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00112",
+            "label": "業務招攬爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131103738",
+            "download_article": "1131103738"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-08-01|2024-08-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 8,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 8,
+              "day": 31
+            },
+            "date_from_label": "113/8/1",
+            "date_to_label": "113/8/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\業務招攬爭議\\113年評字第002109號--1131103738.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:06.896011+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-08-01|2024-08-31|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 8,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 8,
+          "day": 31
+        },
+        "date_from_label": "113/8/1",
+        "date_to_label": "113/8/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 2,
+        "page_count_reported": 1,
+        "records_created": 2,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-09-01|2024-09-30|0|I03006": {
+      "records": [
+        {
+          "record_id": "1130009414",
+          "case_number": "113年評字第002338號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.09.27",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00034",
+            "label": "事故發生原因認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130009414",
+            "download_article": "1130009414"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-09-01|2024-09-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 30
+            },
+            "date_from_label": "113/9/1",
+            "date_to_label": "113/9/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\事故發生原因認定\\113年評字第002338號--1130009414.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:08.078863+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1131104956",
+          "case_number": "113年評字第002760號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.09.27",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00106",
+            "label": "費率爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131104956",
+            "download_article": "1131104956"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-09-01|2024-09-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 30
+            },
+            "date_from_label": "113/9/1",
+            "date_to_label": "113/9/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\費率爭議\\113年評字第002760號--1131104956.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:08.078863+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130011003",
+          "case_number": "113年評字第002769號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.09.13",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00134",
+            "label": "遲延給付"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130011003",
+            "download_article": "1130011003"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-09-01|2024-09-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 30
+            },
+            "date_from_label": "113/9/1",
+            "date_to_label": "113/9/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\遲延給付\\113年評字第002769號--1130011003.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:08.078863+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130011653",
+          "case_number": "113年評字第002935號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.09.13",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130011653",
+            "download_article": "1130011653"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-09-01|2024-09-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 30
+            },
+            "date_from_label": "113/9/1",
+            "date_to_label": "113/9/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第002935號--1130011653.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:08.078863+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130011891",
+          "case_number": "113年評字第002989號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.09.13",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00016",
+            "label": "必要性醫療"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130011891",
+            "download_article": "1130011891"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-09-01|2024-09-30|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 9,
+              "day": 30
+            },
+            "date_from_label": "113/9/1",
+            "date_to_label": "113/9/30",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\必要性醫療\\113年評字第002989號--1130011891.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:08.078863+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-09-01|2024-09-30|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 9,
+          "day": 30
+        },
+        "date_from_label": "113/9/1",
+        "date_to_label": "113/9/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 5,
+        "page_count_reported": 1,
+        "records_created": 5,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-10-01|2024-10-31|0|I03006": {
+      "records": [
+        {
+          "record_id": "1131105844",
+          "case_number": "113年評字第003290號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.10.25",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00140",
+            "label": "續保爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131105844",
+            "download_article": "1131105844"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-10-01|2024-10-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 31
+            },
+            "date_from_label": "113/10/1",
+            "date_to_label": "113/10/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\續保爭議\\113年評字第003290號--1131105844.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:09.277347+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1131106548",
+          "case_number": "113年評字第003633號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.10.25",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00034",
+            "label": "事故發生原因認定"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1131106548",
+            "download_article": "1131106548"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-10-01|2024-10-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 31
+            },
+            "date_from_label": "113/10/1",
+            "date_to_label": "113/10/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\事故發生原因認定\\113年評字第003633號--1131106548.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:09.277347+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130015097",
+          "case_number": "113年評字第003753號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.10.25",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00087",
+            "label": "除外責任"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130015097",
+            "download_article": "1130015097"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-10-01|2024-10-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 31
+            },
+            "date_from_label": "113/10/1",
+            "date_to_label": "113/10/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\除外責任\\113年評字第003753號--1130015097.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:09.277347+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130011239",
+          "case_number": "113年評字第002821號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.10.11",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00113",
+            "label": "解約爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130011239",
+            "download_article": "1130011239"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-10-01|2024-10-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 31
+            },
+            "date_from_label": "113/10/1",
+            "date_to_label": "113/10/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\解約爭議\\113年評字第002821號--1130011239.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:09.277347+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        },
+        {
+          "record_id": "1130011664",
+          "case_number": "113年評字第002947號",
+          "decision_category": {
+            "value": "I03",
+            "label": "評議決定書"
+          },
+          "decision_result": {
+            "value": "I03006",
+            "label": "申請人主張部分不受理，部分無理由"
+          },
+          "decision_date": "113.10.11",
+          "industry": {
+            "value": "I01",
+            "label": "保險業"
+          },
+          "industry_subcategory": {
+            "parent_value": "I01",
+            "parent_label": "保險業",
+            "value": "001",
+            "label": "人壽保險"
+          },
+          "dispute_type": {
+            "value": "00112",
+            "label": "業務招攬爭議"
+          },
+          "source": {
+            "result_url": "https://ods.foi.org.tw/",
+            "pdf_url": "https://ods.foi.org.tw/download.aspx?article=1130011664",
+            "download_article": "1130011664"
+          },
+          "result_row": {
+            "row_index": null,
+            "keyword_context": null
+          },
+          "crawl_batch": {
+            "batch_key": "I03|2024-10-01|2024-10-31|0|I03006",
+            "roc_year": 113,
+            "date_format": "ROC_SPLIT_FIELDS",
+            "date_from": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 1
+            },
+            "date_to": {
+              "roc_year": 113,
+              "month": 10,
+              "day": 31
+            },
+            "date_from_label": "113/10/1",
+            "date_to_label": "113/10/31",
+            "decision_category_filter": {
+              "value": "I03",
+              "label": "評議決定書"
+            },
+            "decision_result_filter": {
+              "value": "I03006",
+              "label": "申請人主張部分不受理，部分無理由"
+            },
+            "dispute_type_filter": {
+              "value": null,
+              "label": null
+            },
+            "split_reason": "month_query"
+          },
+          "local_files": {
+            "pdf_path": null,
+            "planned_pdf_path": "C:\\Users\\sandy\\OneDrive\\桌面\\專題專題\\outputs\\foi-crawl-114-2025-02-07\\metadata-index\\roc113\\result-I03006\\pdfs\\roc113\\評議決定書\\業務招攬爭議\\113年評字第002947號--1130011664.pdf"
+          },
+          "crawl": {
+            "crawled_at": "2026-11-22T12:37:09.277347+00:00",
+            "status": "metadata_ok",
+            "error": null,
+            "parser_version": "foi_ods_life_dual_category_v3"
+          }
+        }
+      ],
+      "batch": {
+        "batch_key": "I03|2024-10-01|2024-10-31|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 10,
+          "day": 31
+        },
+        "date_from_label": "113/10/1",
+        "date_to_label": "113/10/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "ok",
+        "message": null,
+        "visible_limit": 100,
+        "result_count_reported": 5,
+        "page_count_reported": 1,
+        "records_created": 5,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-11-01|2024-11-30|0|I03006": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2024-11-01|2024-11-30|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 11,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 11,
+          "day": 30
+        },
+        "date_from_label": "113/11/1",
+        "date_to_label": "113/11/30",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    },
+    "I03|2024-12-01|2024-12-31|0|I03006": {
+      "records": [],
+      "batch": {
+        "batch_key": "I03|2024-12-01|2024-12-31|0|I03006",
+        "roc_year": 113,
+        "date_format": "ROC_SPLIT_FIELDS",
+        "date_from": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 1
+        },
+        "date_to": {
+          "roc_year": 113,
+          "month": 12,
+          "day": 31
+        },
+        "date_from_label": "113/12/1",
+        "date_to_label": "113/12/31",
+        "decision_category_filter": {
+          "value": "I03",
+          "label": "評議決定書"
+        },
+        "decision_result_filter": {
+          "value": "I03006",
+          "label": "申請人主張部分不受理，部分無理由"
+        },
+        "dispute_type_filter": {
+          "value": null,
+          "label": null
+        },
+        "split_reason": "month_query",
+        "status": "no_results",
+        "message": "查詢結果無符合之資料。",
+        "visible_limit": 100,
+        "result_count_reported": 0,
+        "page_count_reported": 0,
+        "records_created": 0,
+        "from_checkpoint": false
+      }
+    }
+  },
+  "updated_at": "2026-11-22T12:37:11.502835+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R06"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 214,
+      "end": 465,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：…六、當事人\n不適格。」金融消費者保護法第24條第2 項第6 款定有明文。又所謂\n當事人適格，係指就特定法律關係，得以當事人之地位實施評議之「資\n格」，而判斷當事人是否適格，應就該具體之評議案件，依當事人與特\n定之法律關係定之。準此，向本中心申請評議之案件如有當事人不適格\n之情形者，本中心應即為不受理之決定，合先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 206,
+      "end": 407,
+      "quote": "本中心爰\n於 115 年 3 月 17 日以○○○字第○○○750 號書函通知申請人補正系\n爭保單之要保人為申請人提起本件評議申請，經申請人提出補充資料\n(本中心於115年3月27日收文)，然並未補正上開事項，又本中心僅\n係訴訟外之紛爭解決機制，亦無得命第三人追加為評議申請人之權限，\n是依現有卷證資料，本件評議申請核屬當事人不適格，依金融消費者保\n護法第24條第2 項第6 款規定，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R06"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-970"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-1ef5f218bcfbb81a740f6430f53731c821a89dabc3a1066e6a5e1448ec0409a0",
+  "pdf_sha256": "1ef5f218bcfbb81a740f6430f53731c821a89dabc3a1066e6a5e1448ec0409a0",
+  "page_count": 2,
+  "analysis_case_number": "115-970",
+  "analysis_case_numbers": [
+    "115-970"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

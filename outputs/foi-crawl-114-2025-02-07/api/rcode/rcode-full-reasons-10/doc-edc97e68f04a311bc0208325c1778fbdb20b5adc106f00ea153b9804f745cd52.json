@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R08"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 214,
+      "end": 429,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決\n定不受理，並以書面通知金融消費者及金融服務業。但其情形可以補\n正者，爭議處理機構應通知金融消費者於合理期限內補正： …八、申\n請評議事件已經法院判決確定，或已成立調處、評議、和解、調解或\n仲裁。…」 ，金融消費者保護法（下稱金保法）第 24 條第 2 項第 8 款\n定有明文。準此，金融消費者申請評議事件已成立和解，因其情形無\n從補正，本中心應即為不受理之決定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R08"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 772,
+      "end": 827,
+      "quote": "準\n此，申請人本次評議申請所涉事實業經成立和解，核屬金保法第24條\n第2 項第8 款之情形，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R08"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-810"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-edc97e68f04a311bc0208325c1778fbdb20b5adc106f00ea153b9804f745cd52",
+  "pdf_sha256": "edc97e68f04a311bc0208325c1778fbdb20b5adc106f00ea153b9804f745cd52",
+  "page_count": 3,
+  "analysis_case_number": "115-810",
+  "analysis_case_numbers": [
+    "115-810"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

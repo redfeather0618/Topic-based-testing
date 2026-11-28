@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 191,
+      "end": 332,
+      "quote": "一、 按「金融消費者申請評議有下列各款情形之一者，爭議處理機構\n應決定不受理，並以書面通知金融消費者及金融服務業。但其情\n形可以補正者，爭議處理機構應通知金融消費者於合理期限內補\n正：…九、其他主管機關規定之情形。」 為金融消費者保護法 （下\n稱金保法）第24條第2項第9款所明定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 377,
+      "end": 653,
+      "quote": "經查，本中\n心細繹申請人所提出之請求標的、事實、理由及卷內資料等，申\n請人無非係就相對人如何計收第二張投資型保單行政管理費 之\n方式有疑義，然查，申請人所主要爭執之「多單投保行管費優惠\n辦法」 ，與「高保費優惠」不同，並未以任何方式為約定或公告，\n足認純屬相對人內部針對投資型保單符合特定條件所提供之優\n惠，而就如何符合該等內部優惠條件(詳如相對人陳述意見函所\n稱)，經核仍屬評議程序辦法第 15 條第 2 項規定之定價政策範\n疇，是申請人於本件所爭執者，依首揭金保法第 24 條第 2 項第\n9款及評議程序辦法第15條第1項第9款之規定，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "112-4108"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-c09913ace90288b7e80c6e50bf5f8a6791bcaf4c9b0b4b215a6572da52e167c4",
+  "pdf_sha256": "c09913ace90288b7e80c6e50bf5f8a6791bcaf4c9b0b4b215a6572da52e167c4",
+  "page_count": 3,
+  "analysis_case_number": "112-4108",
+  "analysis_case_numbers": [
+    "112-4108"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

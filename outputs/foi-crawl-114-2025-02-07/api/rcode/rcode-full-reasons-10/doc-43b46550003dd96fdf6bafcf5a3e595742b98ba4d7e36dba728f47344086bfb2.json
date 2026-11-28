@@ -1,0 +1,72 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02",
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 181,
+      "end": 707,
+      "quote": "一、 按「本法所稱金融消費爭議，指金融消費者與金融服務業間因商品或服\n務所生之民事爭議。」 、「金融消費者申請評議，應填具申請書，載明當\n事人名稱及基本資料、請求標的、事實、理由、相關文件或資料及申訴\n未獲妥適處理之情形。」 、 「金融消費者申請評議有下列各款情形之一\n者，爭議處理機構應決定不受理，並以書面通知金融消費者及金融服務\n業。但其情形可以補正者，爭議處理機構應通知金融消費者於合理期限\n內補正：…二、非屬金融消費爭議。…九、其他主管機關規定之情形。」\n金融消費者保護法（下稱金保法）第5 條、第24條第1項、第2 項第\n2 款及第9 款定有明文。而金保法所稱其他主管機關規定之情形，依金\n融監督管理委員會發布之「金融消費爭議處理機構評議委員資格條件\n聘任解任及評議程序辦法 （下稱評議程序辦法） 」 第15 條第1 項第9 款\n規定，係指申請評議之事件純屬債務協商、投資表現、信用評等或定價\n政策之範圍者。所稱定價政策，依同條第2 項規定，係指利率、費率、\n手續費、承銷價、貸放成數及鑑價；其屬衍生性金融商品或認購（售）\n權證者，該商品之定價政策包括定價模型及定價依據；其屬保險商品\n者，指保險商品之費率釐定政策，包括預定利率及商品價格等。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02",
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 560,
+      "end": 696,
+      "quote": "」惟細究申\n請人之請求，無非係就系爭保單之保單價值準備金及保險費之金額、計\n算方式、費率等加以爭執，從而，本件係為金融服務業商品價格及費率\n釐定政策所生爭議，核屬前開定價政策範疇，依首揭金保法第24條第\n2 項第9款及評議程序辦法第15條第1項第9 款之規定，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 697,
+      "end": 817,
+      "quote": "另申請人所主張系爭保單變更手續註記不完全乙節，其屬相對人辦理\n系爭保單變更之作業流程，核其性質與前揭規定所稱之金融消費者與\n金融服務業間因金融商品或服務所生之民事爭議有間，揆諸前揭規定，\n依金保法第24 條第2 項第2款之規定，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 819,
+      "end": 885,
+      "quote": "四、 綜上所述，本件申請評議事件有非屬金融消費爭議及屬定價政策之範\n圍，核屬金保法第24條第2項第2款及第9 款之情形，應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02",
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-1926"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-43b46550003dd96fdf6bafcf5a3e595742b98ba4d7e36dba728f47344086bfb2",
+  "pdf_sha256": "43b46550003dd96fdf6bafcf5a3e595742b98ba4d7e36dba728f47344086bfb2",
+  "page_count": 3,
+  "analysis_case_number": "115-1926",
+  "analysis_case_numbers": [
+    "115-1926"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

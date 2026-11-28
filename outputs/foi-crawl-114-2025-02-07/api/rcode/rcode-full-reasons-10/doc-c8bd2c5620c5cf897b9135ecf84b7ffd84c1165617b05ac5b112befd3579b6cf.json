@@ -1,0 +1,59 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R07"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 210,
+      "end": 431,
+      "quote": "一、按 「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定 \n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正  \n者，爭議處理機構應通知金融消費者於合理期限內補正：七、曾依本法 \n申請評議而不成立。」 、 「當事人應於評議書所載期限內，以書面通知爭 \n議處理機構，表明接受或拒絕評議決定之意思。評議經當事人雙方接受 \n而成立。」金融消費者保護法第 24 條第 2 項第 7 款及第 29 條第 \n1 項 分別定有明文。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R07"
+      ]
+    },
+    {
+      "page": 1,
+      "start": 809,
+      "end": 842,
+      "quote": "四、職故，本件申請核有金融消費者保護法第24條第2項第7款「曾依本",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R07"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 13,
+      "end": 35,
+      "quote": "法申請評議而不成立」之情，本中心應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R07"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-479"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-c8bd2c5620c5cf897b9135ecf84b7ffd84c1165617b05ac5b112befd3579b6cf",
+  "pdf_sha256": "c8bd2c5620c5cf897b9135ecf84b7ffd84c1165617b05ac5b112befd3579b6cf",
+  "page_count": 2,
+  "analysis_case_number": "113-479",
+  "analysis_case_numbers": [
+    "113-479"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

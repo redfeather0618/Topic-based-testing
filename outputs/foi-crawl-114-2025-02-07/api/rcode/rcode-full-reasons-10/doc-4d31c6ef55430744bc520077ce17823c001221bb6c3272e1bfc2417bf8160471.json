@@ -1,0 +1,72 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R02",
+    "R09"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 192,
+      "end": 602,
+      "quote": "一、 按 「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構應通知金融消費者於合理期限內補正：…二、非屬金\n融消費爭議…九、其他主管機關規定之情形。」 ，此為金融消費者保護\n法第24條第2 項第2 款及第9 款所明定。再按金融消費爭議處理機構\n評議委員資格條件聘任解任及評議程序辦法第 15 條第 1 項第 9 款規\n定： 「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決\n定不受理，並以書面通知金融消費者及金融服務業…九、申請評議事件\n純屬債務協商、投資表現、信用評等或定價政策之範圍者。」及同條第\n2 項「前項第九款所稱定價政策，指利率、費率、手續費、承銷價、貸\n放成數及鑑價…其屬保險商品者，指保險商品之費率釐定政策，包括預\n定利率及商品價格等。」。準此，苟申請人所提起之評議申請具上開性\n質，本中心即應不予受理。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R02",
+        "R09"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 861,
+      "end": 1022,
+      "quote": "四、 經查，細繹申請人所請無非係爭執案關保單價值準備金、回饋金及解約\n金應採何種方式計算，相對人目前所使用的計算方式有破壞回饋金利\n息之虞，其事涉保單商品設計及所採利率等參數，核其性質應屬前開金\n融保費者保護法第24條第2項第9款及金融消費爭議處理機構評議委\n員資格條件聘任解任及評議程序辦法第15條第1項第9款規定之定價",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 3,
+      "start": 13,
+      "end": 158,
+      "quote": "政策範疇，依前揭規定本中心應不予受理；另就申請人主張相對人應將\n解約金查詢系統問題於官網公布發生原因並建議解約金計算放置欄位\n部分，其事涉官網及帳單之設計，應屬相對人經營策略及內部管理措\n施，核其性質非屬金融消費爭議，依前揭金融消費者保護法第24條第\n2 項第2款規定，本中心亦應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02"
+      ]
+    },
+    {
+      "page": 3,
+      "start": 160,
+      "end": 236,
+      "quote": "五、 綜上所述，本件評議申請事涉定價政策範疇及非屬金融消費爭議，核屬\n金融消費者保護法第 24 條第 2 項第 2 款及第 9 款之情形，應不予受\n理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R02",
+        "R09"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-1721"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-4d31c6ef55430744bc520077ce17823c001221bb6c3272e1bfc2417bf8160471",
+  "pdf_sha256": "4d31c6ef55430744bc520077ce17823c001221bb6c3272e1bfc2417bf8160471",
+  "page_count": 3,
+  "analysis_case_number": "115-1721",
+  "analysis_case_numbers": [
+    "115-1721"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 204,
+      "end": 404,
+      "quote": "一、 按 「金融消費者申請評議有下列各款情形之一者，爭議處理機構應決定\n不受理，並以書面通知金融消費者及金融服務業。但其情形可以補正\n者，爭議處理機構後通知金融消費者於合理期限內補正：一、申請不合\n程式。」金融消費者保護法第24條第2項第 1款定有明文。準此，向\n本中心申請評議之案件如有申請不合程式之情形者，經本中心通知金\n融消費者於合理期限內補正而未為補正，本中心應即為不受理之決定，\n合先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 1010,
+      "end": 1066,
+      "quote": "六、 綜上所述，本件申請不合程式，核屬金融消費者保護法第24 條第2項\n第1款所定之情形，本中心依法應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-7"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-0667adf9053ea961e0e64d7355e200841a238addc49709b9921a31d4bbbeabf8",
+  "pdf_sha256": "0667adf9053ea961e0e64d7355e200841a238addc49709b9921a31d4bbbeabf8",
+  "page_count": 3,
+  "analysis_case_number": "113-7",
+  "analysis_case_numbers": [
+    "113-7"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

@@ -1,0 +1,59 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R06"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 191,
+      "end": 493,
+      "quote": "一、按 「本法所稱金融消費爭議，指金融消費者與金融服務業間因商品或服\n務所生之民事爭議。」 、 「金融消費者申請評議有下列各款情形之一者，\n爭議處理機構應決定不受理，並以書面通知金融消費者及金融服務業。\n但其情形可以補正者，爭議處理機構應通知金融消費者於合理期限內\n補正：…六、當事人不適格。…。」金融消費者保護法第 5 條、24 條\n第 2 項第 6 款定有明文。準此，如向本中心申請評議之案件有當事人\n不適格之情事者，本中心應即為不受理之決定。又所謂當事人適格，係\n指就特定法律關係，得以當事人之地位實施評議之「資格」 ，而判斷當\n事人是否適格，應就該具體之評議案件，依當事人與特定之法律關係定\n之。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 464,
+      "end": 598,
+      "quote": "惟依上開保險法規，僅有要、被保險人始\n得就保險契約之相關權利義務或醫療保險金給付之爭議向相對人為相\n關請求，而系爭保單之要、被保險人為甲○○君，並非申請人，是以，\n本件評議申請核有首揭金融消費者保護法第24條第2 項第6 款「當事\n人不適格」之情事，本中心應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R06"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 600,
+      "end": 662,
+      "quote": "四、據上論結，本件申請人提起評議，有當事人不適格之情形，依前揭金融\n消費者保護法第24條第2 項第6 款之規定，應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R06"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "115-1076"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-c03ba8be584a85a7c57563462bad7f22a1d270b1e042e5c132a2f2457317e291",
+  "pdf_sha256": "c03ba8be584a85a7c57563462bad7f22a1d270b1e042e5c132a2f2457317e291",
+  "page_count": 2,
+  "analysis_case_number": "115-1076",
+  "analysis_case_numbers": [
+    "115-1076"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

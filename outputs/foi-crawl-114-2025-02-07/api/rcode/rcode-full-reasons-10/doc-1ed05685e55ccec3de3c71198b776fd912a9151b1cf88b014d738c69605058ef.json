@@ -1,0 +1,49 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "classified",
+  "r_codes": [
+    "R01"
+  ],
+  "uncertain_codes": [],
+  "review_reasons": [],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 192,
+      "end": 677,
+      "quote": "一、 按「金融消費者就金融消費爭議事件應先向金融服務業提出申訴，金  \n融服務業應於收受申訴之日起三十日內為適當之處理，並將處理結果  \n回覆提出申訴之金融消費者；金融消費者不接受處理結果者或金融服  \n務業逾上述期限不為處理者，金融消費者得於收受處理結果或期限屆  \n滿之日起六十日內，向爭議處理機構申請評議；金融消費者向爭議處  \n理機構提出申訴者，爭議處理機構之金融消費者服務部門應將該申訴  \n移交金融服務業處理。」 、 「金融消費者申請評議，應填具申請書，載明\n當事人名稱及基本資料、請求標的、事實、理由、相關文件或資料及申\n訴未獲妥適處理之情形。金融消費者申請評議有下列各款情形之一者，\n爭議處理機構應決定不受理，並以書面通知金融消費者及金融服務業。\n但其情形可以補正者，爭議處理機構應通知金融消費者於合理期限內\n補正：一、申請不合程式。」金融消費者保護法第13條第2項、第24\n條第 1 項及第 2 項第 1 款分別定有明文。準此，向本中心申請評議之\n案件如有申請不合程式，經本中心通知補正，申請人未於合理期限內補\n正，本中心應即為不受理之決定，合先敘明。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R01"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 663,
+      "end": 711,
+      "quote": "準此，本件申請評議不合程式，依金融消費者保護\n法第24條第2項第 1款之規定，本中心應不予受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R01"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-2099"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-1ed05685e55ccec3de3c71198b776fd912a9151b1cf88b014d738c69605058ef",
+  "pdf_sha256": "1ed05685e55ccec3de3c71198b776fd912a9151b1cf88b014d738c69605058ef",
+  "page_count": 3,
+  "analysis_case_number": "113-2099",
+  "analysis_case_numbers": [
+    "113-2099"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}

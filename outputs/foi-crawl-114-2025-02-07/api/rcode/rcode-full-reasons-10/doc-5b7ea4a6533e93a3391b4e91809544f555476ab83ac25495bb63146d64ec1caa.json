@@ -1,0 +1,64 @@
+{
+  "version": "rcode-full-reasons-10",
+  "scope": "document_only",
+  "status": "needs_review",
+  "r_codes": [],
+  "uncertain_codes": [
+    "R03",
+    "R07"
+  ],
+  "review_reasons": [
+    "BODY_FINAL_CLAUSE_CONFLICT",
+    "NO_CONFIRMED_CODE"
+  ],
+  "evidence": [
+    {
+      "page": 1,
+      "start": 186,
+      "end": 565,
+      "quote": "一、 按「金融消費者就金融消費爭議事件應先向金融服務業提出申訴，金\n融服務業應於收受申訴之日起三十日內為適當之處理，並將處理結果\n回覆提出申訴之金融消費者；金融消費者不接受處理結果者或金融服\n務業逾上述期限不為處理者，金融消費者得於收受處理結果或期限屆\n滿之日起六十日內，向爭議處理機構申請評議…」、「金融消費者申請\n評議有下列各款情形之一者，爭議處理機構應決定不受理，並以書面\n通知金融消費者及金融服務業。但其情形可以補正者，爭議處理機構\n應通知金融消費者於合理期限內補正： …三、未先向金融服務業申\n訴。…七、曾依本法申請評議而不成立。…」、「當事人應於評議書所\n載期限內，以書面通知爭議處理機構，表明接受或拒絕評議決定之意\n思。評議經當事人雙方接受而成立。」，分別為金融消費者保護法第13\n條第2項、第24條第2項第3款、第7款及第29條第1項所明定。",
+      "role": "first_paragraph",
+      "r_codes": [
+        "R03",
+        "R07"
+      ]
+    },
+    {
+      "page": 1,
+      "start": 567,
+      "end": 758,
+      "quote": "二、 本中心於民國（下同）113年7月8日收受申請人之評議申請書，申請\n人請求其於112年9月27日接受大腸鏡切除橫結腸瘜肉等手術之保險\n金，惟該次事故已經本中心第五屆評議委員會113年5月10日第8次\n會議做出○○○年評字第○○○號評議決定，並因申請人未表明接受\n評議決定而評議不成立，屬金融消費者保護法第24條第2項第 7款所\n定曾依本法申請評議而不成立、本中心應不予受理之情。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R07"
+      ]
+    },
+    {
+      "page": 2,
+      "start": 426,
+      "end": 490,
+      "quote": "三、 綜上所述，本件核有未申訴先行之情事，符合金融消費者保護法第 24\n條第 2 項第 3 款所定之情形，本中心依法應予不受理。",
+      "role": "case_conclusion",
+      "r_codes": [
+        "R03"
+      ]
+    }
+  ],
+  "human_review_status": "not_performed",
+  "effective_case_mapping": false,
+  "model_used": false,
+  "case_numbers": [
+    "113-2887"
+  ],
+  "classification_input": "entire_reasons_section",
+  "section_version": "sections-v2",
+  "document_id": "doc-5b7ea4a6533e93a3391b4e91809544f555476ab83ac25495bb63146d64ec1caa",
+  "pdf_sha256": "5b7ea4a6533e93a3391b4e91809544f555476ab83ac25495bb63146d64ec1caa",
+  "page_count": 2,
+  "analysis_case_number": "113-2887",
+  "analysis_case_numbers": [
+    "113-2887"
+  ],
+  "analysis_case_number_source": "pdf_header",
+  "identity_policy": "pdf-header-primary-v1"
+}
