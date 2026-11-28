@@ -1,6 +1,7 @@
 """Run a local HTTP smoke test without touching the project's crawl data."""
 from __future__ import annotations
 
+import io
 import json
 import os
 import socket
@@ -10,6 +11,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zipfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -77,13 +79,27 @@ def run_checks() -> None:
             assert status == 200 and "portal-api-results" in body.decode("utf-8")
             checks.append("專業版入口")
 
-            status, body, _ = request(base_url, "/professional/analysis_main.csv")
-            assert status == 200 and b"document_id" in body[:300]
-            checks.append("專業版 CSV")
+            csv_names = (
+                "analysis_main.csv",
+                "llm_cases.csv",
+                "llm_rejections.csv",
+                "llm_surgeries.csv",
+                "llm_syllogisms.csv",
+            )
+            for csv_name in csv_names:
+                status, body, _ = request(base_url, f"/professional/{csv_name}")
+                assert status == 200 and body.count(b"\n") > 1, f"專業版 CSV 無法載入：{csv_name}，HTTP {status}"
+                if csv_name == "analysis_main.csv":
+                    assert b"document_id" in body[:300]
+            checks.append("專業版五份 CSV")
 
             status, body, _ = request(base_url, "/statistics/五檔案統計分析_20261128.xlsx")
             assert status == 200 and body.startswith(b"PK")
-            checks.append("統計活頁簿下載")
+            with zipfile.ZipFile(io.BytesIO(body)) as workbook:
+                assert workbook.testzip() is None
+                chart_files = [name for name in workbook.namelist() if name.startswith("xl/charts/chart") and name.endswith(".xml")]
+                assert len(chart_files) == 7, f"統計活頁簿圖表數量不符：{len(chart_files)}"
+            checks.append("統計活頁簿下載與七張圖表")
 
             status, _, _ = request(base_url, "/api/v1/rcode/results")
             assert status == 401

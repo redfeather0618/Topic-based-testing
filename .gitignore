@@ -1,2 +1,6 @@
-__pycache__/ 
+__pycache__/
 .venv/
+**/__pycache__/
+**/.pytest_cache/
+outputs/foi-crawl-*/api/jobs.sqlite3
+outputs/foi-crawl-*/locks/*.lock
