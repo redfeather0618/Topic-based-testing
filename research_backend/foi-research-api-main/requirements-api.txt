@@ -1,0 +1,5 @@
+-r requirements.txt
+fastapi==0.143.2
+uvicorn==0.54.0
+pypdf==6.1.3
+portalocker==4.4.0

@@ -1,0 +1,46 @@
+# 本機資料與執行狀態
+data/
+output/
+tmp/
+logs/
+*.pdf
+*.xlsx
+*.xls
+*.sqlite*
+*.db
+*.log
+*.checkpoint.json
+snapshot.json
+snapshot.sha256
+
+# 憑證與機器設定
+.env
+.env.*
+!.env.example
+credentials*.json
+token*.json
+*.pem
+*.key
+.codex/
+.claude/
+.vscode/
+
+# Python環境與自動產生檔案
+.venv*/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# 本機交付物（已從outputs歸位，原路徑保留相容連結）
+deliverables/
+outputs/
+
+# 本機runtime與Windows加密權杖
+.local/
+*.dpapi

@@ -47,6 +47,7 @@
       background: transparent; border: none; color: #cbd5e1;
       padding: 8px 16px; border-radius: 8px; font-size: 0.92rem; cursor: pointer; transition: all 0.2s;
     }
+    a.nav-item { display: inline-flex; align-items: center; text-decoration: none; }
     .nav-item:hover, .nav-item.active { background: rgba(255, 255, 255, 0.12); color: #fff; font-weight: 600; }
 
     /* 單頁與卡片佈局 */
@@ -187,6 +188,8 @@
       <nav class="nav-links">
         <button type="button" class="nav-item active" id="nav-home" onclick="navigateTo('home')">首頁</button>
         <button type="button" class="nav-item" id="nav-form" onclick="navigateTo('form')">智慧檢測</button>
+        <a class="nav-item" href="/professional/">專業版資料庫</a>
+        <a class="nav-item" href="/statistics/五檔案統計分析_20261128.xlsx">統計活頁簿</a>
       </nav>
     </div>
   </header>

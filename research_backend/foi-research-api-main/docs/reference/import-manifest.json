@@ -1,0 +1,241 @@
+{
+  "imported_at": "2026-10-15T09:06:04.7572023Z",
+  "source_head": "5f85544aed175f4134822fa7e43cf31ca839a0b5",
+  "source_dirty": true,
+  "entries": [
+    {
+      "source": "foi_ods_crawler.py",
+      "path": "foi_ods_crawler.py",
+      "sha256": "2eb1a7d314874338eea0c5cf032fa597e53eab1e1429b397fe03d8c4066a4b3c"
+    },
+    {
+      "source": "foi_ods_scope.py",
+      "path": "foi_ods_scope.py",
+      "sha256": "d16218d3eddd0345fefcd1f1990de361247866d5a42833a06c957f7be2025cd7"
+    },
+    {
+      "source": "organize_foi_pdfs.py",
+      "path": "organize_foi_pdfs.py",
+      "sha256": "1e9c53b2ffb3e0e44e022f192876701deb74951059628a9525287edb39445baf",
+      "source_sha256": "4faa4c5e9c30e54e69db4e29c87b929ac20cdebb3fe81e61bdf52b5cda1ceaad",
+      "change": "移除多餘檔尾空行；未修改程式邏輯"
+    },
+    {
+      "source": "requirements.txt",
+      "path": "requirements.txt",
+      "sha256": "6fdc3a5208c1c019d6b2dba8268445ad142af7ca9e169e84febdff93b9c5e437",
+      "source_sha256": "097ea17120604c341f8079d92172ad16ac13549c5d41212029810803e98265e7",
+      "change": "移除多餘檔尾空行；未修改程式邏輯"
+    },
+    {
+      "source": "foi_screening/pyproject.toml",
+      "path": "screening/pyproject.toml",
+      "sha256": "baeae96a7678a7b0c8a1b77d5c370ffcce1f5155be06be9e4228b6399b15cd6d"
+    },
+    {
+      "source": "foi_screening/try_case.py",
+      "path": "screening/try_case.py",
+      "sha256": "a05340f664074f09ab583a61bca605378bf0655585781aaae70b4aa2121fbeb2"
+    },
+    {
+      "source": "tests/test_foi_ods_crawler.py",
+      "path": "tests/test_foi_ods_crawler.py",
+      "sha256": "ba0c5516810600d724102f50bd74b7321b5a69e4af8e1e52a6ca994a4e15f381"
+    },
+    {
+      "source": "tests/test_foi_ods_scope.py",
+      "path": "tests/test_foi_ods_scope.py",
+      "sha256": "57d00daa333d0e312af070222d0f922cb699088c39295043ecc6443203060f95"
+    },
+    {
+      "source": "tests/test_organize_foi_pdfs.py",
+      "path": "tests/test_organize_foi_pdfs.py",
+      "sha256": "90b5e04e26e09c9d798fd5b5f794bf70843974dda4557950a095ca212dc9d160"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/__init__.py",
+      "path": "screening/src/foi_screening/__init__.py",
+      "sha256": "edba07b06750c68f299da8ae51965d9d8f87d888324027b081e65ddc69a9965a"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/engine.py",
+      "path": "screening/src/foi_screening/engine.py",
+      "sha256": "9530abf9770bcffbe987604f0f388a572255c70033e139e923bdd564cfb98415"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/facts.py",
+      "path": "screening/src/foi_screening/facts.py",
+      "sha256": "3b4400d4c4724e67e7b3786b531e5195638b1dc3b9bbde85b161b45e12f6fc31"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/params.py",
+      "path": "screening/src/foi_screening/params.py",
+      "sha256": "bdb069f4bb911317b14e2af2c50cd0bf94ea1a6bd4adce2c8b20a987a32f9b57"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/periods.py",
+      "path": "screening/src/foi_screening/periods.py",
+      "sha256": "412dad47fab041a50f57dfa3e9a1262e1a13dfd5687f388bb61066f432e80211"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/results.py",
+      "path": "screening/src/foi_screening/results.py",
+      "sha256": "1145e1e132d3f26f39a1891f9c3ce4936698043bd5323af29563a8de9cb85c08"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/replay/__init__.py",
+      "path": "screening/src/foi_screening/replay/__init__.py",
+      "sha256": "d59d1e1b3ba887ed94685d935f20a0de1ff306f20924cd1aa902ec365a82311a"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/replay/__main__.py",
+      "path": "screening/src/foi_screening/replay/__main__.py",
+      "sha256": "a294bdf9e6428f8eac44c1cfc21caec5b32866abd65367d2dfd0087e43012ceb"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/replay/mapping.py",
+      "path": "screening/src/foi_screening/replay/mapping.py",
+      "sha256": "68a0945743c4467dd8e71e8ddb730ac26cf2f579a880c8efdfe8267f49ec3dc2"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/replay/report.py",
+      "path": "screening/src/foi_screening/replay/report.py",
+      "sha256": "8b42815d9bb2d4825203a00812972725271a6d62a694ea0f3d6ef803f1041c36"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/replay/runner.py",
+      "path": "screening/src/foi_screening/replay/runner.py",
+      "sha256": "d1757f43418e0eaafa719cd4c1fb9060d6b99987525061e29f78d27b75e78599"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/replay/source.py",
+      "path": "screening/src/foi_screening/replay/source.py",
+      "sha256": "5379a0db5a4412442acedf7e6772aecbb0ec20d5a0437c66fbd382e37fa43670"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/__init__.py",
+      "path": "screening/src/foi_screening/rules/__init__.py",
+      "sha256": "5fa0bc02829a7da6822423c2771b71fa6b61804b324388aa536440389f965c18"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/_common.py",
+      "path": "screening/src/foi_screening/rules/_common.py",
+      "sha256": "0cd1464211358ad065c6b3bc2cee70ec6a196634bd0a6f19c215df97e5dbf2e8"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/r01_1.py",
+      "path": "screening/src/foi_screening/rules/r01_1.py",
+      "sha256": "6578b28fbe8617fe7769d066ff8fc5854ddcee6413b2fdcd1de3a07b10cef3f6"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/r03.py",
+      "path": "screening/src/foi_screening/rules/r03.py",
+      "sha256": "7f04ff3160c134a068fc21e26dffbf33ba4d121482797726dcfeb138971b7935"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/r04.py",
+      "path": "screening/src/foi_screening/rules/r04.py",
+      "sha256": "30cc9c8dbff60c0af1e4904e9298fb726876b758ed6cd2ea43fd753a602f1a47"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/r05.py",
+      "path": "screening/src/foi_screening/rules/r05.py",
+      "sha256": "117cf4657d4ec002f7c8fb3b81a41e7536aa0c3e3a17a02be1226a98bc5c50f6"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/r07.py",
+      "path": "screening/src/foi_screening/rules/r07.py",
+      "sha256": "1f07045c1b9890ba7d80918364cfc97007d116124497a55bcc9890d74d7ca8f9"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/r08.py",
+      "path": "screening/src/foi_screening/rules/r08.py",
+      "sha256": "87c01feb201fcc0221fb63c55fb0cc60a247bc4054f0e8d0782b17710b41642c"
+    },
+    {
+      "source": "foi_screening/src/foi_screening/rules/r09_1.py",
+      "path": "screening/src/foi_screening/rules/r09_1.py",
+      "sha256": "74a381d55070a0f95398ab94fe31975e1f734aef46ab07d31659058b3924fb62"
+    },
+    {
+      "source": "foi_screening/tests/conftest.py",
+      "path": "screening/tests/conftest.py",
+      "sha256": "4e21ef7dd1b6865ccb27a115b6b655319b1bb9ee50d0c002484a7158a5b1a9ec"
+    },
+    {
+      "source": "foi_screening/tests/test_audit_core.py",
+      "path": "screening/tests/test_audit_core.py",
+      "sha256": "268248f2b95505c4d93b2283acfa8d7064cb552b913ffb88f6197210a33be442"
+    },
+    {
+      "source": "foi_screening/tests/test_engine.py",
+      "path": "screening/tests/test_engine.py",
+      "sha256": "0642bd1efba1f1c7757af61b7f4ca74a23c6323129bd9c965bb10c0925b63d72"
+    },
+    {
+      "source": "foi_screening/tests/test_facts.py",
+      "path": "screening/tests/test_facts.py",
+      "sha256": "257bec09ec4201a60201d020d57221d31ba7fded528938cdfddeebd15b719af5"
+    },
+    {
+      "source": "foi_screening/tests/test_legal_basis.py",
+      "path": "screening/tests/test_legal_basis.py",
+      "sha256": "6359a15459a7ec026a2b9ba7222cb6f232ff9fd3ac973501a2fde1dfd1c13ab0"
+    },
+    {
+      "source": "foi_screening/tests/test_partial_replay.py",
+      "path": "screening/tests/test_partial_replay.py",
+      "sha256": "a094d14526f729c915fd0d28e8ae5dcf7b6b0c204a9b7f16fe471c962faff082"
+    },
+    {
+      "source": "foi_screening/tests/test_periods.py",
+      "path": "screening/tests/test_periods.py",
+      "sha256": "73bb03050be8dc81a9ab3e1a159d8faca7a49da246c4248af82fef6fb40ef961"
+    },
+    {
+      "source": "foi_screening/tests/test_r01_1.py",
+      "path": "screening/tests/test_r01_1.py",
+      "sha256": "783d4ee6f057737a81616faf2fd357cd5df7f7877afefb03c7e662c748798a14"
+    },
+    {
+      "source": "foi_screening/tests/test_r03.py",
+      "path": "screening/tests/test_r03.py",
+      "sha256": "ee7a0128d5623fff56b884793ee166879682c2d8e6f3464f75cca768ccd44cf0"
+    },
+    {
+      "source": "foi_screening/tests/test_r04.py",
+      "path": "screening/tests/test_r04.py",
+      "sha256": "ade47b738806b72b43a4f42d83a0d3dd5e511cfd4fcaf0606699009f5e115ad0"
+    },
+    {
+      "source": "foi_screening/tests/test_r05.py",
+      "path": "screening/tests/test_r05.py",
+      "sha256": "f523a7eb3fef87e5f0fefa412d2daa9ccb9b4bc474ba183579fd2c0ebeed6d60"
+    },
+    {
+      "source": "foi_screening/tests/test_r07.py",
+      "path": "screening/tests/test_r07.py",
+      "sha256": "dd188cec69f0131904093ed130060c77005da1e9f6fe8646ab1e8fe228e60add"
+    },
+    {
+      "source": "foi_screening/tests/test_r08.py",
+      "path": "screening/tests/test_r08.py",
+      "sha256": "cdbbb3954c7c57decf5c18a9c0a0808cd3d4fae9b6d2eb8b016d0aedd536ceef"
+    },
+    {
+      "source": "foi_screening/tests/test_r09_1.py",
+      "path": "screening/tests/test_r09_1.py",
+      "sha256": "59a92bc4fbb37753bc2725fe9f66d48227a2e67c53c3b17f61b3c6ff8ef70568"
+    },
+    {
+      "source": "foi_screening/tests/test_replay_mapping.py",
+      "path": "screening/tests/test_replay_mapping.py",
+      "sha256": "58b01130d86ce116dbbb7181ab2f6fd8152f5b271c0a971413d9fe7695dbf426"
+    },
+    {
+      "source": "foi_screening/tests/test_replay_runner.py",
+      "path": "screening/tests/test_replay_runner.py",
+      "sha256": "ce8406dff826ed7fb87458a361e70c8788d6f1e3cffb69dd5f25a0c42918a119"
+    }
+  ]
+}

@@ -1,47 +1,63 @@
-# 前後端串接第一階段：五碼檢核 API
+# 前後端整合與本機驗收
 
-本地開發用 FastAPI 端點：`POST /api/v1/screening`。網頁送出流程已呼叫此端點；既有的 `/api/v1/analyze` 暫時保留相容，但不再由頁面使用。
+## 整合入口
 
-## 範圍
+`integrated_app.py` 是整合後唯一建議的本機啟動入口，由組長最新 `foi-research-api-main.zip` 提供的 FastAPI 做主服務，並掛入既有民眾版首頁及五碼檢核 API。原始 `main.py`、`screening_api.py`、`foi_screening/` 均保留。
 
-端點只執行組長規範允許的新整合五碼：R03、R04、R05、R07、R08。回應逐碼提供 `verdict`、`reason`、`remedy`、`legal_basis`、`computed` 等引擎資料。這不是受理保證或法律意見。
+| 網址 | 功能 | 資料來源 |
+|---|---|---|
+| `/` | 民眾版與五碼程序檢核 | 專題原有頁面及五碼引擎 |
+| `/professional/` | 專業版資料庫、統計圖表 | ZIP 內 5 份 CSV；新增「最新 R 碼 API」頁籤 |
+| `/api/v1/screening` | 民眾版五碼檢核 | 原有 R03、R04、R05、R07、R08 規則 |
+| `/api/v1/rcode/results` | 最新 R01–R09 分類結果查詢 | 組長最新 API 及本機資料根 |
+| `/api/v1/rcode/summary` | 與列表相同快照的統計 | 同上 |
+| `/api/v1/rcode/exports/main.csv` | 篩選後主表下載 | 同一查詢快照 |
+| `/statistics/五檔案統計分析_20261128.xlsx` | 下載這次五檔案統計與圖表 | 桌面 `outputs/statistics-2026-11-28` |
+| `/docs` | 最新 API 互動文件 | 組長最新 API |
 
-## 輸入欄位
+專業版的 CSV 衍生統計與最新 API 分類結果是兩個來源，介面會分開呈現，不會把 LLM 衍生標註與機器 R 碼結果混成同一統計母體。相似案件目前維持專業版原有關鍵字範本；此整合沒有宣稱為語意模型檢索。
 
-JSON 使用 snake_case。日期格式為 `YYYY-MM-DD`。可以省略未知欄位或明確傳 `null`；未知不會被當成「否」。
+## 第一次準備環境
 
-- `application_date`：預計申請日期；未提供時以服務端今天為預設值。
-- `has_complained`、`complaint_date`：是否已申訴、提出申訴日期。
-- `complaint_received_date`：業者實際收受申訴日期。現有網頁沒有此欄位，未回覆案件的 R04/R05 可能回資料不足；不得拿提出日期代替。
-- `business_replied`、`business_reply_date`、`reply_received_date`：回覆狀態、業者作成回覆日、申請人收受回覆日。現有「收到正式回覆日期」只能對應 `reply_received_date`。
-- `center_received_date`：評議中心實際收文日期；申請前通常未知。
-- `prior_evaluation`：曾否依本法申請評議及其結果。現有網頁未詢問，會保持未知。
-- `proceedings`：其他爭議處理程序。現有網頁欄位不足以完整描述程序種類、狀態、日期及是否涵蓋本案；不得把現有「法院判決／調解成立」選項直接當成完整程序清單。
-
-最小請求範例：
-
-```json
-{
-  "application_date": "2026-11-15",
-  "has_complained": true,
-  "complaint_date": "2026-10-01",
-  "business_replied": false
-}
-```
-
-本例未提供業者實際收受日，因此 R04/R05 可能為「資料不足」。
-
-## 測試與啟動
-
-在此資料夾以 PowerShell 執行：
+使用 PowerShell，在專題資料夾執行：
 
 ```powershell
-python -m unittest discover -s tests -p 'test_screening_api.py' -v
-python -m uvicorn main:app --host 127.0.0.1 --port 8000
+.\setup-local.ps1
 ```
 
-此端點目前只供本機同源開發，尚未加 Bearer 權杖；不要用 `0.0.0.0` 對外提供或部署。跨電腦／部署前須先依組長 API 契約加入權杖驗證。API 文件：`http://127.0.0.1:8000/docs`。前端與 API 同源時不需 CORS；若由其他網址提供頁面，啟動前設定精確來源，例如 `$env:FOI_ALLOWED_ORIGINS = 'http://localhost:5173'`，不要使用萬用字元。引擎完整回歸測試需安裝 `pytest` 後執行 `python -m pytest tests/foi_screening -q`。
+這會建立專題自己的 `.venv`，並依 `research_backend/foi-research-api-main/requirements-api.txt` 安裝固定版本，不會安裝到系統 Python。文件規格以 Python 3.12 為準；本機腳本也接受 Python 3.13。
 
-## 尚未完成
+## 啟動兩個網站與 API
 
-目前 5 項 unittest 涵蓋五碼範圍、未知資料保留、已知否的判定、日期驗證、前端欄位映射與 OpenAPI 路由登錄；另外已通過 Python 編譯及 Node.js 語法檢查。受執行環境的 loopback socket 權限限制，尚未完成瀏覽器至本機 API 的真實 HTTP 往返驗收。上游完整 pytest 回歸測試尚未執行，因目前環境沒有 pytest 且網路安裝受限。
+```powershell
+.\start-local.ps1
+```
+
+啟動腳本將 API 綁定在 `127.0.0.1:8000`，採用現有 `outputs/foi-crawl-114-2025-02-07` 作為只讀查詢／API 資料來源。API 啟動本身不會爬資料；不要對 `/api/v1/crawl-jobs` 送出 POST，除非已確認要新增爬取工作。
+
+本機權杖由啟動腳本每次重新產生並只存在該 PowerShell 程序環境。專業版新增的 API 查詢區會要求貼上這次啟動所顯示的權杖；頁面不把它寫入檔案或 `localStorage`。按 Ctrl+C 停止服務；重新啟動時會產生新權杖。
+
+## 自動整合驗收
+
+```powershell
+.\.venv\Scripts\python.exe tests\integration_smoke.py
+```
+
+此驗收會在暫存資料目錄啟動隔離的本機服務，檢查民眾版、專業版、統計活頁簿、Bearer 權杖、R 碼 API、五碼檢核及 API 文件，不會改寫既有爬蟲資料。
+
+## 手動驗收順序
+
+1. 開啟 `http://127.0.0.1:8000/`，確認民眾版首頁仍可進入「智慧檢測」並取得五碼結果。
+2. 由民眾版上方「專業版資料庫」前往 `/professional/`，確認 CSV 資料庫與圖表已載入。
+3. 在專業版「大數據統計儀表板」下載統計活頁簿；確認下載檔可開啟。
+4. 前往「最新 R 碼 API」，貼上本次權杖，先查全部結果，再試精確案號、R 碼與待確認篩選、翻頁及 CSV 下載。
+5. 未貼或貼錯權杖時應顯示授權錯誤；不應自動觸發爬蟲或分類。
+6. 開啟 `/docs`，確認五碼檢核和組長 API 路由都在同一服務中。
+
+## 資料口徑與限制
+
+- R01–R09 唯讀 API 以 PDF 版本計數，不等於正式 Case；多案號 PDF 保留其 aliases。
+- CSV 專業版及統計活頁簿是這次附檔的資料快照。API 新增資料不會自動改寫這些 CSV 或活頁簿。
+- 五碼檢核缺少的事實仍顯示資料不足／人工確認；不補猜值。
+- 目前只供同一台電腦本機試用。跨電腦、校內網路或部署前，需另行確認授權的服務網址、Bearer 權杖管理、精確 CORS 來源、HTTPS 與權限設計。
+- ZIP 內人工標註統計端點需要另行匯入授權快照；這次提供的 CSV 和主表不會自動冒充人工標註快照。

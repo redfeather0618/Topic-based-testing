@@ -1,0 +1,6 @@
+beautifulsoup4==4.15.0
+requests==2.34.2
+portalocker==4.4.0
+
+# 爬蟲完成下載後的 PDF 分類
+pypdf==6.1.3
