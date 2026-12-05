@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>金融消費評議資格智慧判定系統 | Ombudsman AI</title>
+  <title>評議梳 OmbudsComb | 金融消費評議資格智慧判定系統</title>
   <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Word 模板填充套件 -->
+  <script src="https://unpkg.com/pizzip@3.1.4/dist/pizzip.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/docxtemplater/3.37.11/docxtemplater.js"></script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -40,14 +43,13 @@
       border: 1px solid rgba(16, 185, 129, 0.4);
       display: flex; align-items: center; justify-content: center; color: #34d399;
     }
-    .brand-title { font-size: 1.05rem; font-weight: 700; color: #fff; display: block; line-height: 1.2; }
-    .brand-sub { font-size: 0.7rem; color: #94a3b8; letter-spacing: 0.05em; }
+    .brand-title { font-size: 1.15rem; font-weight: 800; color: #fff; display: block; line-height: 1.2; letter-spacing: 0.04em; }
+    .brand-sub { font-size: 0.72rem; color: #94a3b8; letter-spacing: 0.06em; font-weight: 600; }
     .nav-links { display: flex; gap: 6px; }
     .nav-item {
       background: transparent; border: none; color: #cbd5e1;
       padding: 8px 16px; border-radius: 8px; font-size: 0.92rem; cursor: pointer; transition: all 0.2s;
     }
-    a.nav-item { display: inline-flex; align-items: center; text-decoration: none; }
     .nav-item:hover, .nav-item.active { background: rgba(255, 255, 255, 0.12); color: #fff; font-weight: 600; }
 
     /* 單頁與卡片佈局 */
@@ -84,8 +86,8 @@
 
     /* 格線區塊 */
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+
     .rule-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; }
     .rule-icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
     .rule-tag { font-size: 0.75rem; font-weight: 700; margin-bottom: 4px; }
@@ -102,22 +104,22 @@
     .bar-seg.done { background: #10b981; }
 
     /* 表單元件 */
-    .form-group { margin-bottom: 20px; }
-    .form-label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; color: #334155; }
+    .form-group { margin-bottom: 18px; }
+    .form-label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 6px; color: #334155; }
     .req { color: #ef4444; margin-left: 2px; }
     .form-control {
-      width: 100%; padding: 10px 14px; border: 1px solid #cbd5e1;
-      border-radius: 10px; font-size: 0.95rem; background: #fff;
+      width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1;
+      border-radius: 10px; font-size: 0.92rem; background: #fff;
     }
     .form-control:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
-    .form-tip { font-size: 0.8rem; color: #64748b; margin-top: 6px; }
+    .form-tip { font-size: 0.78rem; color: #64748b; margin-top: 5px; }
     .notice-box {
       background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px;
-      padding: 14px; color: #1e40af; font-size: 0.85rem; margin-bottom: 20px;
+      padding: 12px 14px; color: #1e40af; font-size: 0.84rem; margin-bottom: 18px;
     }
     .terms-box {
       background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px;
-      padding: 14px; margin-top: 8px;
+      padding: 14px; margin-top: 12px;
     }
 
     .industry-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
@@ -161,6 +163,13 @@
       display: flex; align-items: flex-start; gap: 12px; padding: 14px;
       background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; margin-bottom: 12px; font-size: 0.9rem;
     }
+    .screening-rule-list { display: grid; gap: 10px; margin-top: 12px; }
+    .screening-rule-card { padding: 12px 14px; border: 1px solid #e2e8f0; border-radius: 12px; background: #f8fafc; }
+    .screening-rule-heading { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+    .screening-rule-card[data-state="clear"] .screening-rule-verdict { color: #059669; }
+    .screening-rule-card[data-state="blocked"] .screening-rule-verdict { color: #dc2626; }
+    .screening-rule-card[data-state="unknown"] .screening-rule-verdict { color: #d97706; }
+    .screening-rule-card p { color: #64748b; font-size: 0.82rem; margin-top: 6px; line-height: 1.55; }
 
     #toast {
       position: fixed; top: 20px; right: 20px; background: #0f172a; color: #fff;
@@ -181,15 +190,14 @@
       <div class="brand" onclick="navigateTo('home')">
         <div class="brand-icon"><i data-lucide="scale"></i></div>
         <div>
-          <span class="brand-title">金融消費評議判定</span>
-          <span class="brand-sub">OMBUDSMAN ASSISTANT</span>
+          <span class="brand-title">評議梳</span>
+          <span class="brand-sub">OMBUDSCOMB</span>
         </div>
       </div>
       <nav class="nav-links">
         <button type="button" class="nav-item active" id="nav-home" onclick="navigateTo('home')">首頁</button>
         <button type="button" class="nav-item" id="nav-form" onclick="navigateTo('form')">智慧檢測</button>
-        <a class="nav-item" href="/professional/">專業版資料庫</a>
-        <a class="nav-item" href="/statistics/五檔案統計分析_20261128.xlsx">統計活頁簿</a>
+        <a class="nav-item" href="./professional/" style="text-decoration:none;display:inline-flex;align-items:center">專業機構版</a>
       </nav>
     </div>
   </header>
@@ -204,12 +212,12 @@
       <div class="hero-banner">
         <div class="hero-badge">
           <i data-lucide="shield-check" style="width:14px; height:14px;"></i>
-          依據金融消費者保護法第 13 條規定設計
+          評議梳 OmbudsComb｜依據金融消費者保護法第 13 條規定設計
         </div>
         <div class="hero-title">金融爭議能申請評議嗎？</div>
         <div class="hero-highlight">3 分鐘智慧判定法規門檻</div>
         <div class="hero-desc">
-          在向主管機關「金融消費評議中心」正式申請前，先透過系統檢測您的爭議是否已符合「先行申訴程序」、「30 天等待期」與「60 天法定期限」。
+          透過「評議梳 OmbudsComb」梳理您的金融爭議脈絡，在向財團法人金融消費評議中心正式送件前，快速檢核是否已符合「先行申訴程序」、「30 天等待期」與「60 天法定期限」，並一鍵生成正式申請書。
         </div>
         <div class="hero-btns">
           <button type="button" class="btn-hero-primary" onclick="startFreshAssessment()">
@@ -289,8 +297,8 @@
 
           <div class="grid-2">
             <div class="form-group">
-              <label for="institutionName" class="form-label">2. 金融機構名稱<span class="req">*</span></label>
-              <input type="text" id="institutionName" name="institutionName" class="form-control" placeholder="例如：玉山商業銀行">
+              <label for="institutionName" class="form-label">2. 金融機構名稱 (申請書相對人)<span class="req">*</span></label>
+              <input type="text" id="institutionName" name="institutionName" class="form-control" placeholder="例如：玉山商業銀行股份有限公司">
             </div>
             <div class="form-group">
               <label for="issueCategory" class="form-label">3. 爭議類別主軸<span class="req">*</span></label>
@@ -367,14 +375,22 @@
           </div>
 
           <div class="form-group">
-            <label for="incidentDetail" class="form-label">3. 爭議經過事實陳述<span class="req">*</span></label>
+            <label for="incidentDetail" class="form-label">3. 爭議經過事實陳述 (將自動帶入申請書第叁欄)<span class="req">*</span></label>
             <textarea id="incidentDetail" name="incidentDetail" rows="4" class="form-control" placeholder="請精簡描述爭議始末（何時被扣款、如何與客服溝通、爭端點等）..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">4. 是否同意評議中心試行調處？（申請書第陸欄）</label>
+            <div style="display: flex; gap: 20px; font-size: 0.9rem;">
+              <label style="cursor: pointer;"><input type="radio" name="agreeMediation" value="同意" checked> 同意試行調處</label>
+              <label style="cursor: pointer;"><input type="radio" name="agreeMediation" value="不同意"> 不同意</label>
+            </div>
           </div>
 
           <div class="terms-box">
             <label style="display: flex; align-items: flex-start; gap: 8px; font-size: 0.85rem; color: #475569; cursor: pointer;">
               <input type="checkbox" id="agreeTerms" checked style="margin-top: 3px;">
-              <span>我了解此工具為評估法規適格性之輔助工具，不代表評議委員會最終決議。</span>
+              <span>我了解「評議梳 OmbudsComb」為評估法規適格性之輔助工具，不代表評議委員會最終決議。</span>
             </label>
           </div>
         </div>
@@ -397,10 +413,10 @@
     <section id="page-result" class="page-section">
       <div id="resBanner" class="res-banner">
         <div>
-          <div class="res-badge" id="resBadge"><i data-lucide="badge-check" style="width:14px; height:14px;"></i> 五碼程序條件檢核</div>
-          <h2 id="resTitle" style="font-size: 1.8rem; font-weight: 800; margin-bottom: 6px;">程序條件檢核結果</h2>
+          <div class="res-badge" id="resBadge"><i data-lucide="badge-check" style="width:14px; height:14px;"></i> 評議梳 OmbudsComb｜適格性判定完成</div>
+          <h2 id="resTitle" style="font-size: 1.8rem; font-weight: 800; margin-bottom: 6px;">符合申請資格（可立即送件）</h2>
           <p id="resDesc" style="color: rgba(255,255,255,0.92); font-size: 0.95rem; max-width: 600px;">
-            此結果僅依已提供的案件事實檢查指定程序條件；資料不足或未涵蓋項目仍需補充或人工確認。
+            您已完備向金融機構先行申訴之法定前置程序，且時效座落在法定期限之內，可具狀向評議中心提出評議申請。
           </p>
         </div>
         <div id="resTimeBox" class="res-timebox">
@@ -413,8 +429,47 @@
       <div class="grid-2">
         <!-- 左：動態檢核清單 -->
         <div class="card">
-          <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 16px;">五碼程序檢查結果</h3>
-          <div id="screeningResults" aria-live="polite"></div>
+          <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 16px;">法定門檻檢驗逐項明細</h3>
+
+          <div class="check-item" id="check-complain">
+            <i data-lucide="check-circle" style="color:#059669; width: 20px; height: 20px; flex-shrink: 0;"></i>
+            <div>
+              <strong id="check-complain-title">先行申訴程序完備</strong>
+              <div style="color:#64748b; font-size: 0.82rem; margin-top: 2px;" id="check-complain-desc">已確認向受爭議之金融機構送交申訴。</div>
+            </div>
+          </div>
+
+          <div class="check-item" id="check-time">
+            <i data-lucide="check-circle" style="color:#059669; width: 20px; height: 20px; flex-shrink: 0;"></i>
+            <div>
+              <strong id="check-time-title">法定救濟時效檢核</strong>
+              <div style="color:#64748b; font-size: 0.82rem; margin-top: 2px;" id="check-time-desc">業者回覆未逾 60 天法定救濟時效。</div>
+            </div>
+          </div>
+
+          <div class="check-item" id="check-court">
+            <i data-lucide="check-circle" style="color:#059669; width: 20px; height: 20px; flex-shrink: 0;"></i>
+            <div>
+              <strong id="check-court-title">未受司法判決既判力拘束</strong>
+              <div style="color:#64748b; font-size: 0.82rem; margin-top: 2px;" id="check-court-desc">該案件非屬法院已判決確定、或民事調解成立之案件。</div>
+            </div>
+          </div>
+
+          <div id="screeningResults" style="margin-top:20px;" aria-live="polite">
+            <h3 style="font-size:1.05rem; font-weight:700; margin-bottom:8px;">五碼程序檢核結果</h3>
+            <p id="screeningNotice" style="color:#64748b; font-size:0.82rem; line-height:1.55;">依目前表單可提供的資訊檢核；缺少的案件事實會標示資料不足或需人工確認。</p>
+            <div id="screeningRuleList" class="screening-rule-list"></div>
+          </div>
+
+          <div class="check-item">
+            <i data-lucide="info" style="color:#2563eb; width: 20px; height: 20px; flex-shrink: 0;"></i>
+            <div>
+              <strong>一定額度拘束力分析</strong>
+              <div style="color:#64748b; font-size: 0.82rem; margin-top: 2px;" id="resBindingDetail">
+                爭議金額在法定 120 萬元以內，若評議成立且您同意，金融機構必須無條件接受。
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- 右：案件摘要與後續操作 -->
@@ -434,8 +489,8 @@
           <div class="card">
             <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 12px;">下一步行動建議</h3>
             <div style="display: flex; flex-direction: column; gap: 10px;">
-              <button type="button" id="downloadApplicationBtn" class="btn btn-accent" style="justify-content: center;">
-                <i data-lucide="download"></i> 下載評議申請書
+              <button type="button" id="downloadApplicationBtn" class="btn btn-accent" onclick="generateDocxFromTemplate()" style="justify-content: center;">
+                <i data-lucide="download"></i> 下載評議申請書 (.docx)
               </button>
               <button type="button" class="btn btn-primary" onclick="copyResultReport()" style="justify-content: center;">
                 <i data-lucide="copy"></i> 複製本案分析結論摘要
@@ -453,23 +508,22 @@
 
   <footer class="footer">
     <div class="container">
-      依中華民國《金融消費者保護法》及其施行細則所設計之資格檢核工具
+      評議梳 OmbudsComb｜依中華民國《金融消費者保護法》及其施行細則設計
     </div>
   </footer>
 
   <script>
     let currentStep = 1;
-    let lastScreeningResult = null;
+    let screeningApiAvailable = false;
 
     // 1. 頁面切換
     function navigateTo(pageId) {
       document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
       document.querySelectorAll('.nav-item').forEach(btn => btn.classList.remove('active'));
-      
+
       const targetSec = document.getElementById(`page-${pageId}`);
       if (targetSec) targetSec.classList.add('active');
 
-      // 導航列高亮對應：首頁對應 nav-home，表單與結果頁統一對應 nav-form (智慧檢測)
       const navKey = (pageId === 'home') ? 'home' : 'form';
       const targetNav = document.getElementById(`nav-${navKey}`);
       if (targetNav) targetNav.classList.add('active');
@@ -500,7 +554,7 @@
       document.getElementById('stepTitle').innerText = titles[currentStep - 1];
 
       document.getElementById('prevStepBtn').style.display = (currentStep === 1) ? 'none' : 'inline-flex';
-      
+
       const nextBtn = document.getElementById('nextStepBtn');
       if (currentStep === 3) {
         nextBtn.innerHTML = `<span>開始智能判定</span> <i data-lucide="check-circle"></i>`;
@@ -573,16 +627,18 @@
           return;
         }
 
-        const submitButton = document.getElementById('nextStepBtn');
-        submitButton.disabled = true;
+        const nextButton = document.getElementById('nextStepBtn');
+        nextButton.disabled = true;
+        nextButton.innerHTML = '<span>正在檢核…</span>';
         try {
           await executeAssessment();
           navigateTo('result');
         } catch (err) {
           console.error('Assessment error:', err);
-          showToast(`判定失敗：${err.message || '請稍後重試'}`);
+          showToast('檢核服務暫時無法使用，請確認網站服務已啟動後重試。');
         } finally {
-          submitButton.disabled = false;
+          nextButton.disabled = false;
+          renderStepUI();
         }
       }
     }
@@ -606,7 +662,7 @@
       const d15 = new Date(today); d15.setDate(today.getDate() - 15);
       const toISO = (d) => d.toISOString().split('T')[0];
 
-      document.getElementById('institutionName').value = '玉山商業銀行';
+      document.getElementById('institutionName').value = '玉山商業銀行股份有限公司';
       document.getElementById('issueCategory').value = '信用卡未授權扣款/盜刷';
       document.querySelector('input[name="hasComplained"][value="yes"]').checked = true;
       toggleComplainSection(true);
@@ -617,7 +673,7 @@
       document.querySelector('input[name="courtStatus"][value="no"]').checked = true;
       document.getElementById('incidentDate').value = toISO(d35);
       document.getElementById('claimAmount').value = 85000;
-      document.getElementById('incidentDetail').value = '接獲多筆未授權之境外網站扣款，立即進線客服要求列爭議款遭拒，銀行回函認定應由持卡人全額負擔。';
+      document.getElementById('incidentDetail').value = '申請人於深夜接獲多筆未經本人授權之境外網站刷卡簡訊，隨即進線相對人客服中心掛失並聲明非本人消費，惟相對人書面回函仍認定應由持卡人全額負擔，故依法申請評議。';
       document.getElementById('agreeTerms').checked = true;
       showToast('已填入符合法規門檻之測試範例');
     }
@@ -645,110 +701,336 @@
         courtDetermined: document.querySelector('input[name="courtStatus"]:checked').value === 'yes',
         incidentDate: document.getElementById('incidentDate').value,
         claimAmount: Number(document.getElementById('claimAmount').value || 0),
-        incidentDetail: document.getElementById('incidentDetail').value.trim()
+        incidentDetail: document.getElementById('incidentDetail').value.trim(),
+        agreeMediation: document.querySelector('input[name="agreeMediation"]:checked').value
       };
     }
 
-    function localDateISO(value) {
-      const year = value.getFullYear();
-      const month = String(value.getMonth() + 1).padStart(2, '0');
-      const day = String(value.getDate()).padStart(2, '0');
-      return `${year}-${month}-${day}`;
+    function evaluateStatutoryRules(data) {
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const MS_PER_DAY = 1000 * 60 * 60 * 24;
+      const isBindingLimit = data.claimAmount <= 1200000;
+
+      if (data.courtDetermined) {
+        return { status: 'ineligible_court', isBindingLimit, daysNumber: 0, deadlineStr: '' };
+      }
+      if (!data.hasComplained) {
+        return { status: 'ineligible_nocomplain', isBindingLimit, daysNumber: 0, deadlineStr: '' };
+      }
+
+      const compDate = new Date(data.complainDate);
+      compDate.setHours(0, 0, 0, 0);
+
+      if (data.replyStatus === 'not_replied') {
+        const daysSinceComplain = Math.floor((today - compDate) / MS_PER_DAY);
+        if (daysSinceComplain < 30) {
+          const canApplyDate = new Date(compDate);
+          canApplyDate.setDate(canApplyDate.getDate() + 30);
+          return {
+            status: 'pending_wait',
+            isBindingLimit,
+            daysNumber: 30 - daysSinceComplain,
+            deadlineStr: canApplyDate.toLocaleDateString('zh-TW')
+          };
+        } else {
+          const expireDate = new Date(compDate);
+          expireDate.setDate(expireDate.getDate() + 90);
+          const daysLeft = Math.floor((expireDate - today) / MS_PER_DAY);
+          if (daysLeft < 0) {
+            return {
+              status: 'ineligible_timeout',
+              isBindingLimit,
+              daysNumber: Math.abs(daysLeft),
+              deadlineStr: expireDate.toLocaleDateString('zh-TW')
+            };
+          }
+          return {
+            status: 'eligible_unreplied',
+            isBindingLimit,
+            daysNumber: daysLeft,
+            deadlineStr: expireDate.toLocaleDateString('zh-TW')
+          };
+        }
+      } else {
+        const repDate = new Date(data.replyDate);
+        repDate.setHours(0, 0, 0, 0);
+        const deadline = new Date(repDate);
+        deadline.setDate(deadline.getDate() + 60);
+
+        const daysLeft = Math.floor((deadline - today) / MS_PER_DAY);
+        if (daysLeft < 0) {
+          return {
+            status: 'ineligible_timeout',
+            isBindingLimit,
+            daysNumber: Math.abs(daysLeft),
+            deadlineStr: deadline.toLocaleDateString('zh-TW')
+          };
+        }
+        return {
+          status: 'eligible_replied',
+          isBindingLimit,
+          daysNumber: daysLeft,
+          deadlineStr: deadline.toLocaleDateString('zh-TW')
+        };
+      }
     }
 
     async function executeAssessment() {
       const formData = collectFormData();
-      const hasComplaint = formData.hasComplained;
-      const isReplied = formData.replyStatus === 'replied_rejected';
-      const payload = {
-        application_date: localDateISO(new Date()),
-        has_complained: hasComplaint,
-        complaint_date: hasComplaint ? (formData.complainDate || null) : null,
-        // 現有表單沒有「業者實際收受申訴日」，未知保持 null，不以提出日代替。
+      const result = evaluateStatutoryRules(formData);
+
+      const screeningPayload = {
+        application_date: new Date().toISOString().slice(0, 10),
+        has_complained: formData.hasComplained,
+        complaint_date: formData.hasComplained ? (formData.complainDate || null) : null,
         complaint_received_date: null,
-        business_replied: hasComplaint ? isReplied : null,
+        business_replied: formData.hasComplained ? formData.replyStatus !== 'not_replied' : null,
         business_reply_date: null,
-        reply_received_date: hasComplaint && isReplied ? (formData.replyDate || null) : null,
+        reply_received_date: formData.hasComplained && formData.replyStatus !== 'not_replied'
+          ? (formData.replyDate || null)
+          : null,
         center_received_date: null,
-        // 現有表單未詢問前次評議與其他處理程序，交由引擎回報資料不足。
         prior_evaluation: null,
         proceedings: null
       };
 
-      const response = await fetch('/api/v1/screening', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-      const body = await response.json().catch(() => ({}));
-      if (!response.ok) {
-        const detail = Array.isArray(body.detail)
-          ? body.detail.map(item => item.msg).join('；')
-          : (body.detail || body.error?.message || `HTTP ${response.status}`);
-        throw new Error(detail);
+      screeningApiAvailable = false;
+      try {
+        const screeningResponse = await fetch('/api/v1/screening', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(screeningPayload)
+        });
+        if (!screeningResponse.ok) {
+          throw new Error(`Screening API returned ${screeningResponse.status}`);
+        }
+        const screeningData = await screeningResponse.json();
+        screeningApiAvailable = true;
+        renderScreeningResults(screeningData);
+      } catch (error) {
+        console.warn('Five-code screening API unavailable:', error);
+        renderScreeningUnavailable();
       }
 
-      lastScreeningResult = body;
       document.getElementById('sumInd').innerText = formData.industry;
       document.getElementById('sumInst').innerText = formData.institutionName;
       document.getElementById('sumCat').innerText = formData.issueCategory;
       document.getElementById('sumAmt').innerText = 'NT$ ' + formData.claimAmount.toLocaleString();
-      renderResultView(body);
+
+      const bindingDetail = document.getElementById('resBindingDetail');
+      if (result.isBindingLimit) {
+        bindingDetail.innerText = `爭議金額 NT$ ${formData.claimAmount.toLocaleString()} 在法定上限（120萬元）以內，若評議成立且您同意，金融機構必須無條件接受。`;
+      } else {
+        bindingDetail.innerText = `爭議金額 NT$ ${formData.claimAmount.toLocaleString()} 超過法定拘束力上限（120萬元），評議成立後金融機構得選擇是否接受。`;
+      }
+
+      renderResultView(result);
+    }
+
+    function renderScreeningResults(data) {
+      const notice = document.getElementById('screeningNotice');
+      const list = document.getElementById('screeningRuleList');
+      notice.textContent = data.notice || '結果只涵蓋五碼；資料不足及自陳事實會依引擎標示。';
+      list.replaceChildren();
+
+      for (const rule of data.results || []) {
+        const card = document.createElement('article');
+        const verdictText = rule.verdict || '結果未知';
+        const isUnknown = /資料不足|人工確認/.test(verdictText);
+        const isBlocked = /有障礙/.test(verdictText);
+        card.className = 'screening-rule-card';
+        card.dataset.state = isUnknown ? 'unknown' : (isBlocked ? 'blocked' : 'clear');
+
+        const heading = document.createElement('div');
+        heading.className = 'screening-rule-heading';
+        const label = document.createElement('strong');
+        label.textContent = `${rule.code} ${rule.name}`;
+        const verdict = document.createElement('strong');
+        verdict.className = 'screening-rule-verdict';
+        verdict.textContent = verdictText;
+        heading.append(label, verdict);
+        card.appendChild(heading);
+
+        const reason = document.createElement('p');
+        reason.textContent = rule.reason || '';
+        card.appendChild(reason);
+        if (rule.remedy) {
+          const remedy = document.createElement('p');
+          remedy.textContent = `補充說明：${rule.remedy}`;
+          card.appendChild(remedy);
+        }
+        list.appendChild(card);
+      }
+    }
+
+    function renderScreeningUnavailable() {
+      document.getElementById('screeningNotice').textContent =
+        '目前無法連線五碼檢核 API。請以整合服務網址開啟本頁；此時不會把 API 未連線誤顯示成「資料不足」。';
+      document.getElementById('screeningRuleList').replaceChildren();
+    }
+
+    function setCheckItemState(prefix, passed, title, desc) {
+      const item = document.getElementById(prefix);
+      const icon = item.querySelector('i');
+      document.getElementById(`${prefix}-title`).innerText = title;
+      document.getElementById(`${prefix}-desc`).innerText = desc;
+
+      if (icon) {
+        if (passed === true) {
+          icon.setAttribute('data-lucide', 'check-circle');
+          icon.style.color = '#059669';
+        } else if (passed === 'warn') {
+          icon.setAttribute('data-lucide', 'clock');
+          icon.style.color = '#d97706';
+        } else {
+          icon.setAttribute('data-lucide', 'x-circle');
+          icon.style.color = '#dc2626';
+        }
+      }
     }
 
     function renderResultView(res) {
-      const results = document.getElementById('screeningResults');
-      results.replaceChildren();
-      let blocked = 0;
-      let needsInput = 0;
+      const banner = document.getElementById('resBanner');
+      const title = document.getElementById('resTitle');
+      const desc = document.getElementById('resDesc');
+      const timeBox = document.getElementById('resTimeBox');
+      const timeLabel = document.getElementById('resTimeLabel');
+      const daysEl = document.getElementById('resDays');
+      const deadlineEl = document.getElementById('resDeadline');
 
-      res.results.forEach(result => {
-        const item = document.createElement('div');
-        item.className = 'check-item';
-        item.style.alignItems = 'flex-start';
-        item.style.marginBottom = '14px';
+      if (res.status === 'eligible_replied' || res.status === 'eligible_unreplied') {
+        banner.style.background = 'linear-gradient(135deg, #047857 0%, #059669 100%)';
+        title.innerText = '符合申請資格（可立即送件）';
+        desc.innerText = res.status === 'eligible_replied'
+          ? '您已完備向金融機構先行申訴之法定前置程序，且申請時間完全座落在收到回覆後 60 日法定期限內，可立即提出評議申請。'
+          : '業者受理申訴已逾 30 日仍未回覆，依法視同申訴未獲妥適處理，您已可直接向評議中心具狀申請評議。';
 
-        const icon = document.createElement('i');
-        const isBlocked = result.verdict === '有障礙';
-        const isClear = result.verdict === '無此障礙';
-        if (isBlocked) blocked++;
-        if (!isBlocked && !isClear) needsInput++;
-        icon.setAttribute('data-lucide', isBlocked ? 'circle-x' : (isClear ? 'circle-check' : 'circle-help'));
-        icon.style.cssText = `color:${isBlocked ? '#dc2626' : (isClear ? '#059669' : '#d97706')}; width:20px; height:20px; flex-shrink:0; margin-top:2px;`;
+        timeBox.style.display = 'block';
+        timeLabel.innerText = '評議申請時限剩餘';
+        daysEl.innerText = `${res.daysNumber} 天`;
+        deadlineEl.innerText = `法定期限截止日：${res.deadlineStr}`;
 
-        const content = document.createElement('div');
-        const title = document.createElement('strong');
-        title.textContent = `${result.code} ${result.name}：${result.verdict}`;
-        const reason = document.createElement('div');
-        reason.style.cssText = 'color:#64748b; font-size:0.82rem; margin-top:4px;';
-        reason.textContent = result.reason;
-        content.append(title, reason);
-        if (result.remedy) {
-          const remedy = document.createElement('div');
-          remedy.style.cssText = 'color:#475569; font-size:0.82rem; margin-top:4px;';
-          remedy.textContent = `補充說明：${result.remedy}`;
-          content.append(remedy);
-        }
-        if (result.self_declared) {
-          const warning = document.createElement('div');
-          warning.style.cssText = 'color:#b45309; font-size:0.78rem; margin-top:4px;';
-          warning.textContent = '此項依使用者填答，系統無法自行查證。';
-          content.append(warning);
-        }
-        item.append(icon, content);
-        results.append(item);
-      });
+        setCheckItemState('check-complain', true, '先行申訴程序完備', '已確認向受爭議金融機構提出正式申訴。');
+        setCheckItemState('check-time', true, '符合法定救濟時效', `距離法定 60 日申請截止日（${res.deadlineStr}）尚餘 ${res.daysNumber} 天。`);
+        setCheckItemState('check-court', true, '未受司法判決既判力拘束', '本案未經法院確定判決或調解成立。');
 
-      document.getElementById('resTitle').innerText = blocked
-        ? `檢核發現 ${blocked} 項需留意的程序條件`
-        : (needsInput ? '部分條件需要補充資料或人工確認' : '五碼程序條件檢核完成');
-      document.getElementById('resDesc').innerText =
-        `${res.notice} 本次表單未提供前次評議結果、其他處理程序及業者實際收受申訴日期等資料；相關規則會標示資料不足。`;
-      document.getElementById('resTimeBox').style.display = 'none';
-      document.getElementById('resBanner').style.background = blocked
-        ? 'linear-gradient(135deg, #b91c1c 0%, #dc2626 100%)'
-        : (needsInput ? 'linear-gradient(135deg, #b45309 0%, #d97706 100%)' : 'linear-gradient(135deg, #047857 0%, #059669 100%)');
+      } else if (res.status === 'pending_wait') {
+        banner.style.background = 'linear-gradient(135deg, #d97706 0%, #f59e0b 100%)';
+        title.innerText = '暫未符合（業者 30 日處理期中）';
+        desc.innerText = '依《金融消費者保護法》第 13 條規定，申訴後須給予金融業者 30 日合理調查期間。請待期滿後若仍未獲回覆或不服結果再行送件。';
+
+        timeBox.style.display = 'block';
+        timeLabel.innerText = '距離可申請評議尚需等待';
+        daysEl.innerText = `${res.daysNumber} 天`;
+        deadlineEl.innerText = `預計最早可送件日：${res.deadlineStr}`;
+
+        setCheckItemState('check-complain', true, '先行申訴程序已啟動', '已向金融機構提出申訴，目前處於法定調查期間。');
+        setCheckItemState('check-time', 'warn', '30 天等待期尚未屆滿', `需再等待 ${res.daysNumber} 天（至 ${res.deadlineStr}）後方符合受理條件。`);
+        setCheckItemState('check-court', true, '未受司法判決既判力拘束', '本案未經法院確定判決或調解成立。');
+
+      } else if (res.status === 'ineligible_nocomplain') {
+        banner.style.background = 'linear-gradient(135deg, #b91c1c 0%, #dc2626 100%)';
+        title.innerText = '不符合資格（請先向業者提出正式申訴）';
+        desc.innerText = '金融消費評議屬於二次救濟程序。在未先向金融機構提出正式申訴前，評議中心將依法直接作成不受理決議。';
+        timeBox.style.display = 'none';
+
+        setCheckItemState('check-complain', false, '欠缺先行申訴程序', '尚未向金融機構提出正式申訴，不符法定受理要件。');
+        setCheckItemState('check-time', 'warn', '時效尚未起算', '須於正式向業者提出申訴後，方開始計算 30 日處理期。');
+        setCheckItemState('check-court', true, '未受司法判決既判力拘束', '本案未經法院確定判決或調解成立。');
+
+      } else if (res.status === 'ineligible_timeout') {
+        banner.style.background = 'linear-gradient(135deg, #b91c1c 0%, #dc2626 100%)';
+        title.innerText = '不符合資格（已逾 60 天法定期限）';
+        desc.innerText = `本案法定申請期限已於 ${res.deadlineStr} 屆滿（逾期 ${res.daysNumber} 天）。依金保法第 13 條規定，逾期評議中心將不予受理，建議改循鄉鎮市調解或民事訴訟途徑。`;
+        timeBox.style.display = 'none';
+
+        setCheckItemState('check-complain', true, '先行申訴程序完備', '已確認向金融機構提出申訴。');
+        setCheckItemState('check-time', false, '已逾法定 60 日申請期限', `法定截止日為 ${res.deadlineStr}，目前已逾期 ${res.daysNumber} 天。`);
+        setCheckItemState('check-court', true, '未受司法判決既判力拘束', '本案未經法院確定判決或調解成立。');
+
+      } else if (res.status === 'ineligible_court') {
+        banner.style.background = '#475569';
+        title.innerText = '不符合資格（已受法院判決確定）';
+        desc.innerText = '本案已由法院判決確定或調解成立，具有一事不再理之既判力，評議中心依法不得受理重複審理。';
+        timeBox.style.display = 'none';
+
+        setCheckItemState('check-complain', true, '前置程序檢核', '已紀錄申訴狀態。');
+        setCheckItemState('check-time', true, '時效檢核', '不適用。');
+        setCheckItemState('check-court', false, '已受司法確定判決拘束', '依金保法第 24 條規定，已判決確定案件不予受理。');
+      }
+
+      if (!screeningApiAvailable && (res.status === 'eligible_replied' || res.status === 'eligible_unreplied')) {
+        banner.style.background = 'linear-gradient(135deg, #b45309 0%, #d97706 100%)';
+        title.innerText = '基本條件初步符合；完整檢核尚未完成';
+        desc.innerText = '目前結果只檢視表單提供的申訴、日期與法院資訊。五碼程序檢核 API 未連線，R03、R04、R05、R07、R08 尚未判定，因此不能據此確認完整受理資格；請以整合服務網址重新檢核。';
+      }
+
       if (window.lucide) lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 5. 一鍵下載申請書 (從同資料夾讀取 template.docx 並填入案件資料，個資欄保留空白)
+    // =========================================================================
+    function toROCDateString(isoDateStr) {
+      if (!isoDateStr) return '    年    月    日';
+      const d = new Date(isoDateStr);
+      if (isNaN(d.getTime())) return '    年    月    日';
+      return `${d.getFullYear() - 1911} 年 ${d.getMonth() + 1} 月 ${d.getDate()} 日`;
+    }
+
+    async function generateDocxFromTemplate() {
+      const data = collectFormData();
+
+      // 對應 template.docx 內的變數標籤
+      const templateContext = {
+        institutionName: data.institutionName || '',
+        claimTarget: `請求相對人賠償新台幣 ${data.claimAmount.toLocaleString()} 元整。`,
+        incidentDetail: data.incidentDetail || '',
+        complainDate: toROCDateString(data.complainDate),
+        issueCategory: data.issueCategory || '',
+        replyStatusText: data.replyStatus === 'replied_rejected'
+          ? `相對人於 ${toROCDateString(data.replyDate)} 回覆，惟處理結果未獲妥適解決，申請人無法接受。`
+          : `申請人於 ${toROCDateString(data.complainDate)} 提出申訴，已逾 30 日仍未獲相對人妥適回覆。`,
+        mediationCheck: data.agreeMediation === '同意' ? '☑同意  □不同意' : '□同意  ☑不同意',
+        todayROC: toROCDateString(new Date().toISOString().split('T')[0])
+      };
+
+      try {
+        showToast('正在讀取申請書模板並填入案件資料...');
+        const response = await fetch('./template.docx');
+        if (!response.ok) {
+          throw new Error('找不到 template.docx 模板檔案');
+        }
+
+        const arrayBuffer = await response.arrayBuffer();
+        const zip = new PizZip(arrayBuffer);
+        const doc = new window.docxtemplater(zip, {
+          paragraphLoop: true,
+          linebreaks: true
+        });
+
+        doc.render(templateContext);
+
+        const outBlob = doc.getZip().generate({
+          type: 'blob',
+          mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+        });
+
+        const url = URL.createObjectURL(outBlob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = `評議梳_OmbudsComb_金融消費評議申請書_${data.institutionName || '草稿'}.docx`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+
+        showToast('申請書下載完成！');
+      } catch (error) {
+        console.error(error);
+        showToast('讀取 template.docx 失敗，請確認檔案已上傳至同資料夾');
+      }
     }
 
     function copyResultReport() {
@@ -757,10 +1039,7 @@
       const amt = document.getElementById('sumAmt').innerText;
       const title = document.getElementById('resTitle').innerText;
       const desc = document.getElementById('resDesc').innerText;
-      const ruleLines = (lastScreeningResult?.results || []).map(item =>
-        `${item.code} ${item.name}：${item.verdict}\n${item.reason}${item.remedy ? `\n補救：${item.remedy}` : ''}`
-      ).join('\n');
-      const text = `【金融消費評議五碼檢核摘要】\n對象：${inst}\n類別：${cat}\n請求金額：${amt}\n檢核總結：${title}\n${ruleLines}\n說明：${desc}`;
+      const text = `【評議梳 OmbudsComb｜金融消費評議判定摘要】\n對象：${inst}\n類別：${cat}\n請求金額：${amt}\n判定結果：${title}\n說明：${desc}`;
       navigator.clipboard.writeText(text).then(() => {
         showToast('已複製分析結論至剪貼簿！');
       });
@@ -770,7 +1049,7 @@
       const t = document.getElementById('toast');
       t.innerText = msg;
       t.style.display = 'block';
-      setTimeout(() => { t.style.display = 'none'; }, 3000);
+      setTimeout(() => { t.style.display = 'none'; }, 3200);
     }
 
     window.addEventListener('DOMContentLoaded', () => {

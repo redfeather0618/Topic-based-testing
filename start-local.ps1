@@ -20,7 +20,7 @@ $randomGenerator = [System.Security.Cryptography.RandomNumberGenerator]::Create(
 $randomGenerator.GetBytes($randomBytes)
 $env:FOI_API_TOKEN = [Convert]::ToBase64String($randomBytes).TrimEnd('=').Replace('+', '-').Replace('/', '_')
 $randomGenerator.Dispose()
-Write-Host "本次本機開發 API 權杖（貼到專業版查詢區；每次啟動都會更新）：$env:FOI_API_TOKEN" -ForegroundColor Yellow
+Write-Host "本次本機研究 API 權杖（供 API 用戶端使用；服務重啟後會更新）：$env:FOI_API_TOKEN" -ForegroundColor Yellow
 
 $env:FOI_DATA_ROOT = $dataRoot
 $env:FOI_ALLOWED_ORIGINS = "http://127.0.0.1:$Port,http://localhost:$Port"

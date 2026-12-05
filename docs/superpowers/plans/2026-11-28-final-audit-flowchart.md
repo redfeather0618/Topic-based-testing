@@ -1,4 +1,6 @@
-# Final Integration Audit, Folder Cleanup, and System Flowchart Plan
+# 2026-11-28 歷史工作計畫：整合檢查、資料夾整理與系統流程圖
+
+> 歷史計畫備忘，不是目前系統狀態或驗收結果。打勾項目記錄的是當時的計畫標記；現行功能與限制請以 `../system-flowchart.md`、`../INTEGRATION.md` 及目前程式碼為準。
 
 > **For agentic workers:** Execute the checklist in order; preserve source data and user documents.
 

@@ -10,7 +10,7 @@ from fastapi.staticfiles import StaticFiles
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 RESEARCH_BACKEND_ROOT = PROJECT_ROOT / "research_backend" / "foi-research-api-main"
-PROFESSIONAL_ROOT = PROJECT_ROOT / "professional" / "fin.pro.1-main"
+PROFESSIONAL_ROOT = PROJECT_ROOT / "professional"
 STATISTICS_ROOT = PROJECT_ROOT / "outputs" / "statistics-2026-11-28"
 
 for required in (RESEARCH_BACKEND_ROOT, PROFESSIONAL_ROOT, STATISTICS_ROOT):
