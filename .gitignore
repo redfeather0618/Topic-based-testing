@@ -6,3 +6,5 @@ outputs/foi-crawl-*/api/jobs.sqlite3
 outputs/foi-crawl-*/locks/*.lock
 .venv/ 
 __pycache__/ 
+ARCHITECTURE.md
+PROJECT_RULES.md

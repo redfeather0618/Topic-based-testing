@@ -34,12 +34,29 @@ class ScreeningApiTests(unittest.TestCase):
         page = (PROJECT_DIR / "index.html").read_text(encoding="utf-8")
         self.assertIn("fetch('/api/v1/screening'", page)
         self.assertIn("screeningRuleList", page)
-        self.assertIn("/professional/analysis_main.csv", page)
-        self.assertIn("/professional/llm_cases.csv", page)
-        self.assertIn("complaint_received_date: null", page)
-        self.assertIn("prior_evaluation: null", page)
-        self.assertIn("proceedings: null", page)
+        self.assertIn("./professional/analysis_main.csv", page)
+        self.assertIn("./professional/llm_cases.csv", page)
+        self.assertIn("complaint_received_date: formData.hasComplained ? (formData.complaintReceivedDate || null) : null", page)
+        self.assertIn("business_reply_date: formData.hasComplained && formData.replyStatus !== 'not_replied'", page)
+        self.assertIn("prior_evaluation: formData.priorEvaluation || null", page)
+        self.assertIn("proceedings: proceedings", page)
         self.assertNotIn("function evaluateStatutoryRules", page)
+
+    def test_complete_facts_resolve_all_five_rules(self):
+        result = screen_case(ScreeningRequest(
+            application_date=date(2026, 11, 15),
+            has_complained=True,
+            complaint_date=date(2026, 10, 10),
+            complaint_received_date=date(2026, 10, 10),
+            business_replied=True,
+            business_reply_date=date(2026, 10, 30),
+            reply_received_date=date(2026, 10, 30),
+            prior_evaluation="未曾申請過評議",
+            proceedings=[],
+        ))
+        verdicts = {item["code"]: item["verdict"] for item in result["results"]}
+        for code in ("R03", "R04", "R05", "R07", "R08"):
+            self.assertEqual(verdicts[code], "無此障礙")
 
     def test_no_complaint_is_sent_to_engine_as_a_known_no(self):
         result = screen_case(ScreeningRequest(

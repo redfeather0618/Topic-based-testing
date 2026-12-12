@@ -593,26 +593,90 @@
                 <div class="form-tip">申訴後需給予業者 30 日合理調查處理期。</div>
               </div>
               <div class="form-group">
-                <label for="replyStatus" class="form-label">3. 機構回覆狀態<span class="req">*</span></label>
-                <select id="replyStatus" name="replyStatus" class="form-control" onchange="toggleReplyDate(this.value)">
-                  <option value="replied_rejected">已收到回覆，但無法接受結果</option>
-                  <option value="not_replied">尚未收到任何正式回覆</option>
-                </select>
+                <label for="complaintReceivedDate" class="form-label">3. 業者實際收受申訴日（選填）</label>
+                <input type="date" id="complaintReceivedDate" name="complaintReceivedDate" class="form-control">
+                <div class="form-tip">線上或臨櫃申訴通常與送出日同日；掛號郵寄請填簽收日。未填寫時 R05 逾期檢核將標示資料不足。</div>
               </div>
             </div>
 
-            <div class="form-group" id="replyDateGroup">
-              <label for="replyDate" class="form-label">4. 收到機構正式回覆之日期<span class="req">*</span></label>
-              <input type="date" id="replyDate" name="replyDate" class="form-control reply-date-input">
-              <div class="form-tip">自收受回覆翌日起算，60 日內須提出評議申請。</div>
+            <div class="form-group">
+              <label for="replyStatus" class="form-label">4. 機構回覆狀態<span class="req">*</span></label>
+              <select id="replyStatus" name="replyStatus" class="form-control" onchange="toggleReplyDate(this.value)">
+                <option value="replied_rejected">已收到回覆，但無法接受結果</option>
+                <option value="not_replied">尚未收到任何正式回覆</option>
+              </select>
+            </div>
+
+            <div class="grid-2" id="replyDateGroup">
+              <div class="form-group">
+                <label for="replyDate" class="form-label">5. 收到機構正式回覆之日期<span class="req">*</span></label>
+                <input type="date" id="replyDate" name="replyDate" class="form-control reply-date-input">
+                <div class="form-tip">自收受回覆翌日起算，60 日內須提出評議申請。</div>
+              </div>
+              <div class="form-group">
+                <label for="businessReplyDate" class="form-label">6. 業者回覆函作成日期（選填）</label>
+                <input type="date" id="businessReplyDate" name="businessReplyDate" class="form-control reply-date-input">
+                <div class="form-tip">業者回覆信件上的發文日期；未填寫時 R05 逾期檢核將標示資料不足。</div>
+              </div>
             </div>
           </div>
 
           <div class="form-group">
-            <label class="form-label">5. 本案件是否已向法院提起訴訟並判決確定？<span class="req">*</span></label>
+            <label for="priorEvaluation" class="form-label">7. 是否曾就同一事件向評議中心申請過評議？</label>
+            <select id="priorEvaluation" name="priorEvaluation" class="form-control">
+              <option value="" selected>尚未確認／不確定（R07 將標示待確認）</option>
+              <option value="未曾申請過評議">否，未曾申請過評議</option>
+              <option value="曾申請，尚無結果">是，曾申請，目前尚無結果</option>
+              <option value="曾申請且評議成立">是，曾申請且評議成立</option>
+              <option value="曾申請且評議不成立">是，曾申請且評議不成立</option>
+              <option value="曾申請後撤回">是，曾申請後撤回</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">8. 本案件是否已有法院判決、調處、評議、和解、調解或仲裁等其他爭議處理程序？<span class="req">*</span></label>
             <div class="radio-group-row">
-              <label class="radio-label"><input type="radio" name="courtStatus" value="no" checked> 否（未進入司法判決）</label>
-              <label class="radio-label"><input type="radio" name="courtStatus" value="yes"> 是（法院判決確定或調解成立）</label>
+              <label class="radio-label"><input type="radio" name="courtStatus" value="no" checked onchange="toggleProceedingSection(false)"> 否（無上述程序）</label>
+              <label class="radio-label"><input type="radio" name="courtStatus" value="yes" onchange="toggleProceedingSection(true)"> 是（曾進行或已有上述程序）</label>
+            </div>
+          </div>
+
+          <div id="proceedingDetailsWrap" style="display: none;">
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="proceedingKind" class="form-label">8-1. 程序種類</label>
+                <select id="proceedingKind" name="proceedingKind" class="form-control">
+                  <option value="法院判決">法院判決</option>
+                  <option value="調處">調處</option>
+                  <option value="評議">評議</option>
+                  <option value="和解">和解</option>
+                  <option value="調解">調解</option>
+                  <option value="仲裁">仲裁</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="proceedingStatus" class="form-label">8-2. 目前狀態</label>
+                <select id="proceedingStatus" name="proceedingStatus" class="form-control">
+                  <option value="已成立／判決已確定">已成立／判決已確定</option>
+                  <option value="進行中／判決尚未確定">進行中／判決尚未確定</option>
+                  <option value="不成立">不成立</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="proceedingDate" class="form-label">8-3. 成立、確定或不成立日期（選填）</label>
+                <input type="date" id="proceedingDate" name="proceedingDate" class="form-control">
+                <div class="form-tip">進行中可留空；已確定／已成立／不成立建議填寫日期以利檢核。</div>
+              </div>
+              <div class="form-group">
+                <label for="proceedingCoversCase" class="form-label">8-4. 是否涵蓋本次申請的同一爭議標的？</label>
+                <select id="proceedingCoversCase" name="proceedingCoversCase" class="form-control">
+                  <option value="true" selected>是，同一事件</option>
+                  <option value="false">否，不同事件</option>
+                  <option value="">不確定</option>
+                </select>
+              </div>
             </div>
           </div>
         </div>
@@ -1042,13 +1106,13 @@
       let llmRows = [];
 
       try {
-        mainRows = await fetchAndParseCSV('/professional/analysis_main.csv');
+        mainRows = await fetchAndParseCSV('./professional/analysis_main.csv');
       } catch (e1) {
         console.warn('無法讀取程序不受理資料表：', e1);
       }
 
       try {
-        llmRows = await fetchAndParseCSV('/professional/llm_cases.csv');
+        llmRows = await fetchAndParseCSV('./professional/llm_cases.csv');
       } catch (e3) {
         console.warn('無法讀取實體評議資料表：', e3);
       }
@@ -1291,12 +1355,18 @@
         const hasComplain = document.querySelector('input[name="hasComplained"]:checked').value === 'yes';
         if (hasComplain) {
           const compDate = document.getElementById('complainDate').value;
+          const compReceivedDate = document.getElementById('complaintReceivedDate').value;
           if (!compDate) {
             showToast('請選擇向機構提出申訴之日期');
             return;
           }
+          if (compReceivedDate && new Date(compReceivedDate) < new Date(compDate)) {
+            showToast('業者實際收受申訴日不可早於提出申訴日期');
+            return;
+          }
           const replyStatus = document.getElementById('replyStatus').value;
           const repDate = document.getElementById('replyDate').value;
+          const bizReplyDate = document.getElementById('businessReplyDate').value;
           if (replyStatus === 'replied_rejected') {
             if (!repDate) {
               showToast('請填寫收到機構正式回覆之日期');
@@ -1304,6 +1374,14 @@
             }
             if (new Date(repDate) < new Date(compDate)) {
               showToast('收到回覆日期不可早於提出申訴日期');
+              return;
+            }
+            if (bizReplyDate && new Date(bizReplyDate) < new Date(compDate)) {
+              showToast('業者回覆函作成日期不可早於提出申訴日期');
+              return;
+            }
+            if (bizReplyDate && new Date(repDate) < new Date(bizReplyDate)) {
+              showToast('收到回覆日期不可早於業者回覆函作成日期');
               return;
             }
           }
@@ -1314,6 +1392,10 @@
       }
 
       if (currentStep === 3) {
+        if (!document.getElementById('incidentDate').value) {
+          showToast('請選擇爭議事件發生日期');
+          return;
+        }
         const amt = Number(document.getElementById('claimAmount').value);
         if (!amt || amt <= 0) {
           showToast('請填寫有效的請求金額');
@@ -1344,7 +1426,11 @@
     }
 
     function toggleReplyDate(status) {
-      document.getElementById('replyDateGroup').style.display = status === 'replied_rejected' ? 'block' : 'none';
+      document.getElementById('replyDateGroup').style.display = status === 'replied_rejected' ? 'grid' : 'none';
+    }
+
+    function toggleProceedingSection(hasProceeding) {
+      document.getElementById('proceedingDetailsWrap').style.display = hasProceeding ? 'block' : 'none';
     }
 
     function selectIndustry(radio) {
@@ -1363,10 +1449,14 @@
       document.querySelector('input[name="hasComplained"][value="yes"]').checked = true;
       toggleComplainSection(true);
       document.getElementById('complainDate').value = toISO(d35);
+      document.getElementById('complaintReceivedDate').value = toISO(d35);
       document.getElementById('replyStatus').value = 'replied_rejected';
       toggleReplyDate('replied_rejected');
       document.getElementById('replyDate').value = toISO(d15);
+      document.getElementById('businessReplyDate').value = toISO(d15);
+      document.getElementById('priorEvaluation').value = '未曾申請過評議';
       document.querySelector('input[name="courtStatus"][value="no"]').checked = true;
+      toggleProceedingSection(false);
       document.getElementById('incidentDate').value = toISO(d35);
       document.getElementById('claimAmount').value = 85000;
       document.getElementById('incidentDetail').value = '申請人於深夜接獲多筆未經本人授權之境外網站刷卡簡訊，隨即進線相對人客服中心掛失並聲明非本人消費，惟相對人書面回函仍認定應由持卡人全額負擔，故依法申請評議。';
@@ -1380,20 +1470,30 @@
       selectIndustry(document.querySelector('input[name="industry"][value="銀行業"]'));
       toggleComplainSection(true);
       toggleReplyDate('replied_rejected');
+      toggleProceedingSection(false);
       renderStepUI();
       navigateTo('form');
     }
 
     function collectFormData() {
+      const coversRaw = document.getElementById('proceedingCoversCase').value;
+      const coversCurrentCase = coversRaw === 'true' ? true : (coversRaw === 'false' ? false : null);
       return {
         industry: document.querySelector('input[name="industry"]:checked').value,
         institutionName: document.getElementById('institutionName').value.trim(),
         issueCategory: document.getElementById('issueCategory').value,
         hasComplained: document.querySelector('input[name="hasComplained"]:checked').value === 'yes',
         complainDate: document.getElementById('complainDate').value,
+        complaintReceivedDate: document.getElementById('complaintReceivedDate').value,
         replyStatus: document.getElementById('replyStatus').value,
         replyDate: document.getElementById('replyDate').value,
+        businessReplyDate: document.getElementById('businessReplyDate').value,
+        priorEvaluation: document.getElementById('priorEvaluation').value,
         courtDetermined: document.querySelector('input[name="courtStatus"]:checked').value === 'yes',
+        proceedingKind: document.getElementById('proceedingKind').value,
+        proceedingStatus: document.getElementById('proceedingStatus').value,
+        proceedingDate: document.getElementById('proceedingDate').value,
+        proceedingCoversCase: coversCurrentCase,
         incidentDate: document.getElementById('incidentDate').value,
         claimAmount: Number(document.getElementById('claimAmount').value || 0),
         incidentDetail: document.getElementById('incidentDetail').value.trim(),
@@ -1411,24 +1511,31 @@
     async function executeAssessment() {
       const formData = collectFormData();
       const applicationDate = localISODate();
+      const proceedings = formData.courtDetermined
+        ? [{
+            kind: formData.proceedingKind,
+            status: formData.proceedingStatus,
+            date: formData.proceedingDate || null,
+            covers_current_case: formData.proceedingCoversCase
+          }]
+        : [];
       const payload = {
         application_date: applicationDate,
         has_complained: formData.hasComplained,
         complaint_date: formData.hasComplained ? (formData.complainDate || null) : null,
-        // 目前表單只記錄提出日期，沒有確認業者實際收受日期，所以不代填。
-        complaint_received_date: null,
+        complaint_received_date: formData.hasComplained ? (formData.complaintReceivedDate || null) : null,
         business_replied: formData.hasComplained
           ? formData.replyStatus !== 'not_replied'
           : null,
-        // 業者作成回覆日與申請人收到回覆日不同；頁面只詢問後者。
-        business_reply_date: null,
+        business_reply_date: formData.hasComplained && formData.replyStatus !== 'not_replied'
+          ? (formData.businessReplyDate || null)
+          : null,
         reply_received_date: formData.hasComplained && formData.replyStatus !== 'not_replied'
           ? (formData.replyDate || null)
           : null,
         center_received_date: null,
-        // 新版表單未收集前次評議結果與其他程序明細，保留未知供引擎提示。
-        prior_evaluation: null,
-        proceedings: null
+        prior_evaluation: formData.priorEvaluation || null,
+        proceedings: proceedings
       };
 
       document.getElementById('sumInd').textContent = formData.industry;
@@ -1503,7 +1610,7 @@
     function renderScreeningResults(data) {
       const notice = document.getElementById('screeningNotice');
       const list = document.getElementById('screeningRuleList');
-      const inputLimits = '目前表單沒有收集業者實際收受申訴日、業者作成回覆日、前次評議結果，以及其他程序的種類與日期；相關規則會依引擎標示資料不足。';
+      const inputLimits = '若有選填項目（如業者實際收受日、業者回覆作成日或前次評議結果）留空未填，相關規則會依引擎標示資料不足；自陳項目亦不會從外部查證。';
       notice.textContent = `${data.notice || '結果只涵蓋五碼；未填的事實會保留為資料不足。'} ${inputLimits}`;
       list.replaceChildren();
 
@@ -1558,6 +1665,10 @@
 
     function toROCDateString(isoDateStr) {
       if (!isoDateStr) return '    年    月    日';
+      const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(isoDateStr).trim());
+      if (match) {
+        return `${Number(match[1]) - 1911} 年 ${Number(match[2])} 月 ${Number(match[3])} 日`;
+      }
       const d = new Date(isoDateStr);
       if (isNaN(d.getTime())) return '    年    月    日';
       return `${d.getFullYear() - 1911} 年 ${d.getMonth() + 1} 月 ${d.getDate()} 日`;
@@ -1565,6 +1676,12 @@
 
     async function generateDocxFromTemplate() {
       const data = collectFormData();
+      let replyStatusText = '申請人尚未向相對人提出正式申訴。';
+      if (data.hasComplained) {
+        replyStatusText = data.replyStatus === 'replied_rejected'
+          ? `相對人於 ${toROCDateString(data.replyDate)} 回覆，惟處理結果未獲妥適解決，申請人無法接受。`
+          : `申請人於 ${toROCDateString(data.complainDate)} 提出申訴，已逾 30 日仍未獲相對人妥適回覆。`;
+      }
 
       const templateContext = {
         institutionName: data.institutionName || '',
@@ -1572,9 +1689,7 @@
         incidentDetail: data.incidentDetail || '',
         complainDate: toROCDateString(data.complainDate),
         issueCategory: data.issueCategory || '',
-        replyStatusText: data.replyStatus === 'replied_rejected'
-          ? `相對人於 ${toROCDateString(data.replyDate)} 回覆，惟處理結果未獲妥適解決，申請人無法接受。`
-          : `申請人於 ${toROCDateString(data.complainDate)} 提出申訴，已逾 30 日仍未獲相對人妥適回覆。`,
+        replyStatusText,
         mediationCheck: data.agreeMediation === '同意' ? '☑同意  □不同意' : '□同意  ☑不同意',
         todayROC: toROCDateString(localISODate())
       };
