@@ -7,6 +7,7 @@
 | 網址 | 功能與提供者 | 備註 |
 |---|---|---|
 | `/` | `index.html` 民眾版 | 本機整合服務路由 |
+| `/template.docx` | 民眾版申請書 DOCX 範本 | 提供瀏覽器填入表單資料並產生草稿 |
 | `/professional/` | `professional/index.html` 專業版 | 14 份同層 CSV 由瀏覽器載入 |
 | `/api/v1/screening` | 民眾版五碼檢核 | POST；目前只回傳 R03、R04、R05、R07、R08 |
 | `/api/v1/analyze` | `main.py` 現有資格分析路由 | 路由存在；目前首頁 JavaScript 沒有呼叫它 |
@@ -44,9 +45,10 @@
 ## 程式整合關係
 
 - `integrated_app.py` 以研究 API 的 `create_app(Settings.from_env())` 建立 FastAPI，再加入民眾版首頁、五碼檢核和原有分析/申請書 API，並掛載專業版與統計檔案目錄。
-- `screening_api.py` 把表單資料整理成規則引擎輸入，呼叫 `foi_screening` 的五項規則。未提供的事實保留為未知，結果會帶有資料不足或人工確認提示。
+- 民眾版送出智慧檢測時會 POST 至 `/api/v1/screening`，由 `screening_api.py` 呼叫五項規則。表單未詢問的業者實際收件日、業者作成回覆日、前次評議結果及其他程序資料會保留為未知，結果標示資料不足；API 無法連線時不會改用瀏覽器簡化公式代判。
+- 民眾版相似案件檢索從 `/professional/analysis_main.csv` 和 `/professional/llm_cases.csv` 載入公開資料；申請書草稿則從 `/template.docx` 載入範本，在瀏覽器端產生 DOCX。
 - `professional/index.html` 讀取同目錄的 14 份 CSV，在瀏覽器完成關聯、搜尋、統計與 CSV 報表匯出；它目前不呼叫 R 碼研究 API。
-- `main.py` 的 `/api/v1/analyze`、`/api/v1/export-application` 路由目前未由首頁 JavaScript 呼叫。申請書下載目前直接由前端載入根目錄 `template.docx` 後產生 DOCX。
+- `main.py` 的 `/api/v1/analyze`、`/api/v1/export-application` 路由目前未由首頁 JavaScript 呼叫；前者保留為舊版簡化判定路由。申請書下載由前端呼叫 `/template.docx` 取得範本後產生 DOCX。
 - `outputs/` 的爬蟲資料是本機研究 API 的資料來源；專業版 CSV 和統計活頁簿則是各自保存的快照，不會由 API 自動同步更新。
 
 ## GitHub Pages 能做與不能做的事
@@ -56,7 +58,7 @@ GitHub Pages 提供靜態檔案，不會啟動 Python、Uvicorn、FastAPI、爬�
 因此：
 
 1. 專業版的靜態 CSV 搜尋與統計在 CSV 和前端檔案已發布時可於瀏覽器運作，但不會拿到本機 API 的即時更新。
-2. 民眾版前端的 JavaScript 表單邏輯會執行；需要 `/api/v1/screening` 的五碼結果只有在連到整合服務時可用。靜態 Pages 無同源 FastAPI，頁面會明示 API 無法連線。
+2. 民眾版的相似案件檢索與申請書範本可在相關靜態檔案一併發布時載入；五碼檢核需有 `/api/v1/screening` 後端。靜態 Pages 沒有 FastAPI，未另行部署 API 時頁面會明示檢核服務無法連線，不會顯示瀏覽器端替代判定。
 3. 若需把 API 接到線上版，需要另行部署後端並配置服務網址、HTTPS、權杖管理和精確 CORS 來源；目前這個資料夾的 Pages 設定不會替代這些工作。
 4. 統計活頁簿位於 `outputs/statistics-2026-11-28/`，本機另掛載為 `/statistics/`。Pages 上能否下載取決於該檔是否已納入發布版本；目前專業版 HTML 沒有直接下載該活頁簿的按鈕。
 

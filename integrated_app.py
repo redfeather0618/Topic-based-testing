@@ -4,7 +4,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from fastapi.responses import HTMLResponse, RedirectResponse
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 
 
@@ -23,7 +23,7 @@ sys.path.insert(0, str(RESEARCH_BACKEND_ROOT))
 
 from foi_api.app import create_app  # noqa: E402
 from foi_api.config import Settings  # noqa: E402
-from main import analyze_dispute, export_application, read_index  # noqa: E402
+from main import analyze_dispute, export_application, read_index, serve_application_template  # noqa: E402
 from screening_api import router as screening_router  # noqa: E402
 
 
@@ -34,6 +34,7 @@ app.title = "金融消費評議整合網站與研究 API"
 # traditional APIRoute layout and recent FastAPI versions that defer included
 # routers through internal wrapper objects.
 app.add_api_route("/", read_index, methods=["GET"], response_class=HTMLResponse, include_in_schema=False)
+app.add_api_route("/template.docx", serve_application_template, methods=["GET"], response_class=FileResponse, include_in_schema=False)
 app.include_router(screening_router)
 app.add_api_route("/api/v1/analyze", analyze_dispute, methods=["POST"])
 app.add_api_route("/api/v1/export-application", export_application, methods=["POST"])

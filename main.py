@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from fastapi.responses import HTMLResponse, PlainTextResponse
+from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import Optional
@@ -28,6 +28,7 @@ if allowed_origins:
 
 BASE_DIR = Path(__file__).resolve().parent
 INDEX_HTML_PATH = BASE_DIR / "index.html"
+TEMPLATE_DOCX_PATH = BASE_DIR / "template.docx"
 
 app.include_router(screening_router)
 
@@ -38,6 +39,20 @@ def read_index():
         with open(INDEX_HTML_PATH, "r", encoding="utf-8") as f:
             return f.read()
     return "<h1>找不到 index.html 檔案，請確認 index.html 與 main.py 放在同一資料夾中。</h1>"
+
+
+@app.get("/template.docx", include_in_schema=False)
+def serve_application_template():
+    """提供民眾版產生申請書草稿所需的 DOCX 範本。"""
+    if not TEMPLATE_DOCX_PATH.is_file():
+        from fastapi import HTTPException
+
+        raise HTTPException(status_code=404, detail="找不到評議申請書範本")
+    return FileResponse(
+        TEMPLATE_DOCX_PATH,
+        media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        filename="評議申請書範本.docx",
+    )
 
 # 1. 對齊 index.html 表單的完整資料結構
 class DisputeCaseRequest(BaseModel):
@@ -53,7 +68,7 @@ class DisputeCaseRequest(BaseModel):
     claimAmount: float                 # 爭議請求金額 (NTD)
     incidentDetail: str                # 爭議經過事實陳述
 
-# 2. 核心法規判定 API (完全同步前端 evaluateStatutoryRules 邏輯)
+# 2. 舊版簡化判定 API；新版民眾頁改用 /api/v1/screening 規則引擎。
 @app.post("/api/v1/analyze")
 def analyze_dispute(case: DisputeCaseRequest):
     today = datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)

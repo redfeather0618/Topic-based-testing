@@ -7,7 +7,7 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_DIR))
 
 from fastapi.exceptions import RequestValidationError  # noqa: E402
-from main import app  # noqa: E402
+from main import app, serve_application_template  # noqa: E402
 from screening_api import ScreeningRequest, screen_case  # noqa: E402
 
 
@@ -33,9 +33,13 @@ class ScreeningApiTests(unittest.TestCase):
     def test_current_page_maps_unavailable_facts_to_unknown(self):
         page = (PROJECT_DIR / "index.html").read_text(encoding="utf-8")
         self.assertIn("fetch('/api/v1/screening'", page)
+        self.assertIn("screeningRuleList", page)
+        self.assertIn("/professional/analysis_main.csv", page)
+        self.assertIn("/professional/llm_cases.csv", page)
         self.assertIn("complaint_received_date: null", page)
         self.assertIn("prior_evaluation: null", page)
         self.assertIn("proceedings: null", page)
+        self.assertNotIn("function evaluateStatutoryRules", page)
 
     def test_no_complaint_is_sent_to_engine_as_a_known_no(self):
         result = screen_case(ScreeningRequest(
@@ -46,6 +50,14 @@ class ScreeningApiTests(unittest.TestCase):
 
     def test_mounts_screening_route(self):
         self.assertIn("/api/v1/screening", app.openapi()["paths"])
+
+    def test_application_template_is_served_for_frontend_docx_generation(self):
+        response = serve_application_template()
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("application/vnd.openxmlformats-officedocument.wordprocessingml.document", response.media_type)
+        template_path = Path(response.path)
+        self.assertTrue(template_path.is_file())
+        self.assertTrue(template_path.read_bytes().startswith(b"PK"))
 
 
 if __name__ == "__main__":
